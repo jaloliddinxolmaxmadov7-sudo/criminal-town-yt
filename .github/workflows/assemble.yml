@@ -1,0 +1,53 @@
+name: assemble-video
+# Joins rendered segments (artifacts seg-N of a render run) into the final video and commits it to videos/.
+on:
+  workflow_call:
+    inputs:
+      clip: {type: string, required: true}
+      out: {type: string, required: true}
+      run_id: {type: string, required: true}
+  workflow_dispatch:
+    inputs:
+      clip: {description: "clip folder", required: true}
+      out: {description: "videos/<out>.mp4", required: true}
+      run_id: {description: "render run id", required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine
+            .github
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip, cache-dependency-path: engine/requirements.txt}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q numpy pillow opencv-python-headless scipy soundfile
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          path: art
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: put segments in place
+        run: |
+          for d in art/seg-*; do n=${d#art/seg-}; mkdir -p engine/bounce/clips/${{ inputs.clip }}/segs/$n; cp -r $d/* engine/bounce/clips/${{ inputs.clip }}/segs/$n/; done
+          ls engine/bounce/clips/${{ inputs.clip }}/segs | wc -l
+      - name: join, mix, encode
+        working-directory: engine
+        run: python bounce/tools/story_render.py bounce/clips/${{ inputs.clip }} --only-post
+      - name: upscale to 1080x1920 and commit
+        run: |
+          mkdir -p videos
+          ffmpeg -v error -y -i engine/bounce/clips/${{ inputs.clip }}/out.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart videos/${{ inputs.out }}.mp4
+          git config user.name "criminal-town-bot"; git config user.email "bot@users.noreply.github.com"
+          git sparse-checkout add videos || true
+          git add -f videos/${{ inputs.out }}.mp4
+          git commit -m "render: ${{ inputs.out }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -8,13 +8,17 @@ on:
       segs: {description: "comma-separated segment numbers", required: true}
       res: {description: "render size", default: "432x768"}
       samples: {description: "EEVEE samples", default: "4"}
+      out: {description: "final file name under videos/ (empty = do not assemble)", default: ""}
+permissions:
+  contents: write
+  actions: read
 jobs:
   seg:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 20      # the free plan runs at most 20 machines at once
       matrix:
         seg: ${{ fromJSON(format('[{0}]', inputs.segs)) }}
     steps:
@@ -71,3 +75,12 @@ jobs:
             engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}/frames/
           retention-days: 3
           compression-level: 1
+
+  assemble:
+    needs: seg
+    if: ${{ always() && inputs.out != '' }}
+    uses: ./.github/workflows/assemble.yml
+    with:
+      clip: ${{ inputs.clip }}
+      out: ${{ inputs.out }}
+      run_id: ${{ github.run_id }}
