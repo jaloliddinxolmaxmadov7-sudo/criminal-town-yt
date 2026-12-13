@@ -43,6 +43,8 @@ PROPS = {
     "bone_small":   dict(size=(0.4, 1.3, 0.4), hand=True),
     "hourglass":    dict(size=(0.7, 0.7, 1.2), hand=True),
     "fork":         dict(size=(0.2, 1.3, 0.1), hand=True),
+    "clock_key":    dict(size=(0.4, 1.4, 0.2), hand=True),
+    "tiny_clock":   dict(size=(1.2, 0.6, 1.4)),
     "spoon":        dict(size=(0.3, 1.3, 0.15), hand=True),
     "plate_bone":   dict(size=(1.8, 1.8, 0.5)),
     "bone_big":     dict(size=(3.2, 0.9, 0.9)),

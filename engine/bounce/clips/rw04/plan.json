@@ -1,0 +1,2041 @@
+{
+ "cast": {
+  "aren": "criminal",
+  "mira": "ivy",
+  "kai": "kai",
+  "tess": "tess",
+  "theo": "theo",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "pip": "pip"
+ },
+ "beats": [
+  {
+   "text": "In this world, time is money. Literally. People pay for bread with minutes of their life.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "kai": [
+     -4,
+     -6.5,
+     180
+    ],
+    "tess": [
+     -4,
+     -9.6,
+     0
+    ],
+    "theo": [
+     6,
+     2,
+     -60
+    ],
+    "grandma": [
+     10,
+     5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w9",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w10",
+     "from": [
+      -4,
+      -6.2
+     ],
+     "z": 3.4,
+     "to": [
+      -4,
+      -9
+     ],
+     "z_to": 3.4,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "-5 MIN",
+     "show": "w12",
+     "size": 0.9,
+     "color": "#ef4444",
+     "over": "kai"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w4",
+     "world_az": true,
+     "on": "theo"
+    },
+    {
+     "on": {
+      "x": -4,
+      "y": -8
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 90
+    }
+   ]
+  },
+  {
+   "text": "Aren fell through the rift, right into the Hourglass Market.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "aren": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "drop",
+     "height": 12,
+     "at": "w2",
+     "face": "dizzy"
+    },
+    {
+     "who": "aren",
+     "do": "get_up",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      0,
+      3
+     ],
+     "z": 14,
+     "color": "#9a5bff",
+     "dur": 1.4,
+     "size": 2.2,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Whoa! Everyone's wearing hourglasses!",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "aren": [
+     -2.2,
+     3,
+     30
+    ],
+    "kai": [
+     2.6,
+     3,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "talk",
+     "to": "kai",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.2,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -25,
+     "at": "w2",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Every person carries their life in a little glass. When the sand runs out... they turn to dust.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "theo": [
+     0,
+     3,
+     0
+    ],
+    "aren": [
+     4,
+     5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    },
+    {
+     "who": "theo",
+     "do": "vanish",
+     "at": "w16"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w16"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w16",
+     "from": "theo",
+     "color": "#d8c8a0",
+     "dur": 0.8,
+     "size": 0.9,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "theo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w8",
+     "world_az": true,
+     "on": "theo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w15",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Rich people carry huge hourglasses. Poor kids carry tiny ones.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "mayor": [
+     -3.5,
+     2,
+     20
+    ],
+    "pip": [
+     3.5,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0.2,
+     "face": "smug"
+    },
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "hourglass",
+     "at": "w5"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 YEARS",
+     "show": "w2",
+     "size": 0.9,
+     "color": "#4ade80",
+     "over": "mayor"
+    },
+    {
+     "text": "2 DAYS",
+     "show": "w7",
+     "size": 0.9,
+     "color": "#ef4444",
+     "over": "pip"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5",
+     "world_az": true,
+     "on": "pip"
+    }
+   ]
+  },
+  {
+   "text": "A little girl named Mira was selling flowers. Her glass had only a few grains left.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "mira": [
+     12,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 MIN",
+     "show": "w10",
+     "size": 0.9,
+     "color": "#ef4444",
+     "over": "mira"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 12,
+      "y": -8
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w10",
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "One flower... for one minute? Please?",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "mira": [
+     10.2,
+     -6,
+     30
+    ],
+    "aren": [
+     14.2,
+     -4,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "worried"
+    },
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0,
+     "world_az": true,
+     "on": "mira"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 60,
+     "at": "w3",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Above the market, on a throne of gears, sat the Ticking King. He collected everyone's time.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     3,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "throne",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "size": [
+      14,
+      8,
+      20
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": [
+      -14,
+      -8
+     ],
+     "z": 3,
+     "to": [
+      0,
+      -29
+     ],
+     "z_to": 12,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      14,
+      -8
+     ],
+     "z": 3,
+     "to": [
+      0,
+      -29
+     ],
+     "z_to": 12,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w13",
+     "from": [
+      0,
+      -2
+     ],
+     "z": 3,
+     "to": [
+      0,
+      -29
+     ],
+     "z_to": 12,
+     "color": "#ffcf6a",
+     "dur": 1.4,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:throne",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "fx:2",
+     "size": "wide",
+     "height": "chest",
+     "at": "w13",
+     "az": -20,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Including the whole day Aren had lost in the desert.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -14,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -20,
+     "at": 0.4
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 DAY",
+     "show": "w4",
+     "size": 1.2,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -28,
+      18
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Ah. The boy who steals from my clocks.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -16,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -29.4,
+      14
+     ],
+     "size": [
+      4,
+      3,
+      4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "The King raised his hand, and Mira's sand began to flow up... toward his throne.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "mira": [
+     -4,
+     -14,
+     180
+    ],
+    "aren": [
+     3,
+     -15,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -29.4,
+      14
+     ],
+     "size": [
+      4,
+      3,
+      4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    },
+    {
+     "who": "mira",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w9",
+     "face": "terror"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -29
+     ],
+     "z": 11,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.2
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": "mira",
+     "to": [
+      0,
+      -29
+     ],
+     "z_to": 12,
+     "color": "#ffcf6a",
+     "dur": 2.4,
+     "size": 0.6,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w7",
+     "az": 150,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Hey! Pick on someone your own size!",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     1,
+     -16,
+     180
+    ],
+    "mira": [
+     -3,
+     -15,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -18,
+     "at": 0.1
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "furious"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Aren ran up the stairs. The King grabbed his hourglass, and Aren's sand started draining too.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     1,
+     -16,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "run",
+     "to": [
+      0,
+      -26.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "hourglass",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "pain",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": "aren",
+     "to": [
+      0,
+      -29
+     ],
+     "z_to": 12,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.5,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Five seconds. Four. Three.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -26.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "flicker",
+     "at": "w2",
+     "until": "end"
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "show": 0,
+     "size": 1.6,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -24,
+      7
+     ],
+     "hide": "w2"
+    },
+    {
+     "text": "4",
+     "show": "w2",
+     "size": 1.6,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -24,
+      7
+     ],
+     "hide": "w3"
+    },
+    {
+     "text": "3",
+     "show": "w3",
+     "size": 1.6,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -24,
+      7
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.6
+    ],
+    [
+     "ding",
+     "w2",
+     0.6
+    ],
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Then Aren remembered the clock key from the desert. Still in his pocket.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -26.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "clock_key",
+     "at": "w8"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "grin",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": "aren",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w8",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "He jammed it into the throne and turned it backwards.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -26.6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "keyhole",
+     "pos": [
+      0,
+      -28.8,
+      4.5
+     ],
+     "size": [
+      3,
+      2,
+      3
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "clock_key",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": [
+      0,
+      -28.5
+     ],
+     "z": 4.5,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ],
+    [
+     "rise",
+     "w5",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:keyhole",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -24
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every gear screamed. Every stolen grain flew back home. To every chest. To every child.",
+   "set": "ct_hourglass",
+   "look": "ct_mystery",
+   "place": {
+    "aren": [
+     0,
+     -26.6,
+     180
+    ],
+    "pip": [
+     -6,
+     -2,
+     0
+    ],
+    "mira": [
+     6,
+     -2,
+     0
+    ],
+    "kai": [
+     12,
+     2,
+     -30
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "throne",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "size": [
+      14,
+      8,
+      20
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "joy",
+     "at": "w14"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      0,
+      -29
+     ],
+     "z": 12,
+     "to": [
+      -6,
+      -2
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": [
+      0,
+      -29
+     ],
+     "z": 12,
+     "to": [
+      6,
+      -2
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w7",
+     "from": [
+      0,
+      -29
+     ],
+     "z": 12,
+     "to": [
+      12,
+      2
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      0,
+      -29
+     ],
+     "z": 12,
+     "to": [
+      -14,
+      -8
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.6
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:throne",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "az": -20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w12",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mira's hourglass filled to the top.",
+   "set": "ct_hourglass",
+   "look": "ct_dusk",
+   "place": {
+    "mira": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.2,
+     "from": "mira",
+     "color": "#ffcf6a",
+     "dur": 1.5,
+     "size": 0.8,
+     "sfx": "sparkle"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FULL",
+     "show": "w3",
+     "size": 0.9,
+     "color": "#4ade80",
+     "over": "mira"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "I have... a whole life?",
+   "set": "ct_hourglass",
+   "look": "ct_dusk",
+   "place": {
+    "mira": [
+     -1.8,
+     2,
+     30
+    ],
+    "aren": [
+     2.4,
+     3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "happy"
+    },
+    {
+     "who": "mira",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.3,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w2",
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "The Ticking King crumbled into a tiny old clock. Just ticking. Quietly.",
+   "set": "ct_hourglass",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     3,
+     -24,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -29.6,
+      0
+     ],
+     "style": "warden",
+     "scale": 1.15,
+     "z": 10.6,
+     "hover": 0.15,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w5",
+       0.12
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       10.6
+      ],
+      [
+       "w5",
+       10.6
+      ]
+     ],
+     "hide": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "throne",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "size": [
+      14,
+      8,
+      20
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      0,
+      -29.6,
+      10.6
+     ],
+     "show": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -29.6
+     ],
+     "z": 11,
+     "color": "#d8c8a0",
+     "dur": 1.4,
+     "size": 1.6,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.4
+    ],
+    [
+     "ding",
+     "w9",
+     0.4
+    ],
+    [
+     "ding",
+     "w10",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:throne",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:tiny_clock",
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But on the back of the clock, someone had carved a name. Aren's name.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     1.5,
+     -27.5,
+     140
+    ]
+   },
+   "props": [
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      0,
+      -29.6,
+      10.6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "AREN",
+     "show": "w10",
+     "size": 0.7,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -30.5,
+      12.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w10",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:tiny_clock",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 140,
+     "at": "w11",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Who made the Ticking King? Comment below.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "clock_key",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      3,
+      7
+     ],
+     "show": "w3",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  }
+ ]
+}

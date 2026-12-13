@@ -816,13 +816,29 @@ def plate_bone(k):
             k.sphere(0.13, (e * 0.45 * 0.94 - s_ * 0.06, e * 0.45 * 0.34 + s_ * 0.1, 0.2), c, rough=0.5)
 
 
+def clock_key(k):
+    """The brass clock key from the desert: a ring handle and a long notched shaft (long axis y)."""
+    k.torus(0.22, 0.06, (0, -0.45, 0), "#f0c050", rot=(90, 0, 0), rough=0.3)
+    k.box((0.1, 0.9, 0.1), (0, 0.1, 0), "#f0c050", rough=0.3, bevel=0.02)
+    k.box((0.25, 0.12, 0.08), (0.08, 0.5, 0), "#f0c050", rough=0.3, bevel=0.0)
+
+
+def tiny_clock(k):
+    """A tiny old brass pocket-clock standing on its rim, still ticking; a name carved on its back."""
+    k.cyl(0.55, 0.3, (0, 0, 0.6), "#c9a046", rot=(90, 0, 0), rough=0.35)
+    k.cyl(0.47, 0.05, (0, 0.17, 0.6), "#fff6e0", rot=(90, 0, 0), rough=0.4)
+    k.box((0.04, 0.02, 0.36), (0, 0.2, 0.72), "#222222", bevel=0.0)
+    k.box((0.26, 0.02, 0.04), (0.11, 0.2, 0.6), "#222222", bevel=0.0)
+    k.sphere(0.1, (0, 0, 1.2), "#c9a046", rough=0.35)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock").split()}
 
 
 def build(name, parent=None):

@@ -1116,19 +1116,21 @@ def hourglassmarket(rng, lk):
     G.build()
     B = Batch("ct_hourglass")
     brass = m["gold"]
-    # the raised gear throne at the back
+    # the gear throne at the back: a wide low dais (people can walk on it) and a TALL throne the King sits high on
     stone = tmat("ct_tstone2", "concrete2", 8, "#6a5a7a", 0.6)
-    B.box((0, -28, 4), (16, 10, 8), stone)
-    for k in range(8):                                      # front stairs up to the throne
-        B.box((0, -22.6 + k * 0.0 - 0, 0.5 * k + 0.25), (6, 1.0 + (7 - k) * 0.9, 0.5), stone)
-    B.box((0, -30, 11.5), (5, 2, 7), brass)                 # throne back
-    B.box((0, -28.5, 9.0), (5, 3, 1.0), brass)              # seat
+    B.box((0, -28, 0.12), (18, 12, 0.24), stone)
+    B.box((0, -31, 5.5), (6, 3, 11), stone)                 # throne column
+    B.box((0, -31.5, 13), (6.5, 2, 6), brass)               # throne back
+    B.box((0, -29.8, 10.6), (6.5, 3.5, 0.8), brass)         # seat (King sits at z ~11)
     for sx in (-1, 1):
-        B.box((sx * 2.8, -28.5, 10.0), (0.8, 3.2, 1.0), brass)
-    for (gx, gz, r) in ((-7, 14, 5), (7, 15, 6), (0, 20, 4), (-12, 9, 3.5), (12, 10, 3.5)):
-        gear(B, brass, gx, -32, gz, r, teeth=12, thick=0.8)
-    giant_clock(B, m, 0, -33.5, 24, r=5.0)
-    clock_disc(0, -34.0, 24, r=5.0)
+        B.box((sx * 3.4, -29.8, 11.6), (0.8, 3.6, 1.2), brass)
+        for k in range(6):                                  # brass pipes up the column
+            B.box((sx * (3.3 + 0.4 * (k % 2)), -29.4, 1 + k * 1.7), (0.5, 0.5, 1.6), brass)
+    B.box((0, -28.8, 6.0), (2.4, 0.3, 2.4), emit_mat("ct_keyhole", "#ffd36a", 2.0))   # the keyhole in the column
+    for (gx, gz, r) in ((-8, 14, 5), (8, 15, 6), (0, 22, 4), (-13, 8, 3.5), (13, 9, 3.5)):
+        gear(B, brass, gx, -34, gz, r, teeth=12, thick=0.8)
+    giant_clock(B, m, 0, -35.5, 26, r=5.0)
+    clock_disc(0, -36.0, 26, r=5.0)
     # hourglass towers and stalls
     for (x, y, h, s_) in ((-22, -16, 14, 0.7), (22, -16, 14, 0.3), (-34, -6, 10, 0.5), (34, -6, 10, 0.9), (-14, -36, 18, 0.2), (14, -36, 18, 0.8)):
         B.box((x, y, 0.6), (h * 0.5, h * 0.5, 1.2), stone)
