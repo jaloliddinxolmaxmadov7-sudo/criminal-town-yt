@@ -46,6 +46,8 @@ jobs:
         run: |
           mkdir -p videos
           ffmpeg -v error -y -i engine/bounce/clips/${{ inputs.clip }}/out.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart videos/${{ inputs.out }}.mp4
+          K=engine/bounce/clips/${{ inputs.clip }}/kinetic.json
+          if [ -f "$K" ]; then python engine/bounce/tools/kinetic.py "$K" videos/${{ inputs.out }}.mp4 /tmp/kin.mp4 && mv /tmp/kin.mp4 videos/${{ inputs.out }}.mp4; fi
           git config user.name "criminal-town-bot"; git config user.email "bot@users.noreply.github.com"
           git add --sparse -f videos/${{ inputs.out }}.mp4
           git commit -m "render: ${{ inputs.out }}"

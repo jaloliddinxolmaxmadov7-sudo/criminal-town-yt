@@ -60,6 +60,10 @@ class Kit:
                               radius2=r if r2 is None else r2, depth=h)
         return self._ob(bm, color, loc, rot, rough, emit, min(bevel, h * 0.3, r * 0.3), True)
 
+    def cone(self, r, h, loc, color, rot=(0, 0, 0), rough=0.5, emit=0.0, sides=16):
+        """Pointed cone (spike/horn/claw) centred on loc, tip toward local +z."""
+        return self.cyl(r, h, loc, color, rot=rot, r2=0.02, sides=sides, rough=rough, emit=emit, bevel=0.0)
+
     def torus(self, R, r, loc, color, rot=(0, 0, 0), seg=28, ring=10, rough=0.6, emit=0.0):
         bm = bmesh.new()
         rows = []

@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "heli", "bubbles")
+STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "heli", "bubbles")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -515,11 +515,69 @@ def boneguardian(k, open_=False):
         k.box((0.46, 0.25, 0.5), (x, 1.98, 13.85), "#ffffff", rough=0.3, bevel=0.04)
 
 
+def shadowking(k):
+    """THE LAST HERO villain: a 20-stud shadow titan over the city - smoky black armour with glowing red cracks,
+    a horned crown, burning red eyes, a torn cape and huge clawed arms that swing (bugwing_arm pivots, axis x).
+    +y = its front."""
+    import bpy as _bpy
+    import math as _m
+    D, D2, R = "#2a2033", "#3d2c4a", "#ff2236"
+    for sx in (-1, 1):                                       # legs
+        k.box((1.9, 2.0, 6.0), (sx * 1.7, 0, 3.0), D, rough=0.7, bevel=0.4)
+        k.box((2.3, 2.9, 0.9), (sx * 1.7, 0.5, 0.45), D2, rough=0.6, bevel=0.3)           # boots
+        k.box((2.1, 2.2, 1.0), (sx * 1.7, 0.15, 5.4), D2, rough=0.6, bevel=0.3)           # knee plates
+        k.box((0.18, 0.08, 3.2), (sx * 1.7, 1.03, 3.0), R, emit=8.0)                     # leg cracks
+    k.box((5.4, 2.6, 1.6), (0, 0, 6.6), D2, rough=0.6, bevel=0.4)                        # belt
+    k.box((1.4, 0.2, 1.0), (0, 1.35, 6.6), R, emit=6.0, bevel=0.1)                        # buckle
+    k.box((6.4, 3.4, 6.2), (0, 0, 10.4), D, rough=0.65, bevel=0.9)                        # chest
+    for j, (cx, cz, rz) in enumerate([(-1.2, 11.2, 25), (0.9, 10.2, -30), (0.2, 12.4, 70), (-0.6, 9.1, -60), (1.8, 12.0, 15)]):
+        k.box((0.16, 0.08, 1.9), (cx, 1.74, cz), R, rot=(0, rz, 0), emit=9.0)            # glowing chest cracks
+    k.sphere(0.9, (0, 1.6, 10.6), R, scale=(1, 0.4, 1), emit=10.0)                       # heart core
+    for sx in (-1, 1):                                       # cape (torn strips behind)
+        for q in range(4):
+            x = sx * (0.6 + q * 0.75)
+            k.box((0.7, 0.15, 7.5 - q * 0.9 - (q % 2) * 0.8), (x, -1.9, 9.3 - q * 0.3), "#2a0a12", rough=0.9, rot=(8, 0, 0))
+    for sx in (-1, 1):                                       # shoulders + arms + claws on pivots
+        before = set(_bpy.data.objects)
+        k.sphere(1.5, (sx * 3.9, 0, 12.9), D2, rough=0.6)
+        for q in range(3):
+            k.cone(0.35, 1.3, (sx * (3.6 + q * 0.5), -0.2 + q * 0.2, 14.3), D, rot=(0, sx * -25, 0))   # shoulder spikes
+        k.cyl(0.85, 4.4, (sx * 4.6, 0.2, 10.4), D, r2=0.75, rot=(0, sx * 10, 0), rough=0.7)
+        k.box((0.12, 0.06, 2.8), (sx * 4.6, 1.0, 10.4), R, emit=7.0)
+        k.sphere(0.9, (sx * 5.0, 0.4, 8.0), D2, rough=0.6)
+        k.cyl(0.75, 3.8, (sx * 5.3, 1.0, 6.1), D, r2=0.9, rot=(-14, sx * 5, 0), rough=0.7)
+        k.box((2.0, 1.8, 1.4), (sx * 5.5, 1.6, 3.9), D2, rough=0.6, bevel=0.3)           # fist
+        for f in range(4):
+            k.cone(0.22, 1.3, (sx * 5.5 + (f - 1.5) * 0.45, 2.4, 3.2), R, rot=(-150, 0, 0), emit=4.0)   # red claws
+        piv = _bpy.data.objects.new("bugwing_arm" + ("L" if sx < 0 else "R"), None)
+        _bpy.context.scene.collection.objects.link(piv)
+        piv.parent = k.root
+        piv.location = (sx * 3.9, 0, 12.9)
+        piv["side"] = sx
+        piv["axis"] = "x"
+        piv["amp"] = 20.0
+        piv["rate"] = 0.6
+        for ob in set(_bpy.data.objects) - before - {piv}:
+            ob.parent = piv
+            ob.location = (ob.location[0] - sx * 3.9, ob.location[1], ob.location[2] - 12.9)
+    k.box((1.6, 1.6, 1.0), (0, 0, 13.9), D2, rough=0.6)                                 # neck
+    k.box((3.6, 3.2, 3.4), (0, 0.2, 15.8), D, rough=0.55, bevel=0.7)                     # head
+    k.box((3.0, 0.3, 0.7), (0, 1.75, 16.3), "#050307", rough=0.9)                        # visor slit
+    for sx in (-1, 1):
+        k.sphere(0.36, (sx * 0.8, 1.85, 16.3), R, scale=(1.4, 0.6, 0.8), emit=16.0)      # burning eyes
+        k.cyl(0.45, 3.0, (sx * 1.5, 0, 18.6), D, rot=(0, sx * 28, 0), r2=0.03)                   # big horns
+        k.cyl(0.25, 1.6, (sx * 0.7, 0.4, 18.2), R, rot=(0, sx * 10, 0), r2=0.03, emit=5.0)       # crown spikes
+    k.cone(0.3, 2.0, (0, 0.5, 18.5), R, emit=6.0)
+    k.box((2.4, 0.25, 0.5), (0, 1.78, 14.9), R, emit=7.0, bevel=0.05)                    # glowing jaw line
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
     if style == "wings":
         wings(k)
+    elif style == "shadowking":
+        shadowking(k)
     elif style == "boneguardian":
         boneguardian(k)
     elif style == "boneguardian_open":

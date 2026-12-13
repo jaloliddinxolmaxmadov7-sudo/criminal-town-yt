@@ -1,0 +1,2614 @@
+{
+ "cast": {
+  "me": "criminal",
+  "mia": "mia",
+  "jax": "jax",
+  "remy": "remy",
+  "skye": "skye",
+  "kai": "kai",
+  "tess": "tess"
+ },
+ "beats": [
+  {
+   "text": "In this world, every town had a hero.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -25,
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 20,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": [
+      7,
+      -12
+     ],
+     "z": 40,
+     "to": [
+      7,
+      -12
+     ],
+     "z_to": 2,
+     "color": "#bfe3ff",
+     "dur": 0.45,
+     "size": 1.0,
+     "power": 1.6
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Ours had only one.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -10,
+     "nod": 10,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "A criminal.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Nobody liked him. Nobody thanked him.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -14,
+     2,
+     90
+    ],
+    "jax": [
+     -4,
+     -4,
+     0
+    ],
+    "skye": [
+     4,
+     -3,
+     0
+    ],
+    "kai": [
+     9,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      4,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 180,
+     "at": 0.3
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": 0.3
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "yaw": 180,
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "disgust",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w2",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -80,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then one night... the shadow came.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "jax": [
+     -6,
+     5,
+     180
+    ],
+    "skye": [
+     3,
+     6,
+     180
+    ],
+    "kai": [
+     9,
+     4,
+     170
+    ],
+    "mia": [
+     0,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 0.6,
+     "z_keys": [
+      [
+       "w0",
+       -50
+      ],
+      [
+       "w5",
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 0,
+     "nod": -20,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.9
+    ],
+    [
+     "thud",
+     "w5",
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w4",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And the war began.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "mia": [
+     0,
+     3,
+     180
+    ],
+    "jax": [
+     -6,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.2
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w2",
+     "from": [
+      0,
+      -34
+     ],
+     "z": 43,
+     "to": [
+      -8,
+      -6
+     ],
+     "z_to": 0,
+     "color": "#ff2a3a",
+     "dur": 0.5,
+     "size": 1.0,
+     "power": 1.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w3",
+     "from": [
+      0,
+      -34
+     ],
+     "z": 43,
+     "to": [
+      9,
+      -4
+     ],
+     "z_to": 0,
+     "color": "#ff2a3a",
+     "dur": 0.5,
+     "size": 1.0,
+     "power": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w2",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": "w3",
+     "az": 10
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 2.2,
+     "az": 0
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 3.3,
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Black hood, red fire in my hands.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 1.6,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": "w2",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -15,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Shadow on the skyline, coming for this land.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 0.9,
+     "walk": [
+      [
+       "end",
+       0,
+       -34
+      ]
+     ],
+     "speed": 2.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ],
+    [
+     "thud",
+     "w5",
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -41,
+      0
+     ],
+     "size": [
+      24,
+      18,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w4",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Every light goes out, every door is shut.",
+   "set": "ct_lane",
+   "look": "ct_dark",
+   "place": {
+    "jax": [
+     -10,
+     4,
+     90
+    ],
+    "skye": [
+     6,
+     3,
+     -90
+    ],
+    "kai": [
+     12,
+     6,
+     -90
+    ],
+    "tess": [
+     -16,
+     7,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -3,
+      9
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "run",
+     "to": [
+      3,
+      10
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "skye",
+     "do": "hide",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      20,
+      12
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      -26,
+      10
+     ],
+     "at": 0.1,
+     "stop": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.7
+    ],
+    [
+     "thud",
+     "w7",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 9
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w3",
+     "az": 20
+    },
+    {
+     "on": {
+      "x": 4,
+      "y": 8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everybody's running, but I'm standing up.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "jax": [
+     -6,
+     -6,
+     0
+    ],
+    "remy": [
+     -1,
+     -7,
+     0
+    ],
+    "skye": [
+     4,
+     -6,
+     0
+    ],
+    "kai": [
+     9,
+     -7,
+     0
+    ],
+    "tess": [
+     -11,
+     -5,
+     0
+    ],
+    "me": [
+     0,
+     9,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -10,
+      20
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "remy",
+     "do": "run",
+     "to": [
+      -6,
+      3
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "remy",
+     "do": "fall",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "skye",
+     "do": "run",
+     "to": [
+      8,
+      22
+     ],
+     "at": 0.15,
+     "stop": false
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      16,
+      20
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      -20,
+      18
+     ],
+     "at": 0.2,
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "dx": 0,
+     "dy": -4,
+     "height": 7,
+     "at": 2.6
+    },
+    {
+     "who": "me",
+     "do": "fall_back",
+     "at": 5.6
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 3.0,
+     "from": "me",
+     "to": [
+      0,
+      -32
+     ],
+     "z_to": 29,
+     "color": "#ff7a1a",
+     "dur": 0.6,
+     "size": 1.4,
+     "power": 1.6,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "fire",
+     "at": 3.8,
+     "from": "me",
+     "to": [
+      0,
+      -32
+     ],
+     "z_to": 33,
+     "color": "#ff7a1a",
+     "dur": 0.6,
+     "size": 1.4,
+     "power": 1.6,
+     "cast_pose": "point"
+    },
+    {
+     "kind": "bolt",
+     "at": 5.3,
+     "from": [
+      0,
+      -34
+     ],
+     "z": 29,
+     "to": "me",
+     "color": "#ff2a3a",
+     "dur": 0.5,
+     "size": 1.2,
+     "power": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     2.6,
+     0.9
+    ],
+    [
+     "thud",
+     5.6,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 160,
+     "at": 2.6,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": 3.05,
+     "az": 70,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 4.6,
+     "az": 0
+    },
+    {
+     "size": "wide",
+     "height": "high",
+     "az": 180,
+     "at": 5.5,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Don't look back. Don't you dare lose.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "mia": [
+     4,
+     -3,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "lie",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "high",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w3",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "xclose",
+     "height": "high",
+     "az": 20,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "They need a hero, and it has to be you.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "mia": [
+     4,
+     -3,
+     -30
+    ],
+    "jax": [
+     -8,
+     -7,
+     10
+    ],
+    "skye": [
+     8,
+     -8,
+     -10
+    ],
+    "kai": [
+     -3,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "lie",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "sob"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -30,
+     "at": "w4",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w7",
+     "world_az": true,
+     "on": "jax"
+    },
+    {
+     "size": "xclose",
+     "height": "high",
+     "az": 10,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Stand up, stand up.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "mia": [
+     4,
+     -3,
+     -30
+    ],
+    "jax": [
+     -8,
+     -7,
+     10
+    ],
+    "skye": [
+     8,
+     -8,
+     -10
+    ],
+    "kai": [
+     -3,
+     -10,
+     0
+    ],
+    "tess": [
+     -13,
+     -9,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "lie",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "get_up",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "world_az": true,
+     "on": "jax"
+    },
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w2",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "This town needs you now.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "mia": [
+     4,
+     -3,
+     -30
+    ],
+    "jax": [
+     -8,
+     -7,
+     10
+    ],
+    "skye": [
+     8,
+     -8,
+     -10
+    ],
+    "kai": [
+     -3,
+     -10,
+     0
+    ],
+    "tess": [
+     -13,
+     -9,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "neutral",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.0,
+     "face": "scream"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.1,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "scream"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.30000000000000004,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w3",
+     "world_az": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "Stand up, stand up. Never take a bow.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 3.2,
+     "size": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "at": "w2",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "All my life, I was nobody.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -15,
+     "nod": 15,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Now I'm all they've got.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 2.6,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 150,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Hear the city calling, calling out your name.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.4,
+     "flap_amp": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 7.5,
+     "size": 2.0
+    },
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": [
+      0,
+      -34
+     ],
+     "z": 35,
+     "to": [
+      6,
+      -10
+     ],
+     "z_to": 0,
+     "color": "#ff2a3a",
+     "dur": 0.6,
+     "size": 1.0,
+     "power": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 200,
+     "at": "w2",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w4",
+     "az": 0
+    },
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": "w5",
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": 6.2,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "One hero, one fire, one town to protect.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "fly",
+     "to": [
+      0,
+      -16
+     ],
+     "height": 16,
+     "at": 0,
+     "until": "end",
+     "land": false
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": "w2",
+     "from": "me",
+     "to": [
+      0,
+      -32
+     ],
+     "z_to": 31,
+     "color": "#ff7a1a",
+     "dur": 0.7,
+     "size": 1.8,
+     "power": 1.8,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "fire",
+     "at": "w4",
+     "from": "me",
+     "to": [
+      0,
+      -32
+     ],
+     "z_to": 35,
+     "color": "#ffd23a",
+     "dur": 0.7,
+     "size": 1.8,
+     "power": 1.8,
+     "cast_pose": "point"
+    },
+    {
+     "kind": "fire",
+     "at": "w6",
+     "from": "me",
+     "to": [
+      0,
+      -32
+     ],
+     "z_to": 33,
+     "color": "#ff2a3a",
+     "dur": 0.9,
+     "size": 2.0,
+     "power": 1.8,
+     "cast_pose": "hold_forward"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 170,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w2+0.05",
+     "az": 70,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": "w4",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:2",
+     "size": "wide",
+     "height": "chest",
+     "at": "w6+0.05",
+     "az": -70,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 6.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Burn the shadow down.",
+   "set": "ct_plaza",
+   "look": "ct_dark",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.8,
+     "hover": 0.0,
+     "flap": 2.0,
+     "flap_amp": 30,
+     "scale_keys": [
+      [
+       "w2",
+       1.0
+      ],
+      [
+       "end",
+       0.05
+      ]
+     ],
+     "z_keys": [
+      [
+       "w2",
+       0
+      ],
+      [
+       "end",
+       -6
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0,
+     "from": [
+      0,
+      -26
+     ],
+     "z": 29,
+     "to": [
+      0,
+      -34
+     ],
+     "z_to": 29,
+     "color": "#ffd23a",
+     "dur": 2.6,
+     "size": 2.4,
+     "power": 2.0,
+     "aim": false
+    },
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -30
+     ],
+     "color": "#ffd23a",
+     "dur": 2.2,
+     "size": 2.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     "w3",
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "king",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      24,
+      10,
+      54
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -34,
+      44
+     ],
+     "size": [
+      12,
+      9,
+      12
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w2",
+     "az": 0
+    },
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": "w3",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Criminal town",
+   "set": "ct_plaza",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ],
+    "mia": [
+     4,
+     1,
+     -30
+    ],
+    "jax": [
+     -7,
+     -5,
+     10
+    ],
+    "skye": [
+     7,
+     -6,
+     -10
+    ],
+    "kai": [
+     -2,
+     -8,
+     0
+    ],
+    "tess": [
+     -12,
+     -6,
+     15
+    ],
+    "remy": [
+     12,
+     -5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "drop",
+     "height": 12,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0.6
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5,
+     "at": 0.4
+    },
+    {
+     "who": "skye",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5,
+     "at": 0.55
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5,
+     "at": 0.7
+    },
+    {
+     "who": "tess",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5,
+     "at": 0.85
+    },
+    {
+     "who": "remy",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5,
+     "at": 1.0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w1",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "in this town.",
+   "set": "ct_towertop",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -1.2,
+     -2,
+     0
+    ],
+    "mia": [
+     2.2,
+     -1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 20,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w2",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

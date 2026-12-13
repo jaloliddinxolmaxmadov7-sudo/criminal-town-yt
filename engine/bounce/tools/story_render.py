@@ -36,6 +36,11 @@ ap.add_argument("--grade", default="vivid", help="colour grade preset from grade
 ap.add_argument("--music-db", default="21", help="music bed level under the voice, dB")
 args = ap.parse_args()
 clip = os.path.abspath(args.clip)
+_pj = os.path.join(clip, "post.json")             # per-clip overrides (song videos: music up front)
+if os.path.exists(_pj):
+    _po = json.load(open(_pj))
+    if "music_db" in _po:
+        args.music_db = str(_po["music_db"])
 
 spec = importlib.util.spec_from_file_location("story", os.path.join(clip, "story.py"))
 story = importlib.util.module_from_spec(spec)
@@ -115,6 +120,8 @@ for k, w in enumerate(words):
     text = w.strip('".,!?;:¿¡').lower()
     if text:
         caps.append([t0, t1, text, "word"])
+if os.path.exists(os.path.join(clip, "kinetic.json")):   # music video: lyric text comes from tools/kinetic.py
+    caps = []
 data = dict(fps=FPS, captions=caps, effects=[])
 post.captions(fdir, data)
 
