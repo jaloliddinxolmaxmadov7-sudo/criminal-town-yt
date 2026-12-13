@@ -1,0 +1,3 @@
+{"use": "Aurelis night market street at night: stalls, red and gold lantern strings over the road, banners, chase",
+ "look": "ct_dark", "surface": "concrete", "ambience": null, "stage": [-30, -4, 30, 10],
+ "lanes": [[-90, 1.0, 90, 1.0], [-90, 5.0, 90, 5.0]], "spots": [[-20, -8, 20], [20, -8, -20]]}

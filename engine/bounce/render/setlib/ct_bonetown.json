@@ -1,0 +1,3 @@
+{"use": "BONE TOWN: dark Halloween city, bone-roof houses, bone arches, bone heaps, giant bone mountain at the back, pumpkins",
+ "look": "ct_halloween", "surface": "concrete", "ambience": null, "stage": [-20, -8, 20, 9],
+ "lanes": [[-70, 0.0, 70, 0.0], [-70, 5.0, 70, 5.0]], "spots": [[-24, -8, 20], [22, -9, -20]]}

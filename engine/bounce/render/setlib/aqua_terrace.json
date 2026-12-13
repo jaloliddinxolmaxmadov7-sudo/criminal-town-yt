@@ -1,0 +1,15 @@
+{
+  "use": "the mayor's golden terrace high above the other-world city (helipad, gold)",
+  "look": "alien",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -28,
+    -14,
+    28,
+    20
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

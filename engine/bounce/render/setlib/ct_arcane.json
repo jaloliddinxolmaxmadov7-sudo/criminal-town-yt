@@ -1,0 +1,3 @@
+{"use": "AURELIS magic city floating on clouds: rune plaza, arcane spires, statue of Soul, potion stalls, flying lanterns, portal, creature townsfolk, magic",
+ "look": "ct_mystery", "surface": "concrete", "ambience": null, "stage": [-20, -8, 20, 10],
+ "lanes": [[-60, 3.0, 60, 3.0], [-60, 9.0, 60, 9.0]], "spots": [[-14, -8, 20], [14, -8, -20], [-16, 6, 60], [16, 6, -60]]}

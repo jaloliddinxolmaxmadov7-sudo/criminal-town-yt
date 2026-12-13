@@ -1,0 +1,3 @@
+{"use": "magic academy courtyard: grand hall, banners, training dummies, duel rune ring, students, training, bullying",
+ "look": "ct_mystery", "surface": "concrete", "ambience": null, "stage": [-20, -8, 20, 10],
+ "lanes": [[-60, 4.0, 60, 4.0]], "spots": [[-12, -6, 20], [12, -6, -20], [-14, 5, 70], [14, 5, -70]]}

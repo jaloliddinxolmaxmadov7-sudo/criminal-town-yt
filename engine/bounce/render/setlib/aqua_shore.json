@@ -1,0 +1,60 @@
+{
+  "use": "another world: the plaza on the shore of the giant glowing lake, city all around (looks alien / alien_night)",
+  "look": "alien",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -9,
+    24,
+    14
+  ],
+  "regions": [],
+  "lanes": [
+    [
+      -60,
+      -10.5,
+      60,
+      -10.5
+    ],
+    [
+      -60,
+      17,
+      60,
+      17
+    ],
+    [
+      -60,
+      23,
+      60,
+      23
+    ]
+  ],
+  "spots": [
+    [
+      -19,
+      9,
+      200
+    ],
+    [
+      20,
+      10,
+      160
+    ],
+    [
+      -17,
+      15,
+      215
+    ],
+    [
+      21,
+      -8,
+      20
+    ],
+    [
+      -22,
+      -7,
+      -20
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+name: render-segments
+# Renders the segments of one Town Story Engine clip in parallel (one job per segment).
+# Started by Claude with: gh workflow run render.yml -f clip=bones -f segs=0,1,2 ...
+on:
+  workflow_dispatch:
+    inputs:
+      clip: {description: "clip folder under engine/bounce/clips", required: true}
+      segs: {description: "comma-separated segment numbers", required: true}
+      res: {description: "render size", default: "432x768"}
+      samples: {description: "EEVEE samples", default: "4"}
+jobs:
+  seg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        seg: ${{ fromJSON(format('[{0}]', inputs.segs)) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/requirements.txt
+      - name: system libraries (software OpenGL for EEVEE)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libgl1-mesa-dri libegl-mesa0 libxkbcommon0 libxkbcommon-x11-0 libsm6 libxrender1 libxi6 libxxf86vm1 libxfixes3 ffmpeg >/dev/null
+      - name: python packages
+        run: pip install -q bpy==5.0.1 numpy pillow
+      - name: blender shim + settings
+        working-directory: engine
+        run: |
+          mkdir -p bin
+          cat > bin/blender <<'PY'
+          #!/usr/bin/env python
+          import sys, runpy
+          args = sys.argv[1:]
+          script = expr = None
+          i = 0
+          while i < len(args):
+              a = args[i]
+              if a == "--": break
+              if a in ("--python", "-P"): script = args[i+1]; i += 2; continue
+              if a == "--python-expr": expr = args[i+1]; i += 2; continue
+              if a in ("--version", "-v"):
+                  import bpy; print("Blender", bpy.app.version_string); sys.exit(0)
+              i += 1
+          import bpy
+          sys.argv = ["blender"] + args
+          if expr: exec(compile(expr, "<expr>", "exec"), {"__name__": "__main__"})
+          if script: runpy.run_path(script, run_name="__main__")
+          PY
+          sed -i "1s|.*|#!$(which python)|" bin/blender
+          chmod +x bin/blender
+          echo "{\"blender\": \"$PWD/bin/blender\", \"render_jobs\": 1}" > settings.json
+      - name: render segment ${{ matrix.seg }}
+        working-directory: engine
+        run: python bounce/tools/story_render.py bounce/clips/${{ inputs.clip }} --res ${{ inputs.res }} --samples ${{ inputs.samples }} --jobs 1 --segs ${{ matrix.seg }} || true
+      - name: check
+        working-directory: engine
+        run: test -f bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}/bake.json && ls bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: |
+            engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}/bake.json
+            engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}/frames/
+          retention-days: 3
+          compression-level: 1

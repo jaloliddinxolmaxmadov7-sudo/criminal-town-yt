@@ -1,0 +1,1045 @@
+"""CRIMINAL TOWN world kit (2026-12-12): a supernatural, crowded, never-boring city.
+
+Leaning towers with terracotta domes, houses stacked crookedly on houses, upside-down houses floating on rocks,
+a giant floating clock, glowing mushrooms the size of trees, crystal clusters, spiral stairs to nowhere,
+eye-lamps, balloon bunches, two moons. Every set fills its sides and the camera side, so no angle is empty.
+Actors stand around the origin; the default camera comes from +y.
+"""
+import math
+
+import sets as S
+from sets import Batch, mat, emit_mat, _noise_mat, plane
+
+try:
+    import aqua_kit as A
+except Exception:
+    A = None
+
+
+def tmat(name, kind, tile=8.0, tint="#ffffff", mix=0.0, rough=0.85, normal=0.7, emit=0.0):
+    """Textured material from assets/textures/<kind>_col/_nrm.jpg (the owner's CC0 set: bricks, plaster, paving,
+    woodfloor, wallpaper, fabric, concrete2, asphalt2), box-projected so walls and floors both tile, tinted."""
+    import bpy
+    import os
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (1.0 / tile,) * 3
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    col = nt.nodes.new("ShaderNodeTexImage")
+    col.image = bpy.data.images.load(os.path.join(S.TEX, kind + "_col.jpg"), check_existing=True)
+    col.projection = "BOX"
+    col.projection_blend = 0.2
+    nt.links.new(mp.outputs["Vector"], col.inputs["Vector"])
+    out = col.outputs["Color"]
+    if mix > 0:
+        mx = nt.nodes.new("ShaderNodeMix")
+        mx.data_type = "RGBA"
+        mx.blend_type = "MULTIPLY"
+        mx.inputs[0].default_value = mix
+        nt.links.new(out, mx.inputs[6])
+        mx.inputs[7].default_value = S.hexcol(tint)
+        out = mx.outputs[2]
+    nt.links.new(out, b.inputs["Base Color"])
+    if normal > 0:
+        nm = nt.nodes.new("ShaderNodeTexImage")
+        nm.image = bpy.data.images.load(os.path.join(S.TEX, kind + "_nrm.jpg"), check_existing=True)
+        nm.image.colorspace_settings.name = "Non-Color"
+        nm.projection = "BOX"
+        nm.projection_blend = 0.2
+        nt.links.new(mp.outputs["Vector"], nm.inputs["Vector"])
+        nmap = nt.nodes.new("ShaderNodeNormalMap")
+        nmap.inputs["Strength"].default_value = normal
+        nt.links.new(nm.outputs["Color"], nmap.inputs["Color"])
+        nt.links.new(nmap.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+MOODS = {   # wall colours per mood: "weird" (bright, happy endings), "mystery" (muted, dusty), "dark" (night, cold)
+    "weird": ("#f29a5a", "#6fd0e8", "#f07c9c", "#9be07a", "#f5d46b", "#b98ef0", "#f7efe0", "#ff8a5c", "#5fc8a8", "#e86ad0"),
+    "mystery": ("#b8826a", "#6f9aa8", "#a07888", "#88a070", "#c8b07a", "#8a78a8", "#d8cdb8", "#b0705a", "#5f8a80", "#9a6a90"),
+    "dark": ("#5a5470", "#3f5a6a", "#6a4a5a", "#4a5a48", "#6a6248", "#4a4068", "#8a8478", "#6a4038", "#3a5a54", "#5a3a5a"),
+}
+
+
+def mood_of(lk):
+    return lk.get("mood") or ("dark" if lk.get("night") else "weird")
+
+
+def materials(lk):
+    mood = mood_of(lk)
+    pal = MOODS[mood]
+    dim = {"weird": 1.0, "mystery": 0.75, "dark": 0.5}[mood]
+    m = dict(
+        terra=tmat("ct_terra_" + mood, "plaster", 6, "#c9653a", 0.85), terra2=mat("ct_terra2", "#e0844e", 0.55),
+        cream=tmat("ct_cream_" + mood, "plaster", 6, "#f6ead2", 0.5), sand=tmat("ct_sand_" + mood, "concrete2", 10, "#e9c79a", 0.6),
+        dark=mat("ct_dark", "#2c2235", 0.6), wood=tmat("ct_wood", "woodfloor", 4, "#9a6a4a", 0.3),
+        gold=mat("ct_gold", "#f0c050", 0.3), rock=tmat("ct_rock", "concrete2", 8, "#8a7a9a", 0.6),
+        grass=mat("ct_grass", "#5fd08a" if mood == "weird" else "#4a8a62", 0.8), stem=mat("ct_stem", "#f2e6d0", 0.7),
+        water=mat("ct_water", "#5fe0e6", 0.1), win=emit_mat("ct_win", "#ffe6a0", 0.9 if mood == "weird" else 2.2),
+        eye=emit_mat("ct_eye", "#fffbe6", 2.2), pupil=mat("ct_pupil", "#1a1020", 0.3),
+        brick=tmat("ct_brick_" + mood, "bricks", 6, "#ffffff", 0.0), fabric=tmat("ct_fabric", "fabric", 3, "#c04a4a", 0.6),
+        wallpaper=tmat("ct_wallpaper", "wallpaper", 5), paving=tmat("ct_paving_" + mood, "paving", 10),
+        asphalt=tmat("ct_asphalt", "asphalt2", 12),
+    )
+    walls = []
+    for i, c in enumerate(pal):
+        kind = "bricks" if i % 3 == 2 else "plaster"
+        walls.append(tmat("ct_w%d_%s" % (i, mood), kind, 6 if kind == "plaster" else 5, c, 0.85 if kind == "plaster" else 0.55))
+    m["walls"] = walls
+    capcols = ("#ff4f7a", "#ffb03a", "#a06aff", "#3ae0c0", "#ff6ad5")
+    m["caps"] = [emit_mat("ct_cap%d" % i, c, 0.35 if mood == "weird" else 0.9) for i, c in enumerate(capcols)]
+    m["dots"] = emit_mat("ct_dots", "#fff6c8", 1.2)
+    m["crystal"] = [emit_mat("ct_cr%d" % i, c, 1.1 if mood == "weird" else 2.0) for i, c in enumerate(("#7af0ff", "#ff7ae0", "#b0ff6a", "#ffd36a"))]
+    m["balloon"] = [mat("ct_bl%d" % i, c, 0.35) for i, c in enumerate(("#ff4f5a", "#ffd23a", "#4fc0ff", "#9a6aff", "#5fe07a"))]
+    return m
+
+
+def dome(B, x, y, z, r, mm, sides=12, steps=5):
+    for k in range(steps):
+        a0, a1 = math.pi / 2 * k / steps, math.pi / 2 * (k + 1) / steps
+        B.cone((x, y, z + r * math.sin(a0)), r * math.cos(a0), r * math.cos(a1), r * (math.sin(a1) - math.sin(a0)), mm, sides=sides)
+
+
+def windows(B, m, x, y, w, d, z0, z1, yaw=0.0):
+    c, s = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+    z = z0 + 2.2
+    while z < z1 - 1.2:
+        for u in (-w / 4, w / 4):
+            B.box((x + u * c - (d / 2 + 0.05) * s, y + u * s + (d / 2 + 0.05) * c, z), (1.3, 0.12, 1.5), m["win"], yaw=yaw)
+        z += 3.3
+
+
+def leaning_tower(B, m, rng, x, y, h=30.0, lean=0.35, w=6.0, z0=0.0):
+    """A tower built of shrinking blocks that drift sideways as it rises; terracotta dome and gold ball on top."""
+    n = int(h / 4.0); dx = 0.0; zz = z0; ww = w
+    c = m["walls"][rng.randrange(len(m["walls"]))]
+    for k in range(n):
+        B.box((x + dx, y, zz + 2.0), (ww, ww, 4.0), c if k % 3 else m["cream"])
+        B.box((x + dx, y + ww / 2 + 0.05, zz + 2.2), (1.2, 0.12, 1.5), m["win"])
+        zz += 4.0; dx += lean * rng.uniform(0.6, 1.4); ww *= 0.97
+    B.box((x + dx, y, zz + 0.4), (ww + 1.2, ww + 1.2, 0.8), m["cream"])
+    dome(B, x + dx, y, zz + 0.8, ww * 0.55, m["terra"])
+    B.box((x + dx, y, zz + 0.8 + ww * 0.55 + 0.4), (0.9, 0.9, 0.9), m["gold"])
+
+
+def stack_house(B, m, rng, x, y, z0=0.0, levels=None, s=1.0):
+    """Houses piled on houses, each one twisted and shifted; little roofs and chimneys."""
+    levels = levels or rng.randint(2, 5)
+    zz = z0; yaw = 0.0; ox = 0.0
+    for k in range(levels):
+        w, d, h = rng.uniform(6, 9) * s, rng.uniform(6, 8) * s, rng.uniform(4.5, 6.5) * s
+        c = m["walls"][rng.randrange(len(m["walls"]))]
+        B.box((x + ox, y, zz + h / 2), (w, d, h), c, yaw=yaw)
+        windows(B, m, x + ox, y, w, d, zz, zz + h, yaw)
+        B.box((x + ox, y, zz + h + 0.25), (w + 0.6, d + 0.6, 0.5), m["cream"], yaw=yaw)
+        zz += h + 0.5; yaw += rng.uniform(-18, 18); ox += rng.uniform(-1.6, 1.6) * s
+    if rng.random() < 0.5:
+        dome(B, x + ox, y, zz, 2.6 * s, m["terra"], sides=10, steps=4)
+    else:
+        B.cone((x + ox, y, zz), 4.0 * s, 0.0, 3.5 * s, m["terra2"], sides=4, rot=math.radians(45 + yaw))
+    B.box((x + ox + 1.5 * s, y, zz + 2.0 * s), (0.9 * s, 0.9 * s, 3.0 * s), m["dark"])
+
+
+def rock(B, m, x, y, z, r):
+    """Floating rock island: flat grassy top, jagged cone underneath."""
+    B.cone((x, y, z - r * 1.6), 0.2, r, r * 1.6, m["rock"], sides=8)
+    B.cone((x, y, z), r, r * 0.98, 0.6, m["grass"], sides=8)
+
+
+def float_house(B, m, rng, x, y, z, upside=False, r=6.0):
+    if upside:          # rock on top, house hanging under it
+        B.cone((x, y, z), r, 0.2, r * 1.4, m["rock"], sides=8)
+        B.cone((x, y, z - 0.5), r * 0.98, r, 0.5, m["grass"], sides=8)
+        c = m["walls"][rng.randrange(len(m["walls"]))]
+        B.box((x, y, z - 3.5), (7, 6, 5), c)
+        B.box((x, y + 3.05, z - 3.5), (1.4, 0.12, 1.6), m["win"])
+        B.cone((x, y, z - 6.0), 0.1, 4.6, 0.0001 + 3.0, m["terra"], sides=4, rot=math.radians(45))
+    else:
+        rock(B, m, x, y, z, r)
+        stack_house(B, m, rng, x, y, z + 0.6, levels=rng.randint(1, 3), s=0.8)
+
+
+def mushroom(B, m, rng, x, y, h=8.0, r=5.0):
+    B.cone((x, y, 0), r * 0.32, r * 0.22, h, m["stem"], sides=10)
+    cap = m["caps"][rng.randrange(len(m["caps"]))]
+    B.cone((x, y, h - 0.2), r, r * 0.75, 1.2, cap, sides=14)
+    B.cone((x, y, h + 1.0), r * 0.75, 0.0, r * 0.55, cap, sides=14)
+    for k in range(6):
+        a = rng.uniform(0, 2 * math.pi)
+        B.box((x + math.cos(a) * r * 0.55, y + math.sin(a) * r * 0.55, h + 1.3), (0.7, 0.7, 0.5), m["dots"])
+
+
+def crystals(B, m, rng, x, y, s=1.0):
+    for k in range(rng.randint(3, 6)):
+        a = rng.uniform(0, 2 * math.pi); d = rng.uniform(0, 1.6) * s
+        h = rng.uniform(2.5, 6.0) * s
+        B.cone((x + math.cos(a) * d, y + math.sin(a) * d, 0), 0.7 * s, 0.0, h, m["crystal"][rng.randrange(4)], sides=5)
+
+
+def eye_lamp(B, m, x, y, h=7.0):
+    B.cone((x, y, 0), 0.45, 0.3, h, m["dark"], sides=6)
+    B.box((x, y, h + 0.8), (1.6, 1.6, 1.6), m["eye"])
+    B.box((x, y + 0.82, h + 0.8), (0.7, 0.05, 0.7), m["pupil"])
+
+
+def balloons(B, m, rng, x, y, z0=4.0):
+    for k in range(rng.randint(3, 5)):
+        bx, by, bz = x + rng.uniform(-1.2, 1.2), y + rng.uniform(-1.2, 1.2), z0 + rng.uniform(4, 7)
+        B.box((bx, by, bz), (1.4, 1.4, 1.7), m["balloon"][rng.randrange(5)])
+        B.box(((bx + x) / 2, (by + y) / 2, (bz + z0) / 2), (0.06, 0.06, bz - z0), m["dark"])
+
+
+def spiral_stair(B, m, x, y, h=16.0, r=3.0):
+    n = int(h / 0.7)
+    for k in range(n):
+        a = k * 0.45
+        B.box((x + math.cos(a) * r, y + math.sin(a) * r, 0.35 + k * 0.7), (2.2, 1.2, 0.35), m["cream"], yaw=math.degrees(a))
+    B.cone((x, y, 0), 0.5, 0.5, h, m["terra"], sides=8)
+
+
+def giant_clock(B, m, x, y, z, r=7.0):
+    """A clock face floating in the sky with no tower under it."""
+    B.cone((x, y - 0.6, z - r), r, r, 0.0001, m["cream"], sides=24)
+    for k in range(12):
+        a = k * math.pi / 6
+        B.box((x + math.cos(a) * r * 0.82, y, z + math.sin(a) * r * 0.82), (0.6, 0.4, 0.6), m["dark"])
+    B.box((x, y + 0.3, z + r * 0.3), (0.5, 0.3, r * 0.6), m["dark"])
+    B.box((x + r * 0.22, y + 0.3, z), (r * 0.45, 0.3, 0.5), m["dark"])
+
+
+def clock_disc(x, y, z, r=7.0):
+    """Upright disc for the giant clock (bmesh circle facing +y)."""
+    try:
+        import bpy, bmesh
+    except Exception:
+        return
+    me = bpy.data.meshes.new("ct_clock")
+    bm = bmesh.new()
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=32, radius1=r, radius2=r, depth=0.8)
+    bm.to_mesh(me); bm.free()
+    me.materials.append(mat("ct_clockface", "#fff6e0", 0.4))
+    ob = bpy.data.objects.new("ct_clock", me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.location = (x, y, z); ob.rotation_euler = (math.radians(90), 0, 0)
+    me2 = bpy.data.meshes.new("ct_clockrim")
+    bm = bmesh.new()
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=32, radius1=r + 0.8, radius2=r + 0.8, depth=0.5)
+    bm.to_mesh(me2); bm.free()
+    me2.materials.append(mat("ct_gold2", "#f0c050", 0.3))
+    ob2 = bpy.data.objects.new("ct_clockrim", me2)
+    bpy.context.scene.collection.objects.link(ob2)
+    ob2.location = (x, y - 0.3, z); ob2.rotation_euler = (math.radians(90), 0, 0)
+
+
+def clutter(B, m, rng, x0, y0, x1, y1, n=30, keep=None):
+    """Small street things: barrels, crates, flower pots, benches, signposts, glowing orbs on sticks."""
+    for _ in range(n):
+        x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
+        if keep and keep[0] < x < keep[2] and keep[1] < y < keep[3]:
+            continue
+        if y > -9 and abs(x) < 30:          # never where the camera stands
+            continue
+        k = rng.randrange(6)
+        if k == 0:
+            B.cone((x, y, 0), 0.8, 0.8, 1.6, m["wood"], sides=8)
+        elif k == 1:
+            B.box((x, y, 0.6), (1.2, 1.2, 1.2), m["wood"], yaw=rng.uniform(0, 90))
+        elif k == 2:
+            B.cone((x, y, 0), 0.6, 0.8, 1.0, m["terra"], sides=8)
+            B.box((x, y, 1.4), (1.2, 1.2, 0.9), m["grass"])
+        elif k == 3:
+            B.box((x, y, 0.9), (3.2, 1.0, 0.25), m["wood"]); B.box((x, y - 0.45, 1.5), (3.2, 0.2, 1.0), m["wood"])
+        elif k == 4:
+            B.box((x, y, 1.6), (0.25, 0.25, 3.2), m["dark"]); B.box((x + 0.8, y, 2.9), (1.8, 0.15, 0.7), m["walls"][rng.randrange(10)])
+        else:
+            B.box((x, y, 1.0), (0.15, 0.15, 2.0), m["dark"]); B.box((x, y, 2.3), (0.7, 0.7, 0.7), m["crystal"][rng.randrange(4)])
+
+
+def surround(B, m, rng, r0=58.0, r1=80.0, n=46, a0=-25.0, a1=205.0):
+    """Ring of stacked houses, leaning towers and giant mushrooms on the sides and the camera side."""
+    for k in range(n):
+        a = math.radians(a0 + (a1 - a0) * k / n)
+        r = rng.uniform(r0, r1)
+        x, y = r * math.cos(a), r * math.sin(a)
+        t = rng.random()
+        if t < 0.55:
+            stack_house(B, m, rng, x, y)
+        elif t < 0.75:
+            leaning_tower(B, m, rng, x, y, h=rng.uniform(18, 30), lean=rng.uniform(-0.5, 0.5), w=5.0)
+        else:
+            mushroom(B, m, rng, x, y, h=rng.uniform(9, 16), r=rng.uniform(4, 7))
+
+
+def skyline(B, m, rng, y0=-60.0, rows=4):
+    """Rows of crooked towers and stacked houses climbing behind the set (-y)."""
+    for row in range(rows):
+        y, z0 = y0 - row * 20, row * 4.0
+        x = -140.0 + rng.uniform(0, 8)
+        while x < 140:
+            t = rng.random()
+            if t < 0.6:
+                stack_house(B, m, rng, x, y, z0=z0, s=rng.uniform(0.9, 1.3))
+            elif t < 0.85:
+                leaning_tower(B, m, rng, x, y, h=rng.uniform(24, 46), lean=rng.uniform(-0.6, 0.6), w=6.5, z0=z0)
+            else:
+                mushroom(B, m, rng, x, y, h=rng.uniform(14, 24), r=rng.uniform(6, 10))
+            x += rng.uniform(9, 15)
+        B.box((0, y - 9, z0 + 1.0), (300, 10, 2.0 + row * 2.5), m["sand"])
+
+
+def sky_stuff(B, m, rng):
+    """Floating houses (some upside down), rocks, and the two moons."""
+    for k in range(9):
+        x, y, z = rng.uniform(-110, 110), rng.uniform(-150, -70), rng.uniform(40, 75)
+        float_house(B, m, rng, x, y, z, upside=(k % 3 == 0), r=rng.uniform(5, 8))
+    for k in range(10):
+        rock(B, m, rng.uniform(-130, 130), rng.uniform(-160, 60), rng.uniform(30, 80), rng.uniform(2, 4))
+    if A is not None:
+        A.planet(-90, -260, 120, 26, color="#7ff0b0", ring="#ffe6a0")
+        A.planet(120, -300, 70, 14, color="#ff8ab8", ring="#fff0d0")
+
+
+def ground(m, tile_a, tile_b, scale=22.0):
+    plane("ct_floor", -900, -900, 900, 900, 0.0, _noise_mat("ct_far", "#c99e86", "#d9b09a", scale=60.0))
+    return _noise_mat("ct_tiles_" + tile_a, tile_a, tile_b, scale=scale, rough=0.8, bump=0.12)
+
+
+# ------------------------------------------------------------------ sets
+
+def plaza(rng, lk):
+    m = materials(lk)
+    ground(m, "#b9a08c", "#c3ab96")
+    G = Batch("ct_g")
+    G.box((0, -4, 0.04), (130, 70, 0.08), m["paving"])
+    for k in range(-7, 8):
+        G.box((k * 9.0, -4, 0.09), (0.4, 70, 0.02), m["terra"])
+    G.cone((0, -4, 0.1), 7.0, 7.0, 0.03, m["terra2"], sides=24)
+    G.build()
+    B = Batch("ct_plaza")
+    # crooked clock tower with the giant clock floating above it
+    leaning_tower(B, m, rng, 0, -36, h=28, lean=0.25, w=7.5)
+    giant_clock(B, m, 0, -37.0, 46.0, r=8.0)
+    clock_disc(0, -37.6, 46.0, r=8.0)
+    for sx in (-1, 1):
+        stack_house(B, m, rng, sx * 16, -32, levels=4, s=1.2)
+        leaning_tower(B, m, rng, sx * 30, -38, h=34, lean=-sx * 0.45, w=6)
+        spiral_stair(B, m, sx * 40, -22, h=18)
+        mushroom(B, m, rng, sx * 26, -14, h=11, r=5.5)
+        mushroom(B, m, rng, sx * 34, 2, h=8, r=4.0)
+        crystals(B, m, rng, sx * 20, -8, 1.2)
+        crystals(B, m, rng, sx * 44, 8, 1.4)
+        for k in range(3):
+            stack_house(B, m, rng, sx * (52 + rng.uniform(0, 5)), -20 + k * 15, levels=rng.randint(2, 4))
+        balloons(B, m, rng, sx * 13, -10)
+    for x in (-18, -9, 9, 18):
+        eye_lamp(B, m, x, -12)
+    # fountain with a floating ball of water
+    B.cone((-24, 0, 0), 4.0, 4.0, 1.0, m["cream"], sides=16)
+    B.cone((-24, 0, 0.98), 3.4, 3.4, 0.05, m["water"], sides=16)
+    B.box((-24, 0, 6.0), (2.6, 2.6, 2.6), m["water"])
+    clutter(B, m, rng, -40, -20, 40, 20, n=40, keep=(-22, -9, 22, 12))
+    skyline(B, m, rng)
+    surround(B, m, rng)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def grove(rng, lk):
+    """Glowing mushroom garden: hedges and round bushes (good hiding spots), a pond, a crooked tree house."""
+    m = materials(lk)
+    tiles = ground(m, "#6fd08a", "#86e0a0", scale=14.0)
+    G = Batch("ct_g")
+    G.box((0, -4, 0.04), (140, 80, 0.08), tiles)
+    path = _noise_mat("ct_path", "#e9c79a", "#f3d7b0", scale=30.0)
+    G.box((0, 1.5, 0.09), (140, 6.0, 0.03), path)
+    G.cone((-26, -10, 0.1), 7, 7, 0.04, m["water"], sides=20)
+    G.build()
+    B = Batch("ct_grove")
+    hedge = mat("ct_hedge", "#3a9a5a", 0.85)
+    for x in range(-60, 61, 6):
+        if abs(x) > 6:
+            B.box((x, -14, 1.6), (5.6, 2.2, 3.2), hedge)
+    for k in range(14):
+        x, y = rng.uniform(-50, 50), rng.uniform(-30, -16)
+        mushroom(B, m, rng, x, y, h=rng.uniform(6, 15), r=rng.uniform(3, 7))
+    for k in range(10):
+        crystals(B, m, rng, rng.uniform(-55, 55), rng.uniform(-28, 18), rng.uniform(0.8, 1.5))
+    # crooked tree house
+    B.cone((30, -24, 0), 2.0, 1.4, 16, m["wood"], sides=8)
+    stack_house(B, m, rng, 31, -24, z0=14, levels=2, s=0.8)
+    spiral_stair(B, m, -38, -20, h=14)
+    for x in (-14, 14):
+        eye_lamp(B, m, x, -6)
+    balloons(B, m, rng, 20, -10)
+    clutter(B, m, rng, -45, -12, 45, 20, n=26, keep=(-20, -6, 20, 12))
+    skyline(B, m, rng, y0=-55, rows=3)
+    surround(B, m, rng)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def lane(rng, lk):
+    """Crooked street along x: piled-up houses on both far sides, a stone path, lanterns floating overhead,
+    an upside-down house hanging above the street."""
+    m = materials(lk)
+    tiles = ground(m, "#b9a0c8", "#cdb6dc", scale=18.0)
+    G = Batch("ct_g")
+    G.box((0, 0, 0.04), (160, 70, 0.08), tiles)
+    G.box((0, 2, 0.09), (160, 9.0, 0.03), m["asphalt"])
+    G.box((0, -5.5, 0.12), (160, 4.0, 0.25), m["paving"])
+    G.box((0, 9.5, 0.12), (160, 4.0, 0.25), m["paving"])
+    G.build()
+    B = Batch("ct_lane")
+    x = -80.0
+    while x < 80:
+        if abs(x) > 4:
+            stack_house(B, m, rng, x, -16 - rng.uniform(0, 3), levels=rng.randint(2, 4))
+            B.box((x, -11.5, 1.0), (5.5, 1.0, 2.0), m["cream"])        # front garden wall
+        x += rng.uniform(9, 12)
+    float_house(B, m, rng, 6, -6, 26, upside=True, r=6)
+    for k in range(14):
+        z = rng.uniform(9, 16)
+        B.box((rng.uniform(-40, 40), rng.uniform(-10, -3), z), (0.9, 0.9, 1.2), m["crystal"][rng.randrange(4)])
+    for x in (-20, -10, 12, 22):
+        eye_lamp(B, m, x, -9)
+    for sx in (-1, 1):
+        leaning_tower(B, m, rng, sx * 34, -30, h=32, lean=sx * 0.4)
+        mushroom(B, m, rng, sx * 26, -8, h=9, r=4.5)
+        crystals(B, m, rng, sx * 16, -9, 1.0)
+    balloons(B, m, rng, -8, -10)
+    clutter(B, m, rng, -45, -10, 45, 18, n=30, keep=(-14, -4, 14, 14))
+    skyline(B, m, rng, y0=-50, rows=3)
+    surround(B, m, rng)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def market(rng, lk):
+    """Night-market street: striped stalls, a giant teapot house, strings of glowing orbs, crystals."""
+    m = materials(lk)
+    ground(m, "#a89080", "#b8a090")
+    G = Batch("ct_g")
+    G.box((0, -2, 0.04), (160, 70, 0.08), m["sand"])
+    G.build()
+    B = Batch("ct_market")
+    for k, x in enumerate(range(-48, 49, 8)):
+        if abs(x) < 5:
+            continue
+        c = m["walls"][k % 10]
+        B.box((x, -12, 1.3), (6, 3, 2.6), m["wood"])
+        B.box((x, -12, 5.0), (7, 4, 0.4), m["fabric"] if k % 2 else c, yaw=0)
+        for j in (-3, 0, 3):
+            B.box((x + j * 0.9, -12, 3.4), (0.15, 0.15, 3.0), m["dark"])
+        B.box((x, -10.4, 2.8), (5.6, 0.3, 0.4), m["crystal"][k % 4])
+    # giant teapot house
+    B.cone((-30, -32, 0), 12, 13, 12, m["walls"][5], sides=16)
+    dome(B, -30, -32, 12, 12, m["walls"][5], sides=16)
+    B.box((-30, -32, 25), (2.5, 2.5, 2.5), m["gold"])
+    B.box((-15, -32, 10), (10, 2.5, 2.5), m["walls"][5], yaw=-30)
+    B.box((-30, -19.5, 4), (3, 0.3, 6), m["wood"])
+    for x in range(-40, 41, 4):
+        B.box((x, -6, 9 + 1.2 * math.sin(x * 0.4)), (0.8, 0.8, 0.8), m["crystal"][abs(x) % 4])
+    for sx in (-1, 1):
+        stack_house(B, m, rng, sx * 34, -28, levels=5, s=1.1)
+        mushroom(B, m, rng, sx * 44, -10, h=12, r=6)
+        crystals(B, m, rng, sx * 22, -18, 1.3)
+    leaning_tower(B, m, rng, 26, -36, h=36, lean=-0.5)
+    clutter(B, m, rng, -45, -9, 45, 18, n=34, keep=(-16, -6, 16, 14))
+    skyline(B, m, rng, y0=-55, rows=3)
+    surround(B, m, rng)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+# ------------------------------------------------------------------ RIFTWALKER worlds (2026-12-12)
+
+def gear(B, mm, x, y, z, r, teeth=10, thick=0.8, upright=True):
+    """A brass gear standing upright (facing +y) or lying flat."""
+    if upright:
+        n = 16
+        for k in range(n):
+            a = 2 * math.pi * k / n
+            B.box((x + math.cos(a) * r * 0.8, y, z + math.sin(a) * r * 0.8), (r * 0.42, thick, r * 0.42), mm, yaw=0)
+        for k in range(teeth):
+            a = 2 * math.pi * k / teeth
+            B.box((x + math.cos(a) * r, y, z + math.sin(a) * r), (r * 0.25, thick, r * 0.25), mm)
+        B.box((x, y, z), (r * 0.5, thick + 0.2, r * 0.5), mm)
+    else:
+        B.cone((x, y, z), r, r, thick, mm, sides=20)
+        for k in range(teeth):
+            a = 2 * math.pi * k / teeth
+            B.box((x + math.cos(a) * r, y + math.sin(a) * r, z + thick / 2), (r * 0.25, r * 0.25, thick), mm, yaw=math.degrees(a))
+
+
+def desert(rng, lk):
+    """The Clockwork Desert town: sand, dunes, adobe houses with terracotta domes, brass gears half buried, a huge
+    sun-dial clock tower with a countdown, Brann's workshop door near the actors."""
+    m = materials(lk)
+    sand = tmat("ct_dsand", "concrete2", 14, "#e8c48a", 0.8, normal=0.4)
+    brass = mat("ct_brass", "#c9973a", 0.35)
+    brass2 = mat("ct_brass2", "#8a6a2a", 0.45)
+    plane("ct_dfloor", -900, -900, 900, 900, 0.0, sand)
+    B = Batch("ct_desert")
+    for k in range(40):                                   # dunes all around
+        a = rng.uniform(0, 2 * math.pi); r = rng.uniform(60, 220)
+        x, y = r * math.cos(a), r * math.sin(a)
+        if y > 0 and abs(x) < 50:
+            y += 40
+        B.cone((x, y, 0), rng.uniform(18, 40), 0.0, rng.uniform(6, 18), sand, sides=10)
+    # sun-dial clock tower behind the actors
+    B.box((0, -48, 16), (12, 12, 32), m["walls"][0])
+    B.box((0, -48, 32.5), (14, 14, 1.0), brass)
+    dome(B, 0, -48, 33, 6.0, m["terra"])
+    B.box((0, -48, 39.6), (1.0, 1.0, 1.0), brass)
+    B.box((0, -41.9, 6), (4, 0.3, 12), m["wood"])
+    clock_disc(0, -41.6, 22.0, r=5.0)
+    B.box((0, -41.0, 23.2), (0.4, 0.3, 3.0), m["dark"]); B.box((1.2, -41.0, 22.0), (2.6, 0.3, 0.4), m["dark"])
+    B.box((0, -30, 0.2), (18, 18, 0.4), brass2)          # the dial plate on the ground with its gnomon
+    B.box((0, -30, 4.5), (0.8, 10, 0.8), brass, yaw=0)
+    # adobe houses with domes left and right, Brann's workshop just behind the actors (-y)
+    for sx in (-1, 1):
+        for k in range(4):
+            x = sx * (16 + k * 13 + rng.uniform(0, 3)); y = -18 - rng.uniform(0, 12)
+            c = m["walls"][rng.randrange(len(m["walls"]))]
+            h = rng.uniform(6, 10)
+            B.box((x, y, h / 2), (10, 9, h), c)
+            B.box((x, y + 4.55, 2.6), (2.0, 0.2, 5.2), m["wood"])
+            if rng.random() < 0.6:
+                dome(B, x, y, h, 3.6, m["terra"], sides=10, steps=4)
+            windows(B, m, x, y, 10, 9, 0, h)
+    B.box((6, -12, 4.5), (12, 8, 9), m["walls"][7])       # Brann's workshop
+    B.box((6, -7.9, 3.0), (3.0, 0.3, 6.0), m["wood"])     # his door
+    B.box((6, -7.7, 3.0), (0.4, 0.2, 0.4), brass)         # handle
+    gear(B, brass, 12, -8, 6, 2.2)
+    # half-buried gears and pipes in the sand
+    for k in range(12):
+        x, y = rng.uniform(-70, 70), rng.uniform(-60, -16)
+        gear(B, brass if k % 2 else brass2, x, y, rng.uniform(1, 6), rng.uniform(2, 6))
+    for k in range(10):
+        x, y = rng.uniform(-60, 60), rng.uniform(15, 50)
+        gear(B, brass2, x, y, 0.0, rng.uniform(2, 5), upright=False)
+    for sx in (-1, 1):
+        B.box((sx * 30, -10, 3.0), (40, 1.4, 1.4), brass2)
+        crystals(B, m, rng, sx * 22, -6, 0.8)
+    clutter(B, m, rng, -40, -16, 40, 16, n=24, keep=(-16, -6, 16, 12))
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def throne(rng, lk):
+    """The Unmaker's cold throne hall: black stone, a cracked glowing halo, long faceless fingers on the armrest."""
+    m = materials(lk)
+    stone = tmat("ct_tstone", "concrete2", 8, "#3a3550", 0.85)
+    plane("ct_tfloor", -900, -900, 900, 900, 0.0, stone)
+    B = Batch("ct_throne")
+    halo = emit_mat("ct_halo", "#cfe6ff", 3.0)
+    for x in range(-24, 25, 8):
+        if x:
+            B.box((x, -14, 14), (2.4, 2.4, 28), stone)
+    B.box((0, -16, 2.0), (12, 6, 4.0), stone)             # dais
+    B.box((0, -16, 7.5), (6, 3, 7.0), stone)              # throne back + seat
+    B.box((0, -14.5, 5.0), (6, 3, 1.0), stone)
+    for sx in (-1, 1):
+        B.box((sx * 3.4, -14.5, 6.0), (1.0, 3.4, 1.0), stone)
+        for f in range(4):                                # long faceless fingers on the armrest
+            B.box((sx * 3.4 + (f - 1.5) * 0.25, -12.8, 6.6), (0.18, 2.6, 0.18), mat("ct_pale", "#e6e2f0", 0.4))
+    for k in range(22):                                   # cracked halo ring behind the throne
+        a = 2 * math.pi * k / 24
+        B.box((math.cos(a) * 5, -17.6, 14 + math.sin(a) * 5), (1.4, 0.3, 0.5), halo, yaw=0)
+    B.box((0, -17.5, 9.5), (3.0, 0.2, 0.2), halo)
+    B.build()
+
+
+# ------------------------------------------------------------------ SIDE CHARACTER worlds (2026-12-12)
+
+def clouds(B, rng, x0, x1, y0, y1, z, n=60, m=None):
+    """Banks of soft cloud blocks (the city floats on them)."""
+    cl = mat("ct_cloud", "#f4f1ff", 0.95)
+    cl2 = mat("ct_cloud2", "#d9d3f0", 0.95)
+    for _ in range(n):
+        x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
+        for j in range(rng.randint(2, 4)):
+            s = rng.uniform(4, 10)
+            B.box((x + rng.uniform(-4, 4), y + rng.uniform(-3, 3), z + rng.uniform(-2, 1)), (s * 1.6, s, s * 0.6),
+                  cl if j % 2 else cl2)
+
+
+def spire(B, m, rng, x, y, h=40.0, col=None):
+    """Arcane tower: stacked stone drums thinning upward, floating glowing rings, a crystal tip."""
+    col = col or m["walls"][rng.randrange(len(m["walls"]))]
+    r = 4.0; z = 0.0
+    while z < h:
+        B.cone((x, y, z), r, r * 0.92, 6.0, col if int(z / 6) % 2 else m["cream"], sides=10)
+        z += 6.0; r *= 0.9
+    cr = m["crystal"][rng.randrange(4)]
+    B.cone((x, y, z), r * 1.1, 0.0, 9.0, cr, sides=6)
+    for k in range(3):
+        rz = h * (0.45 + 0.2 * k); rr = 5.0 - k
+        for j in range(16):
+            a = 2 * math.pi * j / 16
+            B.box((x + math.cos(a) * rr, y + math.sin(a) * rr, rz), (1.1, 0.35, 0.35), cr, yaw=math.degrees(a) + 90)
+
+
+def lanterns(B, m, rng, x0, x1, y0, y1, z0, z1, n=30):
+    lan = emit_mat("ct_lantern", "#ffcf6a", 2.5)
+    for _ in range(n):
+        x, y, z = rng.uniform(x0, x1), rng.uniform(y0, y1), rng.uniform(z0, z1)
+        B.box((x, y, z), (0.8, 0.8, 1.1), lan)
+        B.box((x, y, z + 0.65), (0.95, 0.95, 0.2), m["dark"])
+
+
+def rune_circle(B, m, x, y, r=7.0):
+    rune = emit_mat("ct_rune", "#8af7ff", 2.0)
+    for j in range(36):
+        a = 2 * math.pi * j / 36
+        B.box((x + math.cos(a) * r, y + math.sin(a) * r, 0.12), (1.2, 0.25, 0.04), rune, yaw=math.degrees(a) + 90)
+    for j in range(6):
+        a = 2 * math.pi * j / 6
+        B.box((x + math.cos(a) * r * 0.5, y + math.sin(a) * r * 0.5, 0.12), (r, 0.18, 0.04), rune, yaw=math.degrees(a))
+
+
+def statue(B, m, x, y, s=1.0):
+    """A huge stone statue of a hero with an arm raised (Soul, who shared his magic)."""
+    st = m["sand"]
+    B.box((x, y, 1.5 * s), (6 * s, 6 * s, 3 * s), m["cream"])
+    for sx in (-1, 1):
+        B.box((x + sx * 0.9 * s, y, 5.5 * s), (1.5 * s, 1.5 * s, 5 * s), st)
+    B.box((x, y, 10.5 * s), (4.2 * s, 2.2 * s, 5 * s), st)
+    B.box((x, y, 14.6 * s), (2.6 * s, 2.6 * s, 2.6 * s), st)
+    B.box((x - 2.8 * s, y, 11.5 * s), (1.3 * s, 1.3 * s, 4.5 * s), st)
+    B.box((x + 2.8 * s, y, 14.8 * s), (1.3 * s, 1.3 * s, 5.5 * s), st)                   # raised arm
+    B.box((x + 2.8 * s, y, 18.3 * s), (1.6 * s, 1.6 * s, 1.6 * s), m["crystal"][0])     # glowing orb in hand
+
+
+def arcane(rng, lk):
+    """AURELIS: a magic city floating on clouds. Rune plaza, arcane spires with floating rings, a statue of Soul,
+    potion stalls, flying lanterns, a portal arch, stacked houses, cloud banks below the edge, islands in the sky."""
+    m = materials(lk)
+    plane("ct_floor", -900, -900, 900, 900, -14.0, mat("ct_sea", "#d9d3f0", 0.95))
+    G = Batch("ct_g")
+    G.box((0, -10, -0.5), (160, 110, 1.0), m["paving"])
+    G.build()
+    B = Batch("ct_arcane")
+    rune_circle(B, m, 0, -2, 8)
+    statue(B, m, 0, -34, 1.4)
+    for sx in (-1, 1):
+        spire(B, m, rng, sx * 26, -40, h=rng.uniform(40, 60))
+        spire(B, m, rng, sx * 50, -20, h=rng.uniform(30, 45))
+        for k in range(4):
+            x = sx * (16 + k * 9); y = -18 - rng.uniform(0, 4)
+            B.box((x, y, 1.3), (6, 3, 2.6), m["wood"])
+            B.box((x, y, 5.0), (7, 4, 0.4), m["fabric"] if k % 2 else m["walls"][k])
+            for j in range(4):
+                B.box((x - 2.2 + j * 1.4, y + 1.4, 2.95), (0.5, 0.5, 0.8), m["crystal"][j % 4])   # potions
+        stack_house(B, m, rng, sx * 40, -45, levels=5, s=1.2)
+        mushroom(B, m, rng, sx * 34, -2, h=10, r=5)
+        crystals(B, m, rng, sx * 20, -6, 1.2)
+    # portal arch
+    for sx in (-1, 1):
+        B.box((sx * 6, -50, 8), (2, 2, 16), m["cream"])
+    B.box((0, -50, 16.5), (14, 2, 2), m["cream"])
+    B.box((0, -50.1, 8), (10, 0.3, 15), emit_mat("ct_portal", "#9a5bff", 2.5))
+    lanterns(B, m, rng, -50, 50, -40, 12, 9, 24, n=40)
+    skyline(B, m, rng, y0=-62, rows=3)
+    surround(B, m, rng, r0=62, r1=78)
+    clouds(B, rng, -200, 200, 50, 160, -10, n=50)
+    clouds(B, rng, -220, 220, -200, -80, -14, n=50)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def academy(rng, lk):
+    """The magic academy courtyard: grand hall with banners and columns, training dummies, a duel ring of runes."""
+    m = materials(lk)
+    plane("ct_floor", -900, -900, 900, 900, -14.0, mat("ct_sea", "#d9d3f0", 0.95))
+    G = Batch("ct_g")
+    G.box((0, -10, -0.5), (150, 100, 1.0), m["paving"])
+    G.build()
+    B = Batch("ct_academy")
+    hall = m["brick"]
+    B.box((0, -38, 12), (60, 16, 24), hall)
+    for x in range(-27, 28, 6):
+        B.cone((x, -29.5, 0), 1.2, 1.1, 20, m["cream"], sides=10)
+    B.box((0, -29.8, 21), (62, 2, 2.5), m["cream"])
+    for x in (-20, -10, 10, 20):
+        B.box((x, -29.4, 13), (4, 0.2, 9), m["fabric"])                       # banners
+        B.box((x, -29.3, 14), (1.6, 0.1, 1.6), m["crystal"][abs(x) % 4])
+    dome(B, 0, -38, 24, 10, m["terra"], sides=16)
+    spire(B, m, rng, -34, -40, h=44)
+    spire(B, m, rng, 34, -40, h=50)
+    rune_circle(B, m, 0, -6, 9)
+    dummy = m["wood"]
+    for x in (-22, -16, 16, 22):
+        B.box((x, -10, 2.2), (0.5, 0.5, 4.4), dummy)
+        B.box((x, -10, 3.6), (2.4, 0.5, 0.5), dummy)
+        B.box((x, -10, 4.9), (1.1, 1.1, 1.1), m["fabric"])
+    for sx in (-1, 1):
+        for k in range(3):
+            stack_house(B, m, rng, sx * (48 + k * 4), -12 + k * 14, levels=3)
+        crystals(B, m, rng, sx * 28, 0, 1.3)
+    lanterns(B, m, rng, -40, 40, -30, 10, 8, 20, n=30)
+    clouds(B, rng, -200, 200, 50, 160, -10, n=40)
+    surround(B, m, rng, r0=64, r1=80)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def cloudpalace(rng, lk):
+    """Flashback: the Queen of the Clouds' palace, white and gold columns standing on clouds, a high throne."""
+    m = materials(lk)
+    marble = tmat("ct_marble", "plaster", 8, "#f6f2ff", 0.4)
+    plane("ct_floor", -900, -900, 900, 900, -2.0, mat("ct_cloud", "#f4f1ff", 0.95))
+    B = Batch("ct_palace")
+    B.box((0, -10, -0.5), (60, 50, 1.0), marble)
+    gold = m["gold"]
+    for x in range(-24, 25, 8):                 # back row only: the camera side (+y) stays open
+        B.cone((x, -30, 0), 1.6, 1.4, 22, marble, sides=12)
+        B.box((x, -30, 22.5), (4, 4, 1), gold)
+    for y in range(-22, 1, 8):                  # side rows, far from the actors
+        for x in (-26, 26):
+            B.cone((x, y, 0), 1.6, 1.4, 22, marble, sides=12)
+            B.box((x, y, 22.5), (4, 4, 1), gold)
+    B.box((0, -24, 2.5), (14, 8, 5), marble)
+    B.box((0, -25, 9.5), (6, 2, 9), gold)
+    B.box((0, -23.5, 6.5), (6, 3, 1), marble)
+    for k in range(20):
+        a = 2 * math.pi * k / 20
+        B.box((math.cos(a) * 6, -26.2, 16 + math.sin(a) * 6), (1.2, 0.3, 0.4), emit_mat("ct_halo2", "#fff1b8", 3.0))
+    clouds(B, rng, -150, 150, -150, 150, -4, n=70)
+    B.build()
+
+
+# ------------------------------------------------------------------ SIDE CHARACTER ep2 sets (2026-12-13)
+
+def lantern_string(B, m, x0, x1, y, z, sag=1.2, step=1.1, col=None):
+    """A string of small glowing paper lanterns hanging in a curve across a street."""
+    lan = col or emit_mat("ct_lantern_red", "#ff5a3a", 3.0)
+    dark = m["dark"]
+    n = max(2, int(abs(x1 - x0) / step))
+    for i in range(n + 1):
+        t = i / n
+        x = x0 + (x1 - x0) * t
+        zz = z - sag * 4 * t * (1 - t)
+        B.box((x, y, zz + 0.25), (0.08, 0.08, 0.5), dark)
+        if i % 2 == 0:
+            B.box((x, y, zz - 0.25), (0.55, 0.55, 0.7), lan)
+
+
+def stall(B, m, x, y, k, depth=3.0):
+    """A night-market stall: counter, posts, striped awning, hanging lanterns, glowing goods, a sign board."""
+    c = m["walls"][k % len(m["walls"])]
+    B.box((x, y, 0.6), (6, depth, 1.2), m["wood"])
+    B.box((x, y + depth / 2 - 0.15, 1.25), (6.2, 0.4, 0.15), m["dark"])
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            B.box((x + sx * 2.9, y + sy * (depth / 2 - 0.2), 2.4), (0.18, 0.18, 4.8), m["dark"])
+    for j in range(6):                                                    # striped awning
+        B.box((x - 2.5 + j, y + 0.4, 4.9 - 0.15 * (j % 2)), (1.0, depth + 1.2, 0.18), c if j % 2 else m["cream"])
+    for j in range(4):
+        B.box((x - 2.2 + j * 1.45, y + 0.3, 1.55), (0.6, 0.6, 0.6), m["crystal"][(j + k) % 4])
+    for sx in (-1, 1):
+        B.box((x + sx * 2.6, y + depth / 2 + 0.6, 4.1), (0.5, 0.5, 0.7), emit_mat("ct_lantern_y", "#ffcf6a", 3.0))
+    B.box((x, y - depth / 2, 6.0), (4.0, 0.2, 1.4), c)
+    B.box((x, y - depth / 2 + 0.12, 6.0), (3.2, 0.06, 0.6), m["crystal"][k % 4])
+
+
+def nightmarket(rng, lk):
+    """The night market of Aurelis: a long street along x with two rows of stalls behind, strings of red and gold
+    lanterns crossing over the road, hanging banners, glowing shop signs, stacked houses and spires behind,
+    a floating upside-down house above. The road (y -2..8) stays clear for the motorbike chase."""
+    m = materials(lk)
+    plane("ct_floor", -900, -900, 900, 900, -14.0, mat("ct_sea", "#d9d3f0", 0.95))
+    G = Batch("ct_g")
+    G.box((0, -10, -0.5), (200, 110, 1.0), m["paving"])
+    G.box((0, 3, 0.03), (200, 10, 0.06), m["asphalt"])
+    G.build()
+    B = Batch("ct_nightmarket")
+    k = 0
+    for x in range(-90, 91, 7):
+        stall(B, m, x, -9.5, k)
+        if k % 3 == 0:
+            stall(B, m, x + 3.5, -15, k + 5)
+        k += 1
+    for x in range(-96, 97, 11):
+        stack_house(B, m, rng, x + rng.uniform(-2, 2), -24 - rng.uniform(0, 4), levels=rng.randint(3, 5))
+    red = emit_mat("ct_lantern_red", "#ff5a3a", 3.0)
+    gold = emit_mat("ct_lantern_y", "#ffcf6a", 3.0)
+    for i, y in enumerate((-6, -2, 2.5, 7, 11)):
+        lantern_string(B, m, -90, 90, y, 10.5 + (i % 2), sag=1.6, step=1.2, col=red if i % 2 else gold)
+    for x in range(-80, 81, 16):                                       # tall poles holding the strings
+        B.box((x, -7.0, 6), (0.4, 0.4, 12), m["dark"])
+        B.box((x, -7.0, 12.3), (0.9, 0.9, 0.9), m["crystal"][abs(x) % 4])
+        B.box((x + 1.2, -7.0, 8.5), (2.0, 0.12, 4.5), m["fabric"])    # hanging banner
+    float_house(B, m, rng, -10, -14, 28, upside=True, r=6)
+    float_house(B, m, rng, 30, -20, 32, upside=True, r=5)
+    for sx in (-1, 1):
+        spire(B, m, rng, sx * 40, -46, h=rng.uniform(40, 55))
+        leaning_tower(B, m, rng, sx * 70, -40, h=36, lean=sx * 0.4)
+    lanterns(B, m, rng, -80, 80, -30, 10, 13, 24, n=40)
+    clutter(B, m, rng, -80, 10, 80, 18, n=20, keep=(-90, -4, 90, 13))
+    skyline(B, m, rng, y0=-60, rows=3)
+    clouds(B, rng, -220, 220, 60, 160, -10, n=40)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+def skybridge(rng, lk):
+    """The Sky Bridge: a long stone bridge along x high above the clouds. Low front railing (camera side),
+    a tall back railing with lantern posts and arches, glowing runes on the deck, floating islands and
+    the floating city far behind, clouds far below."""
+    m = materials(lk)
+    plane("ct_floor", -900, -900, 900, 900, -60.0, mat("ct_cloud", "#e9e4ff", 0.95))
+    stone = m["cream"]
+    B = Batch("ct_skybridge")
+    B.box((0, 2, -1.0), (240, 12, 2.0), m["paving"])                    # deck
+    B.box((0, 2, -3.2), (240, 9, 2.4), stone)
+    for x in range(-110, 111, 22):                                      # arches underneath
+        B.cone((x, 2, -40), 3.0, 2.2, 36, stone, sides=10)
+    B.box((0, 7.7, 0.15), (240, 0.5, 0.3), stone)                       # front edge: only a low curb (camera side)
+    for x in range(-118, 119, 2):                                       # back railing
+        B.box((x, -3.6, 0.6), (0.4, 0.4, 1.2), stone)
+    B.box((0, -3.6, 1.25), (240, 0.6, 0.25), stone)
+    gold = emit_mat("ct_lantern_y", "#ffcf6a", 3.0)
+    for x in range(-110, 111, 12):
+        B.box((x, -3.6, 3.5), (0.6, 0.6, 7), m["dark"])
+        B.box((x, -3.6, 7.4), (1.1, 1.1, 1.4), gold)
+        if x % 24 == 0:                                                 # gate arches over the deck
+            for sy in (-3.6,):
+                pass
+            B.box((x, -3.6, 9.5), (0.8, 0.8, 4), stone)
+    rune = emit_mat("ct_rune", "#8af7ff", 2.0)
+    for x in range(-110, 111, 6):
+        B.box((x, 2, 0.02), (2.2, 0.25, 0.04), rune)
+    for k in range(12):
+        x = rng.uniform(-150, 150); y = rng.uniform(-140, -50); z = rng.uniform(-10, 30)
+        rock(B, m, x, y, z, rng.uniform(4, 9))
+        if k % 2 == 0:
+            float_house(B, m, rng, x, y, z + 4, upside=False, r=5)
+    for sx in (-1, 1):
+        spire(B, m, rng, sx * 60, -160, h=70)
+    skyline(B, m, rng, y0=-200, rows=2)
+    clouds(B, rng, -260, 260, -260, 260, -50, n=90)
+    clouds(B, rng, -200, 200, 30, 120, -25, n=30)
+    lanterns(B, m, rng, -80, 80, -40, 30, 6, 26, n=30)
+    sky_stuff(B, m, rng)
+    B.build()
+
+
+# ------------------------------------------------------------------ PHONE BATTERY sets (2026-12-13)
+
+def cobweb(B, m, x, y, z, s=1.5, yaw=0.0):
+    web = mat("ct_web", "#e8e8f0", 0.9)
+    for k in range(5):
+        B.box((x, y, z), (s * 2, 0.03, 0.04), web, yaw=yaw + k * 36)
+    B.box((x, y, z - s * 0.3), (s * 1.2, 0.03, 0.03), web, yaw=yaw + 15)
+
+
+def towerstairs(rng, lk):
+    """Inside the old clock tower: a round stone room (back half walled, the camera side open), a spiral stair
+    winding up around a central post, huge rusty gears turning on the walls, cobwebs, dusty light beams from
+    slit windows, chains hanging from the dark above."""
+    m = materials(lk)
+    stone = tmat("ct_towerstone", "bricks", 6, "#8a8296", 0.3)
+    G = Batch("ct_g")
+    G.box((0, 0, -0.5), (60, 60, 1.0), m["paving"])
+    G.build()
+    B = Batch("ct_towerstairs")
+    R = 14.0
+    for k in range(28):                                   # back half of the round wall
+        a = math.pi * (1.0 + k / 27.0)
+        B.box((math.cos(a) * R, math.sin(a) * R, 20), (3.4, 1.4, 40), stone, yaw=math.degrees(a) + 90)
+    n = 64                                                # spiral stair around the room's centre-back
+    for k in range(n):
+        a = math.pi * 1.05 + k * 0.32
+        r = 9.0
+        z = 0.3 + k * 0.62
+        B.box((math.cos(a) * r, -3 + math.sin(a) * r * 0.55, z), (3.6, 1.6, 0.4), m["wood"], yaw=math.degrees(a))
+    B.cone((0, -3, 0), 1.2, 1.0, 42, stone, sides=10)
+    for (x, z, r) in ((-9, 10, 4.5), (8, 16, 5.5), (-6, 26, 3.5), (5, 30, 4.0)):
+        gear(B, m["dark"], x, -12.5, z, r, teeth=12, thick=0.8)
+    for (x, z) in ((-11, 8), (10, 20), (-7, 30)):         # slit windows with light
+        B.box((x, -13.2, z), (0.7, 0.4, 3.0), emit_mat("ct_slit", "#bcd4ff", 2.0))
+    for _ in range(14):
+        cobweb(B, m, rng.uniform(-12, 12), rng.uniform(-12, -9), rng.uniform(3, 34), s=rng.uniform(1.0, 2.2),
+               yaw=rng.uniform(-30, 30))
+    for x in (-4, 3, 7):                                  # chains
+        for j in range(16):
+            B.box((x, -8, 40 - j * 1.1), (0.25, 0.25, 0.9), m["dark"], yaw=45 * (j % 2))
+    for _ in range(10):
+        B.box((rng.uniform(-10, 10), rng.uniform(-9, 4), 0.3), (rng.uniform(0.6, 1.4),) * 2 + (0.6,), m["wood"])
+    lanterns(B, m, rng, -8, 8, -10, -2, 6, 30, n=6)
+    B.build()
+
+
+def towertop(rng, lk):
+    """The top of the old clock tower in a storm: a stone platform with low battlements (camera side open),
+    the huge clock face behind, a lightning rod spire, the dark town far below with a thousand dim screens."""
+    m = materials(lk)
+    stone = tmat("ct_towerstone", "bricks", 6, "#8a8296", 0.3)
+    plane("ct_floor", -900, -900, 900, 900, -60.0, mat("ct_townfar", "#1c1830", 0.95))
+    B = Batch("ct_towertop")
+    B.box((0, -2, -0.5), (28, 22, 1.0), m["paving"])
+    B.box((0, -2, -30), (24, 18, 58), stone)               # the tower body going down
+    for x in range(-13, 14, 3):                            # back battlements only
+        B.box((x, -12.6, 1.0), (1.6, 1.0, 2.0), stone)
+    for y in range(-11, 6, 3):
+        for x in (-13.6, 13.6):
+            B.box((x, y, 0.6), (1.0, 1.6, 1.2), stone)
+    giant_clock(B, m, 0, -14.5, 14.0, r=9.0)
+    clock_disc(0, -15.2, 14.0, r=9.0)
+    B.cone((0, -14, 24), 1.2, 0.2, 18, m["dark"], sides=8)  # lightning rod
+    B.box((0, -14, 42.5), (0.8, 0.8, 0.8), emit_mat("ct_rodtip", "#bfe3ff", 4.0))
+    for _ in range(260):                                    # dim phone screens in the town far below
+        x, y = rng.uniform(-220, 220), rng.uniform(-260, -40)
+        B.box((x, y, -58), (0.9, 0.9, 0.2), emit_mat("ct_screen", "#7dd3fc", 1.5))
+    for _ in range(40):
+        x, y = rng.uniform(-200, 200), rng.uniform(-260, -60)
+        h = rng.uniform(8, 30)
+        B.box((x, y, -60 + h / 2), (rng.uniform(6, 12), rng.uniform(6, 12), h), m["dark"])
+    clouds(B, rng, -260, 260, -300, 300, 60, n=50, m=m)
+    B.build()
+
+
+# ------------------------------------------------------------------ BONE TOWN (owner scenario 2026-12-13)
+
+def bone(B, mb, x, y, z, L=2.0, yaw=0.0, w=None):
+    """A cartoon bone lying flat: a shaft and two double knobs at each end."""
+    w = w or L * 0.16
+    B.box((x, y, z + w / 2), (L, w, w), mb, yaw=yaw)
+    c, s_ = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+    for e in (-1, 1):
+        for k in (-1, 1):
+            ex = x + c * e * L / 2 - s_ * k * w * 0.55
+            ey = y + s_ * e * L / 2 + c * k * w * 0.55
+            B.box((ex, ey, z + w * 0.6), (w * 1.35, w * 1.35, w * 1.2), mb, yaw=yaw + 45)
+
+
+def bone_up(B, mb, x, y, z, L=3.0, w=None):
+    """A bone standing upright (posts, fences)."""
+    w = w or L * 0.15
+    B.cone((x, y, z), w / 2, w / 2, L, mb, sides=8)
+    for e in (0, 1):
+        for k in (-1, 1):
+            B.box((x + k * w * 0.55, y, z + e * L), (w * 1.3, w * 1.3, w * 1.3), mb, yaw=45)
+
+
+def bone_pile(B, mb, rng, x, y, r=4.0, h=3.0, n=60):
+    """A heap of bones: a hidden bone-coloured mound covered with criss-crossed bones."""
+    B.cone((x, y, 0), r, r * 0.25, h, mb, sides=12)
+    for _ in range(n):
+        a = rng.uniform(0, 2 * math.pi)
+        d = math.sqrt(rng.uniform(0, 1)) * r
+        z = h * (1 - d / r) * 0.95
+        bone(B, mb, x + math.cos(a) * d, y + math.sin(a) * d, z, L=rng.uniform(1.0, 2.4), yaw=rng.uniform(0, 180))
+
+
+def pumpkin(B, m, x, y, z=0.0, s=1.0):
+    org = mat("ct_pumpkin", "#e8701a", 0.6)
+    glow = emit_mat("ct_pumpkin_glow", "#ffb030", 4.0)
+    for k in range(6):
+        B.box((x, y, z + 0.6 * s), (1.5 * s, 1.0 * s, 1.15 * s), org, yaw=k * 30)
+    B.box((x, y, z + 1.3 * s), (0.22 * s, 0.22 * s, 0.45 * s), mat("ct_stem2", "#3a6a2a", 0.7))
+    for ex in (-0.32, 0.32):
+        B.box((x + ex * s, y + 0.55 * s, z + 0.75 * s), (0.28 * s, 0.05, 0.22 * s), glow, yaw=0)
+    B.box((x, y + 0.55 * s, z + 0.38 * s), (0.7 * s, 0.05, 0.14 * s), glow)
+
+
+def dead_tree(B, m, rng, x, y, h=10.0):
+    d = m["dark"]
+    B.cone((x, y, 0), 0.7, 0.35, h, d, sides=7)
+    for k in range(6):
+        z = h * rng.uniform(0.45, 0.95)
+        L = rng.uniform(2.0, 4.5)
+        yw = rng.uniform(0, 360)
+        c, s_ = math.cos(math.radians(yw)), math.sin(math.radians(yw))
+        B.box((x + c * L / 2, y + s_ * L / 2, z + L * 0.25), (L, 0.25, 0.25), d, yaw=yw)
+
+
+def bone_house(B, m, rng, x, y, s=1.0):
+    """A crooked house with walls of plaster, a roof shingled with bones, glowing windows."""
+    mb = m["bone"]
+    w, d, h = 8 * s, 7 * s, rng.uniform(6, 9) * s
+    col = m["walls"][rng.randrange(len(m["walls"]))]
+    B.box((x, y, h / 2), (w, d, h), col)
+    windows(B, m, x, y, w, d, 1.5, h - 1.0)
+    for k in range(int(w / 1.0) + 1):                       # bone shingles in two slopes
+        for j, sy in enumerate((-1, 1)):
+            bone(B, mb, x - w / 2 + k * 1.0, y + sy * d * 0.25, h + 0.6 + (1 - j) * 0.0, L=d * 0.6, yaw=90 + sy * 8)
+    B.box((x, y, h + 1.3), (w + 0.4, 0.6, 0.6), mb)
+    bone_up(B, mb, x + w / 2 - 1.2, y - d / 4, h, L=3.0 * s)     # chimney bone
+
+
+def bonetown(rng, lk):
+    """BONE TOWN: a dark Halloween city where everything is bones - bone-roof houses, bone fences, bone arches
+    over the street, heaps of bones, the giant bone mountain at the back (glued together from tiny bones),
+    pumpkin lanterns, dead trees, bats, a huge moon."""
+    m = materials(lk)
+    m["bone"] = tmat("ct_bone", "plaster", 4, "#efe4c8", 0.35, rough=0.6)
+    mb = m["bone"]
+    plane("ct_floor", -900, -900, 900, 900, -0.05, mat("ct_bonefield", "#2a2230", 0.95))
+    G = Batch("ct_g")
+    G.box((0, -10, -0.4), (200, 120, 0.8), m["paving"])
+    G.build()
+    B = Batch("ct_bonetown")
+    # the giant bone mountain (back centre), glued from small bones
+    B.cone((0, -46, 0), 22, 4, 34, mb, sides=16)
+    for _ in range(420):
+        a = rng.uniform(0, 2 * math.pi)
+        zf = rng.uniform(0, 0.97)
+        r = 22 - (22 - 4) * zf
+        bone(B, mb, math.cos(a) * r, -46 + math.sin(a) * r, zf * 34, L=rng.uniform(1.4, 3.2), yaw=math.degrees(a) + rng.uniform(-40, 40))
+    B.box((0, -46, 35), (3, 3, 3), emit_mat("ct_bonetop", "#ffd36a", 3.0))
+    # houses on both sides, set back from the street
+    for x in range(-70, 71, 11):
+        if abs(x) < 8:
+            continue
+        bone_house(B, m, rng, x + rng.uniform(-1, 1), -20 - rng.uniform(0, 3), s=rng.uniform(0.9, 1.15))
+    for x in range(-64, 65, 13):
+        if abs(x) > 10:
+            bone_house(B, m, rng, x, 22 + rng.uniform(0, 3), s=0.9)
+    # bone fences along the back of the street
+    for x in range(-60, 61, 2):
+        if abs(x) > 5:
+            bone_up(B, mb, x, -13, 0, L=2.2)
+    B.box((0, -13, 1.6), (120, 0.3, 0.3), mb)
+    # bone arches over the street
+    for x in (-36, -12, 12, 36):
+        for sy in (-11, 10):
+            bone_up(B, mb, x, sy, 0, L=9.0, w=1.0)
+        bone(B, mb, x, -0.5, 9.5, L=22, yaw=90, w=1.0)
+    # bone heaps, pumpkins, dead trees
+    for (x, y, r) in ((-24, -8, 4.5), (22, -9, 5.0), (-46, 6, 4.0), (44, 8, 4.0), (-8, -30, 6), (14, -32, 5)):
+        bone_pile(B, mb, rng, x, y, r=r, h=r * 0.7, n=int(r * 14))
+    for _ in range(28):
+        pumpkin(B, m, rng.uniform(-60, 60), rng.choice((rng.uniform(-12, -9), rng.uniform(11, 16))), 0, rng.uniform(0.7, 1.3))
+    for x in (-52, -30, 30, 52):
+        dead_tree(B, m, rng, x, -16, h=rng.uniform(9, 13))
+    for _ in range(40):                                      # loose bones on the street edges
+        bone(B, mb, rng.uniform(-60, 60), rng.choice((rng.uniform(-12, -8), rng.uniform(10, 14))), 0, L=rng.uniform(0.8, 1.6),
+             yaw=rng.uniform(0, 180))
+    for _ in range(18):                                      # bats
+        x, y, z = rng.uniform(-60, 60), rng.uniform(-70, -20), rng.uniform(20, 40)
+        for sx in (-1, 1):
+            B.box((x + sx * 0.6, y, z), (1.1, 0.1, 0.35), m["dark"], yaw=sx * 15)
+        B.box((x, y, z), (0.35, 0.3, 0.35), m["dark"])
+    lanterns(B, m, rng, -60, 60, -30, 12, 9, 22, n=24)
+    skyline(B, m, rng, y0=-80, rows=2)
+    B.cone((40, -260, 90), 30, 30, 0.01, emit_mat("ct_moon", "#ffe9b0", 2.5), sides=32, rot=0) if False else None
+    B.build()
+    clock_disc(40, -250, 95, r=26)                           # the huge moon (an upright disc)
+    try:
+        import bpy
+        ob = bpy.data.objects.get("ct_clock")
+        if ob:
+            ob.data.materials.clear()
+            ob.data.materials.append(emit_mat("ct_moon", "#ffe2a0", 2.2))
+        rim = bpy.data.objects.get("ct_clockrim")
+        if rim:
+            bpy.data.objects.remove(rim, do_unlink=True)
+    except Exception:
+        pass

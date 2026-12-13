@@ -1,0 +1,15 @@
+{
+  "use": "aerial view of the whole other-world city around the round lake (wide/top shots on a frames box)",
+  "look": "alien_aerial",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -14,
+    -14,
+    14,
+    14
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

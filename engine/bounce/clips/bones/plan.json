@@ -1,0 +1,2910 @@
+{
+ "cast": {
+  "me": "criminal",
+  "sis": "holly",
+  "mom": "mom",
+  "dad": "dad",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "pip": "pip",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "In this world, everyone is busy with one thing. Bones. Giant bones.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "pip": [
+     -14,
+     3,
+     -90
+    ],
+    "theo": [
+     -16,
+     5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "pos": [
+      -10,
+      3,
+      0
+     ],
+     "scale": 2.2,
+     "path": [
+      [
+       0,
+       -10,
+       3,
+       0
+      ],
+      [
+       "w11",
+       8,
+       3,
+       140
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "run",
+     "to": [
+      6,
+      4
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      1,
+      9
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    4,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -4,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -50,
+     "at": "w6",
+     "world_az": true,
+     "follow": true,
+     "on": "pip"
+    },
+    {
+     "on": {
+      "x": 4,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w10",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Bones on the roofs. Bones in the streets. Whole mountains of bones, glued together from tiny ones.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {},
+   "frames": [
+    {
+     "name": "mountain",
+     "pos": [
+      0,
+      -46,
+      0
+     ],
+     "size": [
+      40,
+      30,
+      36
+     ]
+    },
+    {
+     "name": "house",
+     "pos": [
+      -11,
+      -21,
+      0
+     ],
+     "size": [
+      9,
+      8,
+      10
+     ]
+    }
+   ],
+   "life": [
+    5,
+    2
+   ],
+   "shots": [
+    {
+     "on": "prop:house",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w4",
+     "az": -15
+    },
+    {
+     "on": "prop:mountain",
+     "size": "wide",
+     "height": "ground",
+     "at": "w8",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Kids played football with skulls. And every dog in town looked at us like we were lunch.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "pip": [
+     -6,
+     3,
+     60
+    ],
+    "theo": [
+     0,
+     5,
+     -60
+    ],
+    "me": [
+     4,
+     1,
+     -20
+    ],
+    "sis": [
+     7.6,
+     1.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -5,
+      3,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -5,
+       3,
+       0
+      ],
+      [
+       0.8,
+       -1,
+       4.5,
+       200
+      ],
+      [
+       1.6,
+       -4,
+       3.5,
+       400
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d1",
+     "at": [
+      0,
+      -4,
+      20
+     ],
+     "style": "dog",
+     "scale": 1.0
+    },
+    {
+     "id": "d2",
+     "at": [
+      9,
+      -5,
+      -30
+     ],
+     "style": "dog",
+     "scale": 1.0
+    },
+    {
+     "id": "d3",
+     "at": [
+      13,
+      -2,
+      -60
+     ],
+     "style": "dog",
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": 0.6
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -30,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.6,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 4
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 6,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w7",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Me and my little sister ate bones every single day.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -1.8,
+     -2,
+     0
+    ],
+    "sis": [
+     1.8,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "crunch",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w5",
+     "world_az": true,
+     "on": "sis"
+    }
+   ]
+  },
+  {
+   "text": "Because the old legend says: when the last bone is gone, a treasure will appear.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "me": [
+     -2,
+     4,
+     180
+    ],
+    "sis": [
+     1.5,
+     4,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mountain",
+     "pos": [
+      0,
+      -46,
+      0
+     ],
+     "size": [
+      40,
+      30,
+      36
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "happy",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "eye",
+     "at": "w9",
+     "from": [
+      0,
+      -44
+     ],
+     "z": 36,
+     "color": "#ffd36a",
+     "dur": 3.0,
+     "size": 1.6,
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:mountain",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "So we chewed. Breakfast, bones. Lunch, bones. Dinner... you guessed it.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -1.8,
+     -2,
+     0
+    ],
+    "sis": [
+     1.8,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blank",
+     "at": "w4"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "blank",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BREAKFAST",
+     "show": "w3",
+     "size": 0.9,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -5,
+      7
+     ],
+     "hide": "w5"
+    },
+    {
+     "text": "LUNCH",
+     "show": "w5",
+     "size": 0.9,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -5,
+      7
+     ],
+     "hide": "w7"
+    },
+    {
+     "text": "DINNER",
+     "show": "w7",
+     "size": 0.9,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -5,
+      7
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "crunch",
+     "w4",
+     0.6
+    ],
+    [
+     "crunch",
+     "w6",
+     0.6
+    ],
+    [
+     "crunch",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w5",
+     "world_az": true,
+     "on": "sis"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "And our teeth got really, really weird.",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -1.6,
+     -2,
+     0
+    ],
+    "sis": [
+     1.6,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Brother! My teeth are square now!",
+   "set": "dining_room",
+   "place": {
+    "me": [
+     2.2,
+     -2,
+     -20
+    ],
+    "sis": [
+     -1.8,
+     -2,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "sis",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "squareteeth",
+     "listen_face": "shock"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3",
+     "face": "squareteeth"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "sis"
+    }
+   ]
+  },
+  {
+   "text": "Mom ate bones. Dad ate bones. Grandma ate one hundred bones a day. Her teeth could crack a car.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -5,
+     -2,
+     0
+    ],
+    "dad": [
+     -1.5,
+     -2,
+     0
+    ],
+    "grandma": [
+     3.5,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "item": "bone_small",
+     "at": "w3"
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "item": "bone_small",
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w14",
+     "face": "squareteeth"
+    }
+   ],
+   "signs": [
+    {
+     "text": "100/day",
+     "show": "w8",
+     "size": 0.9,
+     "color": "#ffffff",
+     "over": "grandma"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "crunch",
+     "w2",
+     0.6
+    ],
+    [
+     "crunch",
+     "w5",
+     0.6
+    ],
+    [
+     "thud",
+     "w17",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "world_az": true,
+     "on": "mom"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3",
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w6",
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": "w14",
+     "world_az": true,
+     "on": "grandma"
+    }
+   ]
+  },
+  {
+   "text": "But the mayor never ate a single one.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "mayor": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "turn": -20,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "He sold our bones to the dogs of the next town. And got very, very rich.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "mayor": [
+     -2,
+     2,
+     -60
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "d1",
+     "at": [
+      8,
+      0,
+      90
+     ],
+     "style": "dog",
+     "scale": 1.0,
+     "walk": [
+      [
+       0.3,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "d2",
+     "at": [
+      10,
+      4,
+      90
+     ],
+     "style": "dog",
+     "scale": 1.0,
+     "walk": [
+      [
+       0.6,
+       3,
+       4.5
+      ]
+     ]
+    },
+    {
+     "id": "d3",
+     "at": [
+      12,
+      -2,
+      90
+     ],
+     "style": "dog",
+     "scale": 1.0,
+     "walk": [
+      [
+       0.9,
+       4,
+       0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -5,
+      -1,
+      0
+     ],
+     "show": "w10"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -4.5,
+      3,
+      0
+     ],
+     "show": "w11"
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "ta-da",
+     "at": "w11",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w11",
+     "size": 1.1,
+     "color": "#4ade80",
+     "over": "mayor"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w9",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "Every night, his wagons rolled out of the gate, full of our bones.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "mayor": [
+     6,
+     6,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "pos": [
+      0,
+      2,
+      0
+     ],
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       0,
+       2,
+       0
+      ],
+      [
+       "end",
+       -40,
+       2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "bone_big",
+     "pos": [
+      6,
+      1,
+      0
+     ],
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       6,
+       1,
+       0,
+       1.3
+      ],
+      [
+       "end",
+       -34,
+       1,
+       0,
+       1.3
+      ]
+     ]
+    },
+    {
+     "prop": "bone_big",
+     "pos": [
+      12,
+      2,
+      0
+     ],
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       12,
+       2,
+       0
+      ],
+      [
+       "end",
+       -28,
+       2,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": -20
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w8",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "One night, my sister found the last bone. Under the biggest pile in town.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     0,
+     -20,
+     0
+    ],
+    "me": [
+     4,
+     -18,
+     -60
+    ]
+   },
+   "frames": [
+    {
+     "name": "mountain",
+     "pos": [
+      0,
+      -46,
+      0
+     ],
+     "size": [
+      40,
+      30,
+      36
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "headscrub",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "bone_small",
+     "at": "w6"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "ta-da",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "sis",
+     "color": "#ffd36a",
+     "dur": 1.4,
+     "size": 0.9,
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:mountain",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "sis"
+    }
+   ]
+  },
+  {
+   "text": "It was warm. And it was ticking.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     0,
+     -20,
+     0
+    ],
+    "me": [
+     3.2,
+     -19,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "sis",
+     "color": "#ffd36a",
+     "dur": 2.4,
+     "size": 0.6,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "ding",
+     "w5",
+     0.5
+    ],
+    [
+     "ding",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "world_az": true,
+     "on": "sis"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "She bit it.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     0,
+     -20,
+     0
+    ],
+    "me": [
+     3.2,
+     -19,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "squareteeth",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "crunch",
+     0.4,
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "sis"
+    }
+   ]
+  },
+  {
+   "text": "The ground shook. The bone mountain cracked open... and something climbed out.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     -2.4,
+     0,
+     180
+    ],
+    "me": [
+     2.4,
+     0,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mountain",
+     "pos": [
+      0,
+      -46,
+      0
+     ],
+     "size": [
+      40,
+      30,
+      36
+     ]
+    },
+    {
+     "name": "guard",
+     "pos": [
+      0,
+      -22,
+      0
+     ],
+     "size": [
+      10,
+      5,
+      18
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0,
+     "show": "w7",
+     "z_keys": [
+      [
+       "w7",
+       -18
+      ],
+      [
+       "end",
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "sis",
+     "do": "backwards",
+     "at": 0,
+     "dist": 4,
+     "dur": 1.2
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "at": 0.1,
+     "dist": 4,
+     "dur": 1.2
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "fall_back",
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      0,
+      -30
+     ],
+     "z": 30,
+     "to": [
+      0,
+      -24
+     ],
+     "z_to": 0,
+     "color": "#ffd36a",
+     "dur": 0.35,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w7",
+     "from": [
+      0,
+      -22
+     ],
+     "color": "#ffd36a",
+     "dur": 2.0,
+     "size": 2.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     "w4",
+     1.0
+    ],
+    [
+     "rise",
+     "w7",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 180,
+     "kick": "w1"
+    },
+    {
+     "on": "prop:mountain",
+     "size": "wide",
+     "height": "ground",
+     "at": "w4",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:guard",
+     "size": "wide",
+     "height": "ground",
+     "at": "w8",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Pumpkins rolled down the street. The whole town woke up screaming.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "pip": [
+     -4,
+     -2,
+     0
+    ],
+    "theo": [
+     3,
+     -3,
+     0
+    ],
+    "mom": [
+     -8,
+     -4,
+     20
+    ],
+    "dad": [
+     8,
+     -3,
+     -20
+    ],
+    "grandma": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "run",
+     "to": [
+      -10,
+      22
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      5,
+      8
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "theo",
+     "do": "fall",
+     "at": "w5",
+     "face": "pain"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      -20,
+      20
+     ],
+     "at": 0.1,
+     "stop": false
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "run",
+     "to": [
+      22,
+      20
+     ],
+     "at": 0.15,
+     "stop": false
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "item": "bone_small",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -6,
+      -6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -6,
+       -6,
+       0
+      ],
+      [
+       "end",
+       4,
+       16,
+       720
+      ]
+     ]
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "world_az": true,
+     "on": "grandma"
+    }
+   ]
+  },
+  {
+   "text": "A monster. Made of every bone we ever ate.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     -2.4,
+     -3,
+     180
+    ],
+    "me": [
+     2.4,
+     -3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "guard",
+     "pos": [
+      0,
+      -22,
+      0
+     ],
+     "size": [
+      10,
+      5,
+      18
+     ]
+    },
+    {
+     "name": "head",
+     "pos": [
+      0,
+      -20.5,
+      13
+     ],
+     "size": [
+      5,
+      4,
+      5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:guard",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:head",
+     "size": "close",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The mayor screamed and ran first, with all his money.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "mayor": [
+     -3,
+     -4,
+     120
+    ],
+    "pip": [
+     4,
+     -2,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "run",
+     "to": [
+      -24,
+      14
+     ],
+     "at": 0.2,
+     "stop": false
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "run",
+     "to": [
+      20,
+      14
+     ],
+     "at": 0.3,
+     "stop": false
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      -6,
+      -3,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -6,
+       -3,
+       0
+      ],
+      [
+       "end",
+       -18,
+       8,
+       300
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "mayor"
+    },
+    {
+     "on": {
+      "x": -6,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The monster looked at me. At my sister. At our square teeth.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     -2.4,
+     -10,
+     180
+    ],
+    "me": [
+     2.4,
+     -10,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "head",
+     "pos": [
+      0,
+      -20.5,
+      13
+     ],
+     "size": [
+      5,
+      4,
+      5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w8"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:head",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "sis"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "And then... it smiled. With the exact same teeth.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     -2.4,
+     -10,
+     180
+    ],
+    "me": [
+     2.4,
+     -10,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "head",
+     "pos": [
+      0,
+      -20.5,
+      13
+     ],
+     "size": [
+      5,
+      4,
+      5
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "eye",
+     "at": "w3",
+     "from": [
+      -1.0,
+      -20.1
+     ],
+     "z": 16.2,
+     "color": "#ffd36a",
+     "dur": 2.0,
+     "size": 0.6,
+     "sfx": "sparkle"
+    },
+    {
+     "kind": "eye",
+     "at": "w3",
+     "from": [
+      1.0,
+      -20.1
+     ],
+     "z": 16.2,
+     "color": "#ffd36a",
+     "dur": 2.0,
+     "size": 0.6,
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:head",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:head",
+     "size": "xclose",
+     "height": "chest",
+     "at": "w5",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Wait... are you the treasure?",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "me": [
+     2.4,
+     -10,
+     180
+    ],
+    "sis": [
+     -2.4,
+     -10,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "squareteeth"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": 20,
+     "at": 0.3
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "sus",
+     "at": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "It opened its giant ribcage. Inside, there was gold. Mountains of gold.",
+   "set": "ct_bonetown",
+   "look": "ct_halloween",
+   "place": {
+    "sis": [
+     -2.4,
+     -10,
+     180
+    ],
+    "me": [
+     2.4,
+     -10,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guard",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian",
+     "scale": 1.0,
+     "hide": "w2"
+    },
+    {
+     "id": "guardo",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian_open",
+     "scale": 1.0,
+     "show": "w2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "chest",
+     "pos": [
+      0,
+      -21,
+      7
+     ],
+     "size": [
+      7,
+      4,
+      6
+     ]
+    },
+    {
+     "name": "guard",
+     "pos": [
+      0,
+      -22,
+      0
+     ],
+     "size": [
+      10,
+      5,
+      18
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -21
+     ],
+     "z": 7,
+     "color": "#ffd36a",
+     "dur": 2.5,
+     "size": 2.0,
+     "sfx": "sparkle"
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.9
+    ],
+    [
+     "rise",
+     "w2",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:guard",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:chest",
+     "size": "medium",
+     "height": "chest",
+     "at": "w2",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "It was never a monster. It was the guardian of the bones, waiting for someone to finish the job.",
+   "set": "ct_bonetown",
+   "look": "ct_dusk",
+   "place": {
+    "sis": [
+     -2.4,
+     -12,
+     180
+    ],
+    "me": [
+     2.4,
+     -12,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "guardo",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "boneguardian_open",
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "guard",
+     "pos": [
+      0,
+      -22,
+      0
+     ],
+     "size": [
+      10,
+      5,
+      18
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -25,
+     "at": "w12",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:guard",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": -20,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w10",
+     "az": 150
+    }
+   ]
+  },
+  {
+   "text": "Now we are the richest family in town. And the mayor? He eats bones.",
+   "set": "ct_bonetown",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -8,
+     2,
+     20
+    ],
+    "sis": [
+     -2.2,
+     2,
+     0
+    ],
+    "mom": [
+     2.2,
+     2.5,
+     -10
+    ],
+    "dad": [
+     6.5,
+     2.5,
+     -15
+    ],
+    "mayor": [
+     9,
+     5,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -2,
+      -2,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      3,
+      -2.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "ta-da",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "squareteeth",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.3,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "eat",
+     "item": "bone_small",
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ],
+    [
+     "crunch",
+     "w11",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w8",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "Grandma still eats a hundred bones a day. Just for fun.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "bone_big",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "eat",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "squareteeth",
+     "at": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w9",
+     "face": "squareteeth"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "crunch",
+     "w3",
+     0.6
+    ],
+    [
+     "crunch",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w7",
+     "world_az": true,
+     "on": "grandma"
+    }
+   ]
+  },
+  {
+   "text": "Would YOU eat bones for a treasure? Comment below.",
+   "set": "ct_bonetown",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -2.3,
+     2,
+     10
+    ],
+    "sis": [
+     2.3,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bone_small",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "squareteeth",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "squareteeth",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "wave",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      2,
+      7
+     ],
+     "show": "w2",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

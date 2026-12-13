@@ -1,0 +1,3 @@
+{"use": "CRIMINAL TOWN glowing mushroom garden: hedges, bushes, hiding spots, pond, tree house, park",
+ "look": "ct_weird", "surface": "grass", "ambience": null, "stage": [-20, -6, 20, 8],
+ "lanes": [[-70, 1.5, 70, 1.5]], "spots": [[-14, 8, 200], [16, 9, 160]]}

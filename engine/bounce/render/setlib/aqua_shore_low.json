@@ -1,0 +1,44 @@
+{
+  "use": "the same lake-shore plaza after the lake has almost dried up",
+  "look": "alien",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -24,
+    -9,
+    24,
+    14
+  ],
+  "regions": [],
+  "lanes": [
+    [
+      -60,
+      -10.5,
+      60,
+      -10.5
+    ],
+    [
+      -60,
+      17,
+      60,
+      17
+    ]
+  ],
+  "spots": [
+    [
+      -19,
+      9,
+      200
+    ],
+    [
+      20,
+      10,
+      160
+    ],
+    [
+      -17,
+      15,
+      215
+    ]
+  ]
+}

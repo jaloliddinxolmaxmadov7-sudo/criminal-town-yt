@@ -1,0 +1,3 @@
+{"use": "CRIMINAL TOWN crooked street: houses piled on houses, front gardens, mailbox, upside-down house overhead, moving in, home",
+ "look": "ct_weird", "surface": "concrete", "ambience": null, "stage": [-20, -6, 20, 10],
+ "lanes": [[-70, 2.0, 70, 2.0], [-70, 9.0, 70, 9.0]], "spots": [[-14, -6, 20], [15, -6, -20]]}

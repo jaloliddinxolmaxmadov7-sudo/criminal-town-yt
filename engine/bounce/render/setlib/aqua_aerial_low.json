@@ -1,0 +1,15 @@
+{
+  "use": "aerial view of the city with the lake shrunk to a puddle",
+  "look": "alien_aerial",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -14,
+    -14,
+    14,
+    14
+  ],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

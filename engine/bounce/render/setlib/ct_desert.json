@@ -1,0 +1,3 @@
+{"use": "RIFTWALKER Clockwork Desert: sand dunes, sun-dial clock tower, brass gears, adobe houses, Brann's workshop door, sunset",
+ "look": "ct_dusk", "surface": "grass", "ambience": null, "stage": [-20, -6, 20, 10],
+ "lanes": [[-70, 3.0, 70, 3.0]], "spots": [[-14, -4, 20], [16, -4, -20]]}

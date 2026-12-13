@@ -1,0 +1,3 @@
+{"use": "CRIMINAL TOWN market street: stalls, giant teapot house, glowing orbs, shops, searching the town",
+ "look": "ct_weird", "surface": "concrete", "ambience": null, "stage": [-20, -6, 20, 10],
+ "lanes": [[-70, 1.0, 70, 1.0], [-70, 8.0, 70, 8.0]], "spots": [[-14, -7, 20], [15, -7, -20]]}
