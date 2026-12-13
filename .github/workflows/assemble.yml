@@ -47,7 +47,6 @@ jobs:
           mkdir -p videos
           ffmpeg -v error -y -i engine/bounce/clips/${{ inputs.clip }}/out.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart videos/${{ inputs.out }}.mp4
           git config user.name "criminal-town-bot"; git config user.email "bot@users.noreply.github.com"
-          git sparse-checkout add videos || true
-          git add -f videos/${{ inputs.out }}.mp4
+          git add --sparse -f videos/${{ inputs.out }}.mp4
           git commit -m "render: ${{ inputs.out }}"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
