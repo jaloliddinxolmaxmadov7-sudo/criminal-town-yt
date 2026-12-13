@@ -1,0 +1,3 @@
+{"use": "RIFTWALKER ep4: the Hourglass Market where time is money, giant hourglass towers, raised gear throne of the Ticking King",
+ "look": "ct_mystery", "surface": "concrete", "ambience": null, "stage": [-18, -8, 18, 10],
+ "lanes": [[-60, 2.0, 60, 2.0], [-60, 7.0, 60, 7.0]], "spots": [[-22, -16, 20], [22, -16, -20]]}

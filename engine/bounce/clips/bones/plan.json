@@ -356,57 +356,90 @@
    "set": "dining_room",
    "place": {
     "me": [
-     -1.8,
-     -2,
+     -4,
+     -10,
      0
     ],
     "sis": [
-     1.8,
-     -2,
+     4,
+     -10,
      0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      -4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
-    },
-    {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 15
     }
    ],
    "do": [
     {
      "who": "me",
-     "do": "eat",
-     "item": "bone_small",
+     "do": "sit",
+     "on": "chair2",
      "at": 0
-    },
-    {
-     "who": "sis",
-     "do": "eat",
-     "item": "bone_small",
-     "at": 0.3
     },
     {
      "who": "me",
-     "do": "face",
-     "face": "happy",
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
+     "face": "happy"
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "chair4",
      "at": 0
     },
     {
      "who": "sis",
-     "do": "face",
-     "face": "joy",
-     "at": 0
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "sis",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
+     "face": "joy"
     }
    ],
    "life": [
@@ -424,7 +457,7 @@
     {
      "on": {
       "x": 0,
-      "y": -2
+      "y": -9
      },
      "size": "medium",
      "height": "chest",
@@ -434,7 +467,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 15,
+     "az": 0,
      "at": "w5",
      "world_az": true,
      "on": "sis"
@@ -531,45 +564,92 @@
    "set": "dining_room",
    "place": {
     "me": [
-     -1.8,
-     -2,
+     -4,
+     -10,
      0
     ],
     "sis": [
-     1.8,
-     -2,
+     4,
+     -10,
      0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      -4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
-    },
-    {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 15
     }
    ],
    "do": [
     {
      "who": "me",
-     "do": "eat",
-     "item": "bone_small",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
+     "face": "happy",
+     "until": "w4"
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "chair4",
      "at": 0
     },
     {
      "who": "sis",
-     "do": "eat",
-     "item": "bone_small",
-     "at": 0
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "sis",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
+     "face": "happy",
+     "until": "w6"
     },
     {
      "who": "me",
@@ -597,9 +677,9 @@
      "size": 0.9,
      "color": "#facc15",
      "pos": [
-      0,
+      -2,
       -5,
-      7
+      7.5
      ],
      "hide": "w5"
     },
@@ -609,9 +689,9 @@
      "size": 0.9,
      "color": "#facc15",
      "pos": [
-      0,
+      -2,
       -5,
-      7
+      7.5
      ],
      "hide": "w7"
     },
@@ -623,7 +703,7 @@
      "pos": [
       0,
       -5,
-      7
+      7.5
      ]
     }
    ],
@@ -652,7 +732,7 @@
     {
      "on": {
       "x": 0,
-      "y": -2
+      "y": -9
      },
      "size": "medium",
      "height": "chest",
@@ -662,7 +742,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 10,
+     "az": 0,
      "at": "w5",
      "world_az": true,
      "on": "sis"
@@ -670,7 +750,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": -10,
+     "az": 0,
      "at": "w7",
      "world_az": true,
      "on": "me"
@@ -682,34 +762,56 @@
    "set": "dining_room",
    "place": {
     "me": [
-     -1.6,
-     -2,
+     -4,
+     -10,
      0
     ],
     "sis": [
-     1.6,
-     -2,
+     4,
+     -10,
      0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      -4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
-    },
-    {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 15
     }
    ],
    "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "fork",
+     "at": 0.2,
+     "swing": 55
+    },
     {
      "who": "me",
      "do": "face",
@@ -749,42 +851,76 @@
    "text": "Brother! My teeth are square now!",
    "set": "dining_room",
    "place": {
-    "me": [
-     2.2,
-     -2,
-     -20
-    ],
     "sis": [
-     -1.8,
-     -2,
-     20
+     -4,
+     -10,
+     0
+    ],
+    "me": [
+     4,
+     -10,
+     0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      -4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
-    },
-    {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      4,
+      -6.4,
+      3.05
+     ],
+     "yaw": 15
     }
    ],
    "do": [
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
     {
      "who": "sis",
      "do": "talk",
      "to": "me",
      "at": 0,
      "face": "squareteeth",
-     "listen_face": "shock"
+     "cheat": 1.0,
+     "listen": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0.2
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -40,
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 40,
+     "at": 0.3
     },
     {
      "who": "sis",
@@ -800,10 +936,20 @@
    ],
    "shots": [
     {
+     "on": {
+      "x": 0,
+      "y": -9
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
      "size": "close",
      "height": "chest",
-     "az": -40,
-     "at": 0,
+     "az": -20,
+     "at": "w2",
      "world_az": true,
      "on": "sis"
     }
@@ -814,74 +960,148 @@
    "set": "dining_room",
    "place": {
     "mom": [
-     -5,
-     -2,
+     -8,
+     -10,
      0
     ],
     "dad": [
-     -1.5,
-     -2,
+     0,
+     -10,
      0
     ],
     "grandma": [
-     3.5,
-     -2,
+     8,
+     -10,
      0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      -8,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
+     "prop": "plate_bone",
+     "pos": [
+      0,
+      -6.4,
+      3.05
+     ],
+     "yaw": 15
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      8,
+      -6.4,
+      3.05
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "plate_bone",
+     "pos": [
+      9.6,
+      -6.0,
+      3.05
+     ]
+    },
+    {
+     "prop": "plate_bone",
+     "pos": [
+      6.4,
+      -5.6,
+      3.05
+     ]
     }
    ],
    "do": [
     {
      "who": "mom",
-     "do": "eat",
-     "item": "bone_small",
+     "do": "sit",
+     "on": "chair1",
      "at": 0
-    },
-    {
-     "who": "dad",
-     "do": "eat",
-     "item": "bone_small",
-     "at": "w3"
-    },
-    {
-     "who": "grandma",
-     "do": "eat",
-     "item": "bone_small",
-     "at": "w6"
     },
     {
      "who": "mom",
-     "do": "face",
-     "face": "happy",
-     "at": 0
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "mom",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
+     "face": "happy"
     },
     {
      "who": "dad",
-     "do": "face",
-     "face": "happy",
+     "do": "sit",
+     "on": "chair3",
      "at": "w3"
     },
     {
+     "who": "dad",
+     "do": "hold",
+     "item": "fork",
+     "at": "w3+0.3",
+     "swing": 55
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": "w3+0.3",
+     "swing": 55
+    },
+    {
+     "who": "dad",
+     "do": "talk",
+     "to": null,
+     "at": "w3+0.5",
+     "face": "happy"
+    },
+    {
      "who": "grandma",
-     "do": "face",
+     "do": "sit",
+     "on": "chair5",
+     "at": "w6"
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "fork",
+     "at": "w6+0.3",
+     "swing": 55
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": "w6+0.3",
+     "swing": 55
+    },
+    {
+     "who": "grandma",
+     "do": "talk",
+     "to": null,
+     "at": "w6+0.5",
      "face": "squareteeth",
-     "at": "w8"
+     "until": "w14"
     },
     {
      "who": "grandma",
@@ -925,7 +1145,7 @@
     {
      "size": "medium",
      "height": "chest",
-     "az": 10,
+     "az": 0,
      "at": 0,
      "world_az": true,
      "on": "mom"
@@ -941,7 +1161,7 @@
     {
      "size": "medium",
      "height": "chest",
-     "az": -10,
+     "az": 0,
      "at": "w6",
      "world_az": true,
      "on": "grandma"
@@ -1271,32 +1491,32 @@
   },
   {
    "text": "One night, my sister found the last bone. Under the biggest pile in town.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
      0,
-     -20,
+     -18,
      0
     ],
     "me": [
      4,
-     -18,
+     -15,
      -60
     ]
    },
    "frames": [
     {
-     "name": "mountain",
+     "name": "crater",
      "pos": [
       0,
-      -46,
+      -40,
       0
      ],
      "size": [
       40,
       30,
-      36
+      6
      ]
     }
    ],
@@ -1345,7 +1565,7 @@
    ],
    "shots": [
     {
-     "on": "prop:mountain",
+     "on": "prop:crater",
      "size": "wide",
      "height": "chest",
      "at": 0,
@@ -1364,7 +1584,7 @@
   },
   {
    "text": "It was warm. And it was ticking.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -1451,7 +1671,7 @@
   },
   {
    "text": "She bit it.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -1509,7 +1729,7 @@
   },
   {
    "text": "The ground shook. The bone mountain cracked open... and something climbed out.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -1525,16 +1745,16 @@
    },
    "frames": [
     {
-     "name": "mountain",
+     "name": "crater",
      "pos": [
       0,
-      -46,
+      -40,
       0
      ],
      "size": [
       40,
       30,
-      36
+      6
      ]
     },
     {
@@ -1561,6 +1781,8 @@
      ],
      "style": "boneguardian",
      "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45,
      "show": "w7",
      "z_keys": [
       [
@@ -1671,7 +1893,7 @@
      "kick": "w1"
     },
     {
-     "on": "prop:mountain",
+     "on": "prop:crater",
      "size": "wide",
      "height": "ground",
      "at": "w4",
@@ -1690,7 +1912,7 @@
   },
   {
    "text": "Pumpkins rolled down the street. The whole town woke up screaming.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "pip": [
@@ -1728,7 +1950,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "do": [
@@ -1872,7 +2096,7 @@
   },
   {
    "text": "A monster. Made of every bone we ever ate.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -1895,7 +2119,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "frames": [
@@ -1979,7 +2205,7 @@
   },
   {
    "text": "The mayor screamed and ran first, with all his money.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "mayor": [
@@ -2002,7 +2228,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "do": [
@@ -2097,7 +2325,7 @@
   },
   {
    "text": "The monster looked at me. At my sister. At our square teeth.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -2120,7 +2348,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "frames": [
@@ -2207,7 +2437,7 @@
   },
   {
    "text": "And then... it smiled. With the exact same teeth.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -2230,7 +2460,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "frames": [
@@ -2308,7 +2540,7 @@
   },
   {
    "text": "Wait... are you the treasure?",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "me": [
@@ -2331,7 +2563,9 @@
       0
      ],
      "style": "boneguardian",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "do": [
@@ -2372,7 +2606,7 @@
   },
   {
    "text": "It opened its giant ribcage. Inside, there was gold. Mountains of gold.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_halloween",
    "place": {
     "sis": [
@@ -2396,6 +2630,8 @@
      ],
      "style": "boneguardian",
      "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45,
      "hide": "w2"
     },
     {
@@ -2407,6 +2643,8 @@
      ],
      "style": "boneguardian_open",
      "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45,
      "show": "w2"
     }
    ],
@@ -2528,7 +2766,7 @@
   },
   {
    "text": "It was never a monster. It was the guardian of the bones, waiting for someone to finish the job.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_dusk",
    "place": {
     "sis": [
@@ -2551,7 +2789,9 @@
       0
      ],
      "style": "boneguardian_open",
-     "scale": 1.0
+     "scale": 1.0,
+     "hover": 0.35,
+     "flap": 0.45
     }
    ],
    "frames": [
@@ -2758,39 +2998,73 @@
    "place": {
     "grandma": [
      0,
-     -2,
+     -10,
      0
     ]
    },
    "props": [
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": -6
+     "prop": "plate_bone",
+     "pos": [
+      0,
+      -6.4,
+      3.05
+     ],
+     "yaw": 0
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 0
+     "prop": "plate_bone",
+     "pos": [
+      1.8,
+      -5.8,
+      3.05
+     ]
     },
     {
-     "prop": "bone_big",
-     "on": "dining_table",
-     "x": 6
+     "prop": "plate_bone",
+     "pos": [
+      -1.8,
+      -5.8,
+      3.05
+     ]
+    },
+    {
+     "prop": "plate_bone",
+     "pos": [
+      3.6,
+      -6.4,
+      3.05
+     ]
     }
    ],
    "do": [
     {
      "who": "grandma",
-     "do": "eat",
-     "item": "bone_small",
+     "do": "sit",
+     "on": "chair3",
      "at": 0
     },
     {
      "who": "grandma",
-     "do": "face",
+     "do": "hold",
+     "item": "fork",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "l:spoon",
+     "at": 0.3,
+     "swing": 55
+    },
+    {
+     "who": "grandma",
+     "do": "talk",
+     "to": null,
+     "at": 0.5,
      "face": "squareteeth",
-     "at": "w8"
+     "until": "w9"
     },
     {
      "who": "grandma",
@@ -2828,7 +3102,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 15,
+     "az": 0,
      "at": "w7",
      "world_az": true,
      "on": "grandma"

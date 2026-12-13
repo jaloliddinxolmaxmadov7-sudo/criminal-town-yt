@@ -779,13 +779,50 @@ def money_bag(k):
     k.box((0.35, 0.05, 0.5), (0, 0.6, 0.65), "#f0c050", emit=0.6, bevel=0.0)
 
 
+def hourglass(k):
+    """A small hourglass held in the hand: brass caps, glass bulbs, glowing sand."""
+    k.cyl(0.32, 0.08, (0, 0, 0.04), "#f0c050", rough=0.3)
+    k.cyl(0.32, 0.08, (0, 0, 1.16), "#f0c050", rough=0.3)
+    k.cyl(0.26, 0.54, (0, 0, 0.35), "#cfe8ff", r2=0.03, rough=0.05)
+    k.cyl(0.03, 0.54, (0, 0, 0.85), "#cfe8ff", r2=0.26, rough=0.05)
+    k.cyl(0.2, 0.18, (0, 0, 0.17), "#ffcf6a", r2=0.12, emit=1.5)
+    for a in (0.785, 2.356, 3.927, 5.498):
+        import math
+        k.box((0.05, 0.05, 1.2), (math.cos(a) * 0.3, math.sin(a) * 0.3, 0.6), "#f0c050", bevel=0.0)
+
+
+def fork(k):
+    """A silver fork held in the fist (long axis y)."""
+    k.box((0.1, 0.8, 0.06), (0, -0.2, 0.0), "#d4d4d8", rough=0.25, bevel=0.02)
+    k.box((0.28, 0.12, 0.05), (0, 0.25, 0.0), "#d4d4d8", rough=0.25, bevel=0.0)
+    for f in range(4):
+        k.box((0.04, 0.35, 0.04), (-0.12 + f * 0.08, 0.48, 0.0), "#d4d4d8", rough=0.25, bevel=0.0)
+
+
+def spoon(k):
+    """A silver spoon held in the fist (long axis y)."""
+    k.box((0.1, 0.85, 0.06), (0, -0.2, 0.0), "#d4d4d8", rough=0.25, bevel=0.02)
+    k.sphere(0.17, (0, 0.38, 0.02), "#d4d4d8", scale=(1.0, 1.4, 0.35), rough=0.2)
+
+
+def plate_bone(k):
+    """A white plate on the table with a cartoon bone on it."""
+    k.cyl(0.85, 0.08, (0, 0, 0.04), "#f8fafc", r2=0.75, rough=0.3)
+    k.cyl(0.6, 0.02, (0, 0, 0.09), "#e5e7eb", rough=0.3)
+    c = "#efe4c8"
+    k.cyl(0.11, 0.9, (0, 0, 0.2), c, rot=(0, 90, 20), rough=0.5)
+    for e in (-1, 1):
+        for s_ in (-1, 1):
+            k.sphere(0.13, (e * 0.45 * 0.94 - s_ * 0.06, e * 0.45 * 0.34 + s_ * 0.1, 0.2), c, rough=0.5)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone").split()}
 
 
 def build(name, parent=None):

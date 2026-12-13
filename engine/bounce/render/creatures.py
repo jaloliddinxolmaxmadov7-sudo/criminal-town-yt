@@ -481,7 +481,9 @@ def boneguardian(k, open_=False):
             gz = 7.6 + ((j * 29) % 11) / 11.0 * 3.6
             k.box((0.55, 0.55, 0.3), (gx, gy, gz), gold, rot=(0, 0, j * 23), emit=2.5, bevel=0.05)
         k.sphere(1.1, (0, 0.2, 8.3), gold, scale=(1.4, 0.9, 0.8), emit=2.0)
-    for sx in (-1, 1):                                       # shoulders, arms, hands
+    import bpy as _bpy
+    for sx in (-1, 1):                                       # shoulders, arms, hands (on swinging pivots)
+        before = set(_bpy.data.objects)
         k.sphere(0.85, (sx * 3.0, -0.4, 12.6), B, rough=0.5)
         k.cyl(0.42, 4.0, (sx * 3.6, -0.2, 10.4), B, rot=(0, sx * 12, 0), r2=0.42, rough=0.5)
         k.sphere(0.6, (sx * 4.0, -0.1, 8.4), B, rough=0.5)
@@ -489,6 +491,17 @@ def boneguardian(k, open_=False):
         k.box((1.2, 1.0, 0.9), (sx * 4.5, 0.8, 4.7), Bd, rough=0.6, bevel=0.2)
         for f in range(3):
             k.box((0.25, 0.25, 1.0), (sx * 4.5 + (f - 1) * 0.35, 1.1, 3.9), B, rough=0.5, bevel=0.08)
+        piv = _bpy.data.objects.new("bugwing_arm" + ("L" if sx < 0 else "R"), None)
+        _bpy.context.scene.collection.objects.link(piv)
+        piv.parent = k.root
+        piv.location = (sx * 3.0, -0.4, 12.6)
+        piv["side"] = sx
+        piv["axis"] = "x"
+        piv["amp"] = 16.0
+        piv["rate"] = 0.45
+        for ob in set(_bpy.data.objects) - before - {piv}:
+            ob.parent = piv
+            ob.location = (ob.location[0] - sx * 3.0, ob.location[1] + 0.4, ob.location[2] - 12.6)
     k.box((0.8, 0.8, 1.0), (0, -0.5, 13.3), B, rough=0.5)                            # neck
     k.box((4.4, 3.8, 3.6), (0, 0, 15.6), B, rough=0.45, bevel=0.6)                   # skull
     for sx in (-1, 1):

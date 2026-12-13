@@ -1352,8 +1352,12 @@ def prop(p, fps=24):
                 for w in wings:
                     sx = w.get("side", 1)
                     base, amp = p.get("flap_base", 30.0), p.get("flap_amp", 25.0)
-                    w.rotation_euler = (0, math.radians(-sx * (base + amp * math.sin(i / fps * 2 * math.pi * rate))),
-                                        math.radians(sx * 10))           # V-shaped, beating around base deg up
+                    if w.get("axis") == "x":          # swinging limbs (giant creatures): forward/back, the two sides opposite
+                        w.rotation_euler = (math.radians(w.get("amp", 18.0) * math.sin(i / fps * 2 * math.pi * w.get("rate", 0.6) + (0 if sx > 0 else math.pi))), 0,
+                                            math.radians(sx * w.get("out", 6.0) * (1 + math.sin(i / fps * 2 * math.pi * w.get("rate", 0.6) * 0.5))))
+                    else:
+                        w.rotation_euler = (0, math.radians(-sx * (base + amp * math.sin(i / fps * 2 * math.pi * rate))),
+                                            math.radians(sx * 10))           # V-shaped, beating around base deg up
                     w.keyframe_insert("rotation_euler", frame=i + 1)
         spins = [o for o in _all_children(r) if o.name.startswith("spin_")]
         if spins:                             # helicopter rotors: spin on every frame

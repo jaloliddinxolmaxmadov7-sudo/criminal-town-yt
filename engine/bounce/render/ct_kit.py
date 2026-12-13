@@ -974,7 +974,7 @@ def bone_house(B, m, rng, x, y, s=1.0):
     bone_up(B, mb, x + w / 2 - 1.2, y - d / 4, h, L=3.0 * s)     # chimney bone
 
 
-def bonetown(rng, lk):
+def bonetown(rng, lk, empty=False):
     """BONE TOWN: a dark Halloween city where everything is bones - bone-roof houses, bone fences, bone arches
     over the street, heaps of bones, the giant bone mountain at the back (glued together from tiny bones),
     pumpkin lanterns, dead trees, bats, a huge moon."""
@@ -986,14 +986,28 @@ def bonetown(rng, lk):
     G.box((0, -10, -0.4), (200, 120, 0.8), m["paving"])
     G.build()
     B = Batch("ct_bonetown")
-    # the giant bone mountain (back centre), glued from small bones
-    B.cone((0, -46, 0), 22, 4, 34, mb, sides=16)
-    for _ in range(420):
-        a = rng.uniform(0, 2 * math.pi)
-        zf = rng.uniform(0, 0.97)
-        r = 22 - (22 - 4) * zf
-        bone(B, mb, math.cos(a) * r, -46 + math.sin(a) * r, zf * 34, L=rng.uniform(1.4, 3.2), yaw=math.degrees(a) + rng.uniform(-40, 40))
-    B.box((0, -46, 35), (3, 3, 3), emit_mat("ct_bonetop", "#ffd36a", 3.0))
+    if not empty:
+        # the giant bone mountain (back centre), glued from small bones
+        B.cone((0, -46, 0), 22, 4, 34, mb, sides=16)
+        for _ in range(420):
+            a = rng.uniform(0, 2 * math.pi)
+            zf = rng.uniform(0, 0.97)
+            r = 22 - (22 - 4) * zf
+            bone(B, mb, math.cos(a) * r, -46 + math.sin(a) * r, zf * 34, L=rng.uniform(1.4, 3.2), yaw=math.degrees(a) + rng.uniform(-40, 40))
+        B.box((0, -46, 35), (3, 3, 3), emit_mat("ct_bonetop", "#ffd36a", 3.0))
+    else:
+        # the mountain is EATEN: only a cracked low ring of bone dust is left, a dark crater, a few stray bones
+        dust = tmat("ct_bonedust", "concrete2", 6, "#cfc3a4", 0.5)
+        B.cone((0, -40, 0), 24, 21, 1.6, dust, sides=24)
+        B.cone((0, -40, 1.55), 20, 20, 0.1, mat("ct_crater", "#15101c", 0.9), sides=24)
+        for k in range(10):                                   # cracks glowing from below
+            a = 2 * math.pi * k / 10 + rng.uniform(-0.2, 0.2)
+            B.box((math.cos(a) * 10, -40 + math.sin(a) * 10, 1.7), (16, 0.35, 0.05), emit_mat("ct_crack", "#ffb030", 2.5), yaw=math.degrees(a))
+        for _ in range(26):
+            a = rng.uniform(0, 2 * math.pi); d = rng.uniform(18, 26)
+            bone(B, mb, math.cos(a) * d, -40 + math.sin(a) * d, 0.1, L=rng.uniform(1.0, 2.2), yaw=rng.uniform(0, 180))
+        for x in range(-30, 31, 6):                           # signs of the long eating: empty plates and forks
+            B.box((x, -12, 0.06), (1.4, 1.4, 0.06), mat("ct_plate", "#f8fafc", 0.3))
     # houses on both sides, set back from the street
     for x in range(-70, 71, 11):
         if abs(x) < 8:
@@ -1014,7 +1028,36 @@ def bonetown(rng, lk):
         bone(B, mb, x, -0.5, 9.5, L=22, yaw=90, w=1.0)
     # bone heaps, pumpkins, dead trees
     for (x, y, r) in ((-24, -8, 4.5), (22, -9, 5.0), (-46, 6, 4.0), (44, 8, 4.0), (-8, -30, 6), (14, -32, 5)):
-        bone_pile(B, mb, rng, x, y, r=r, h=r * 0.7, n=int(r * 14))
+        if empty:
+            B.cone((x, y, 0), r, r * 0.9, 0.3, tmat("ct_bonedust", "concrete2", 6, "#cfc3a4", 0.5), sides=12)
+            bone(B, mb, x + 0.5, y, 0.3, L=1.4, yaw=rng.uniform(0, 180))
+        else:
+            bone_pile(B, mb, rng, x, y, r=r, h=r * 0.7, n=int(r * 14))
+    # extra Halloween detail: orange/purple lantern strings, gravestones, candles, cobwebs, crows on the fences
+    orange = emit_mat("ct_lantern_o", "#ff8a1e", 3.0)
+    purple = emit_mat("ct_lantern_p", "#b06aff", 3.0)
+    for i, y in enumerate((-8, 3, 12)):
+        lantern_string(B, m, -60, 60, y, 11.5 + (i % 2), sag=1.8, step=1.4, col=orange if i % 2 == 0 else purple)
+    grave = tmat("ct_grave", "concrete2", 4, "#7a7488", 0.4)
+    for _ in range(14):
+        x, y = rng.uniform(-60, 60), rng.uniform(-19, -15)
+        if abs(x) < 8:
+            continue
+        B.box((x, y, 1.0), (1.4, 0.4, 2.0), grave, yaw=rng.uniform(-12, 12))
+        B.box((x, y + 0.1, 2.05), (1.4, 0.4, 0.4), grave)
+    for _ in range(30):
+        x = rng.uniform(-60, 60); y = rng.choice((rng.uniform(-12.5, -11), rng.uniform(11, 13)))
+        B.box((x, y, 0.35), (0.25, 0.25, 0.7), mat("ct_candle", "#f3ead8", 0.6))
+        B.box((x, y, 0.8), (0.12, 0.12, 0.2), emit_mat("ct_flame", "#ffc040", 6.0))
+    for _ in range(10):
+        cobweb(B, m, rng.uniform(-60, 60), -15.5, rng.uniform(4, 8), s=rng.uniform(1.2, 2.0))
+    for _ in range(12):                                       # crows on the bone fence
+        x = rng.uniform(-58, 58)
+        if abs(x) < 6:
+            continue
+        B.box((x, -13, 2.4), (0.5, 0.9, 0.5), m["dark"])
+        B.box((x, -12.6, 2.75), (0.35, 0.35, 0.35), m["dark"])
+        B.box((x, -12.35, 2.75), (0.12, 0.25, 0.1), mat("ct_beak", "#e8a020", 0.5))
     for _ in range(28):
         pumpkin(B, m, rng.uniform(-60, 60), rng.choice((rng.uniform(-12, -9), rng.uniform(11, 16))), 0, rng.uniform(0.7, 1.3))
     for x in (-52, -30, 30, 52):
@@ -1029,7 +1072,6 @@ def bonetown(rng, lk):
         B.box((x, y, z), (0.35, 0.3, 0.35), m["dark"])
     lanterns(B, m, rng, -60, 60, -30, 12, 9, 22, n=24)
     skyline(B, m, rng, y0=-80, rows=2)
-    B.cone((40, -260, 90), 30, 30, 0.01, emit_mat("ct_moon", "#ffe9b0", 2.5), sides=32, rot=0) if False else None
     B.build()
     clock_disc(40, -250, 95, r=26)                           # the huge moon (an upright disc)
     try:
@@ -1043,3 +1085,68 @@ def bonetown(rng, lk):
             bpy.data.objects.remove(rim, do_unlink=True)
     except Exception:
         pass
+
+
+# ------------------------------------------------------------------ RIFTWALKER ep4: the Hourglass Market (2026-12-13)
+
+def hourglass(B, m, x, y, z, h=6.0, sand=0.6):
+    """A giant hourglass: brass caps and posts, two glass bulbs (cones), glowing sand in both halves."""
+    glass = mat("ct_glass", "#cfe8ff", 0.05)
+    sandm = emit_mat("ct_sand_glow", "#ffcf6a", 1.6)
+    brass = m["gold"]
+    r = h * 0.28
+    B.cone((x, y, z), r * 1.3, r * 1.3, h * 0.06, brass, sides=16)
+    B.cone((x, y, z + h * 0.94), r * 1.3, r * 1.3, h * 0.06, brass, sides=16)
+    B.cone((x, y, z + h * 0.06), r, r * 0.08, h * 0.44, glass, sides=16)
+    B.cone((x, y, z + h * 0.5), r * 0.08, r, h * 0.44, glass, sides=16)
+    B.cone((x, y, z + h * 0.06), r * 0.85, r * 0.85 * (1 - sand), h * 0.44 * sand, sandm, sides=16)
+    B.cone((x, y, z + h * 0.5 + h * 0.44 * (1 - sand * 0.5)), r * 0.08 + r * 0.5 * (1 - sand), r * 0.9, h * 0.2 * (1 - sand), sandm, sides=16)
+    for k in range(4):
+        a = k * math.pi / 2 + math.pi / 4
+        B.box((x + math.cos(a) * r * 1.15, y + math.sin(a) * r * 1.15, z + h / 2), (h * 0.05, h * 0.05, h), brass)
+
+
+def hourglassmarket(rng, lk):
+    """THE HOURGLASS MARKET: a market where time is money - stalls selling minutes, giant hourglass towers,
+    a raised gear throne at the back (the Ticking King's) with huge turning gears and clock faces, sand streams
+    flowing up into the throne from the town, brass lamps."""
+    m = materials(lk)
+    G = Batch("ct_g")
+    G.box((0, -10, -0.4), (200, 120, 0.8), m["paving"])
+    G.build()
+    B = Batch("ct_hourglass")
+    brass = m["gold"]
+    # the raised gear throne at the back
+    stone = tmat("ct_tstone2", "concrete2", 8, "#6a5a7a", 0.6)
+    B.box((0, -28, 4), (16, 10, 8), stone)
+    for k in range(8):                                      # front stairs up to the throne
+        B.box((0, -22.6 + k * 0.0 - 0, 0.5 * k + 0.25), (6, 1.0 + (7 - k) * 0.9, 0.5), stone)
+    B.box((0, -30, 11.5), (5, 2, 7), brass)                 # throne back
+    B.box((0, -28.5, 9.0), (5, 3, 1.0), brass)              # seat
+    for sx in (-1, 1):
+        B.box((sx * 2.8, -28.5, 10.0), (0.8, 3.2, 1.0), brass)
+    for (gx, gz, r) in ((-7, 14, 5), (7, 15, 6), (0, 20, 4), (-12, 9, 3.5), (12, 10, 3.5)):
+        gear(B, brass, gx, -32, gz, r, teeth=12, thick=0.8)
+    giant_clock(B, m, 0, -33.5, 24, r=5.0)
+    clock_disc(0, -34.0, 24, r=5.0)
+    # hourglass towers and stalls
+    for (x, y, h, s_) in ((-22, -16, 14, 0.7), (22, -16, 14, 0.3), (-34, -6, 10, 0.5), (34, -6, 10, 0.9), (-14, -36, 18, 0.2), (14, -36, 18, 0.8)):
+        B.box((x, y, 0.6), (h * 0.5, h * 0.5, 1.2), stone)
+        hourglass(B, m, x, y, 1.2, h=h, sand=s_)
+    for k, x in enumerate(range(-44, 45, 8)):
+        if abs(x) < 10:
+            continue
+        stall(B, m, x, -11, k)
+        hourglass(B, m, x - 1.5, -10.6, 1.25, h=1.2, sand=0.5)     # little hourglasses for sale
+        hourglass(B, m, x + 1.5, -10.6, 1.25, h=1.0, sand=0.2)
+    for x in (-18, -8, 8, 18):
+        eye_lamp(B, m, x, -6)
+    lanterns(B, m, rng, -40, 40, -30, 8, 10, 22, n=30)
+    for sx in (-1, 1):
+        stack_house(B, m, rng, sx * 50, -22, levels=4, s=1.2)
+        spire(B, m, rng, sx * 40, -44, h=46)
+    clutter(B, m, rng, -45, -9, 45, 18, n=26, keep=(-18, -8, 18, 14))
+    skyline(B, m, rng, y0=-60, rows=3)
+    surround(B, m, rng)
+    sky_stuff(B, m, rng)
+    B.build()

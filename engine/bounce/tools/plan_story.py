@@ -678,10 +678,12 @@ def build_beat(plan, i):
             t_end = at(d["until"]) if "until" in d else dur
             item = d.get("item", "phone")
             hold_item(a, item, t, t_end)
+            arm_ = "larm" if item.startswith("l:") else "rarm"          # "l:<item>" = held in the LEFT hand
             if item not in ("phone", "camera") and d.get("arm") != "down":   # classic Roblox tool hold
-                A.pose(a, t, {"rarm.swing": 88, "rarm.raise": -4}, face=d.get("face"))
+                sw_ = d.get("swing", 88)
+                A.pose(a, t, {arm_ + ".swing": sw_, arm_ + ".raise": -4}, face=d.get("face"))
                 if t_end < dur - 0.2:
-                    A.pose(a, t_end, {"rarm.swing": 0, "rarm.raise": 0})
+                    A.pose(a, t_end, {arm_ + ".swing": 0, arm_ + ".raise": 0})
         elif verb == "selfie":                       # arm up, flash, click, sinks a notch
             A.pose(a, t - 0.25, {"rarm.swing": 150, "rarm.raise": -12, "head.nod": -12, "larm.swing": 0},
                    face=d.get("face", "smug"))

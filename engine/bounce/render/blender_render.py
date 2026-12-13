@@ -169,7 +169,11 @@ for aname, items in (data.get("held") or {}).items():
     if arm is None:
         continue
     for kind, t0, t1 in items:
-        HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
+        side_arm = arm
+        if kind.startswith("l:"):                    # left-hand item
+            kind = kind[2:]
+            side_arm = rigs[aname]["parts"].get("Left Arm") or arm
+        HELD.setdefault(aname, []).append((_hand_item(kind, side_arm), t0, t1))
 
 for aname, rig in rigs.items():
     if any("girth" in fr["actors"].get(aname, {}) for fr in frames[:: max(1, len(frames) // 40)] + frames[-1:]):
