@@ -1,0 +1,3001 @@
+{
+ "cast": {
+  "me": "criminal",
+  "rosa": "rosa",
+  "kai": "kai",
+  "mia": "mia",
+  "theo": "theo",
+  "jax": "jax",
+  "skye": "skye",
+  "remy": "remy",
+  "cop": "cop",
+  "cop2": "cop2",
+  "chief": "chief"
+ },
+ "extras": [
+  "ben",
+  "dad",
+  "mom",
+  "lily",
+  "nora",
+  "zoe",
+  "pip",
+  "holly",
+  "ivy",
+  "gary",
+  "dex",
+  "grandma"
+ ],
+ "beats": [
+  {
+   "text": "In this world, nobody is born with magic.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "rosa": [
+     -6,
+     1,
+     30
+    ],
+    "kai": [
+     6,
+     4,
+     -30
+    ],
+    "me": [
+     -9,
+     6.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -1,
+      6.5
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0,
+     "from": "rosa",
+     "to": [
+      -3,
+      -4
+     ],
+     "z_to": 5,
+     "color": "#4fc8ff",
+     "dur": 1.2,
+     "size": 0.9,
+     "power": 1.0,
+     "aim": false
+    },
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "kai",
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 0.9
+    }
+   ],
+   "life": [
+    5,
+    2
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "You get it on your eighteenth birthday. At midnight.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "theo": [
+     0,
+     3,
+     0
+    ],
+    "mia": [
+     -3.8,
+     4.5,
+     30
+    ],
+    "jax": [
+     4.2,
+     5,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "pos": [
+      0,
+      5.6,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.3,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": "theo",
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 1.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "00:00",
+     "pos": [
+      0,
+      -3,
+      9
+     ],
+     "show": "w7",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "theo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w8",
+     "world_az": true,
+     "on": "theo"
+    }
+   ]
+  },
+  {
+   "text": "Everyone in my city got something.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "rosa": [
+     -9,
+     3,
+     40
+    ],
+    "kai": [
+     8,
+     4,
+     -40
+    ],
+    "skye": [
+     -3,
+     6,
+     10
+    ],
+    "remy": [
+     3,
+     6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "point",
+     "at": 0.3,
+     "face": "smug"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "look",
+     "turn": 30,
+     "at": 0.5
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "skye",
+     "color": "#7aff7a",
+     "dur": 1.8,
+     "size": 0.8
+    },
+    {
+     "kind": "bolt",
+     "at": 0.4,
+     "from": "remy",
+     "to": [
+      3,
+      -4
+     ],
+     "z_to": 8,
+     "color": "#bff4ff",
+     "dur": 0.6,
+     "size": 0.7,
+     "power": 1.0,
+     "aim": false
+    }
+   ],
+   "life": [
+    6,
+    2
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Rosa got water hands.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "rosa": [
+     2,
+     -12.8,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "from": "rosa",
+     "to": [
+      3.0,
+      -14.2
+     ],
+     "z_to": 3.5,
+     "color": "#4fc8ff",
+     "dur": 1.2,
+     "size": 0.8,
+     "power": 1.0,
+     "aim": false
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "at": 0,
+     "world_az": true,
+     "on": "rosa"
+    }
+   ]
+  },
+  {
+   "text": "Kai can lift a car with one finger.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "kai": [
+     0,
+     2,
+     0
+    ],
+    "jax": [
+     -4,
+     4,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "city_car",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -1.2,
+       0,
+       0.0
+      ],
+      [
+       "w4",
+       0,
+       -1.2,
+       0,
+       0.0
+      ],
+      [
+       "w7",
+       0,
+       -1.2,
+       0,
+       6.0
+      ],
+      [
+       "end",
+       0,
+       -1.2,
+       8,
+       6.4
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "kai",
+     "color": "#ffd23a",
+     "dur": 1.4,
+     "size": 0.8
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w6",
+     "world_az": true,
+     "on": "jax"
+    }
+   ]
+  },
+  {
+   "text": "Little Mia's brother makes light.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "theo": [
+     2.2,
+     3,
+     90
+    ],
+    "mia": [
+     -2.2,
+     3.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "talk",
+     "to": "theo",
+     "at": 0,
+     "face": "happy",
+     "listen_face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "theo",
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3.2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w4",
+     "world_az": true,
+     "on": "theo"
+    }
+   ]
+  },
+  {
+   "text": "But there is one rule.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dusk",
+   "place": {
+    "cop": [
+     -3,
+     2,
+     20
+    ],
+    "cop2": [
+     3,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "cop",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "cop2",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "cop",
+     "do": "look",
+     "turn": -15,
+     "at": 0.6
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "If your magic matches the magic of an old villain... the Magic Police take you away. Forever.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "cop": [
+     -4.5,
+     2,
+     -90
+    ],
+    "cop2": [
+     4.5,
+     2,
+     90
+    ],
+    "remy": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "cop",
+     "do": "walk",
+     "to": [
+      -3.2,
+      2
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "cop2",
+     "do": "walk",
+     "to": [
+      3.2,
+      2
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "cuffs",
+     "at": "w10"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "cry",
+     "at": "w12"
+    },
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      -14
+     ],
+     "at": "w13",
+     "stop": false
+    },
+    {
+     "who": "cop",
+     "do": "walk",
+     "to": [
+      -3.2,
+      -13
+     ],
+     "at": "w13",
+     "stop": false
+    },
+    {
+     "who": "cop2",
+     "do": "walk",
+     "to": [
+      3.2,
+      -13
+     ],
+     "at": "w13",
+     "stop": false
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": "remy",
+     "to": [
+      0,
+      -2
+     ],
+     "z_to": 5,
+     "color": "#8a3aff",
+     "dur": 0.6,
+     "size": 0.8,
+     "power": 1.2,
+     "aim": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w10",
+     "from": "cop",
+     "to": "remy",
+     "color": "#5ab0ff",
+     "dur": 1.2,
+     "size": 0.7,
+     "power": 1.2,
+     "cast_pose": "hold_forward"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "remy"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w10",
+     "world_az": true,
+     "on": "remy"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w13",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Because everyone believes you'll become just like him.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "rosa": [
+     -4,
+     3,
+     50
+    ],
+    "kai": [
+     4,
+     3.5,
+     -50
+    ],
+    "skye": [
+     0,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "talk",
+     "to": "kai",
+     "at": 0,
+     "face": "worried",
+     "listen_face": "angry"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "turn": -20,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Tonight was my eighteenth birthday. The clock hit midnight.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ],
+    "mia": [
+     -3.2,
+     5,
+     30
+    ],
+    "jax": [
+     3.6,
+     5,
+     -30
+    ],
+    "skye": [
+     -6.8,
+     6.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "pos": [
+      0,
+      5.4,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -15,
+     "nod": -10,
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "00:00",
+     "pos": [
+      0,
+      -3,
+      9
+     ],
+     "show": "w7",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "tick",
+     "w6",
+     0.6
+    ],
+    [
+     "tick",
+     "w8",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "And my hands... caught fire. Red fire.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.3,
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 2.4,
+     "size": 1.1
+    },
+    {
+     "kind": "fire",
+     "at": "w4",
+     "from": "me",
+     "to": [
+      0,
+      0
+     ],
+     "z_to": 6,
+     "color": "#ff2a3a",
+     "dur": 0.8,
+     "size": 1.0,
+     "power": 1.2,
+     "aim": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": "w2",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The same red fire as the Ash King. The villain who burned half this city.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": "w5",
+     "from": [
+      -20,
+      -20
+     ],
+     "z": 24,
+     "to": [
+      20,
+      -20
+     ],
+     "z_to": 18,
+     "color": "#ff2a3a",
+     "dur": 1.6,
+     "size": 2.0,
+     "power": 1.6,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": "w10",
+     "from": [
+      10,
+      -22
+     ],
+     "z": 20,
+     "to": [
+      -15,
+      -22
+     ],
+     "z_to": 10,
+     "color": "#ff2a3a",
+     "dur": 1.4,
+     "size": 1.8,
+     "power": 1.6,
+     "aim": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "My friends stepped back. Even Mia.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     180
+    ],
+    "mia": [
+     -2,
+     -1.5,
+     -20
+    ],
+    "jax": [
+     2.4,
+     -1.2,
+     20
+    ],
+    "skye": [
+     -5.6,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "backwards",
+     "dist": 2.5,
+     "at": 0.2
+    },
+    {
+     "who": "skye",
+     "do": "backwards",
+     "dist": 2.5,
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "dist": 2.2,
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "sad",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 2.4,
+     "size": 0.7
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "jax"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "Then I heard the sirens.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -40,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Magic Police! Hands where we can see them!",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "cop": [
+     -4,
+     1,
+     -90
+    ],
+    "cop2": [
+     -7.5,
+     -2.5,
+     -70
+    ],
+    "me": [
+     3,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "cop",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "furious",
+     "listen_face": "terror"
+    },
+    {
+     "who": "cop",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "furious"
+    },
+    {
+     "who": "cop2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.3,
+     "face": "angry"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "cop2",
+     "color": "#5ab0ff",
+     "dur": 2.6,
+     "size": 0.7
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -50,
+     "at": 0,
+     "world_az": true,
+     "on": "cop"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 60,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I ran. Across the street, past the shops, under the floating lanterns.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -24,
+     -6,
+     -90
+    ],
+    "cop": [
+     -34,
+     -6,
+     -90
+    ],
+    "cop2": [
+     -37,
+     -9,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      30,
+      -6
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "cop",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "cop",
+     "do": "run",
+     "to": [
+      20,
+      -6
+     ],
+     "at": 0.4,
+     "stop": false
+    },
+    {
+     "who": "cop2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "cop2",
+     "do": "run",
+     "to": [
+      18,
+      -9
+     ],
+     "at": 0.6,
+     "stop": false
+    }
+   ],
+   "life": [
+    4,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -70,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w5",
+     "world_az": true,
+     "follow": true,
+     "on": "cop"
+    },
+    {
+     "size": "wide",
+     "height": "high",
+     "az": -80,
+     "at": "w8",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Blue chains flew over my head.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -6,
+     -6,
+     -90
+    ],
+    "cop": [
+     -16,
+     -6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      16,
+      -6
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "cop",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "cop",
+     "do": "run",
+     "to": [
+      2,
+      -6
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "dx": 3,
+     "dy": 0,
+     "height": 2.5,
+     "at": "w2"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w1",
+     "from": "cop",
+     "to": [
+      4,
+      -6
+     ],
+     "z_to": 4,
+     "color": "#5ab0ff",
+     "dur": 0.6,
+     "size": 0.8,
+     "power": 1.3,
+     "cast_pose": "point"
+    },
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": "cop",
+     "to": [
+      9,
+      -6
+     ],
+     "z_to": 3,
+     "color": "#5ab0ff",
+     "dur": 0.6,
+     "size": 0.8,
+     "power": 1.3,
+     "cast_pose": "point"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w1",
+     "az": 70,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w4",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "They cornered me in front of their headquarters.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -6,
+     0
+    ],
+    "cop": [
+     -6,
+     -1,
+     -120
+    ],
+    "cop2": [
+     6,
+     -1,
+     120
+    ],
+    "chief": [
+     9,
+     2,
+     120
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2.0,
+     "at": 0.2
+    },
+    {
+     "who": "cop",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "cop2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "cop",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.3,
+     "face": "angry"
+    },
+    {
+     "who": "cop2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.4,
+     "face": "angry"
+    },
+    {
+     "who": "chief",
+     "do": "walk",
+     "to": [
+      2.4,
+      2.2
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "chief",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "cop",
+     "color": "#5ab0ff",
+     "dur": 3.0,
+     "size": 0.6
+    },
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "cop2",
+     "color": "#5ab0ff",
+     "dur": 3.0,
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Just turn yourself in, kid.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "chief": [
+     -2,
+     -3,
+     -90
+    ],
+    "me": [
+     2,
+     -3.4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "chief",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "angry",
+     "listen_face": "terror"
+    },
+    {
+     "who": "chief",
+     "do": "hold",
+     "item": "cuffs",
+     "at": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "chief"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "And then, behind them, a gas truck exploded.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "chief": [
+     -2,
+     -3,
+     -90
+    ],
+    "me": [
+     2,
+     -3.4,
+     90
+    ],
+    "cop": [
+     -6,
+     -1,
+     -60
+    ],
+    "cop2": [
+     6,
+     -1,
+     60
+    ]
+   },
+   "props": [
+    {
+     "prop": "gas_truck",
+     "pos": [
+      14,
+      -9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "chief",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    },
+    {
+     "who": "cop",
+     "do": "fall_back",
+     "at": "w6+0.2"
+    },
+    {
+     "who": "cop2",
+     "do": "fall",
+     "at": "w6+0.25",
+     "face": "pain"
+    },
+    {
+     "who": "chief",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": "w6",
+     "from": [
+      14,
+      -9
+     ],
+     "z": 2,
+     "to": [
+      14,
+      -9
+     ],
+     "z_to": 12,
+     "color": "#ff7a1a",
+     "dur": 2.0,
+     "size": 2.6,
+     "power": 2.0,
+     "aim": false
+    },
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": [
+      14,
+      -9
+     ],
+     "color": "#ff7a1a",
+     "dur": 2.0,
+     "size": 2.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -70,
+     "at": 0,
+     "world_az": true,
+     "on": "chief"
+    },
+    {
+     "on": {
+      "x": 10,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fire everywhere. And a bus full of kids right in the middle.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "bus_park": [
+    [
+     -6,
+     -8,
+     0
+    ]
+   ],
+   "place": {
+    "mia": [
+     -6,
+     -5.4,
+     0
+    ],
+    "theo": [
+     -2.6,
+     -5.6,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "gas_truck",
+     "pos": [
+      14,
+      -9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "scream"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0,
+     "from": [
+      14,
+      -9
+     ],
+     "z": 2,
+     "to": [
+      14,
+      -9
+     ],
+     "z_to": 10,
+     "color": "#ff7a1a",
+     "dur": 3.5,
+     "size": 2.2,
+     "power": 1.8,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": 0.4,
+     "from": [
+      6,
+      -10
+     ],
+     "z": 0,
+     "to": [
+      2,
+      -9
+     ],
+     "z_to": 5,
+     "color": "#ff7a1a",
+     "dur": 3.0,
+     "size": 1.6,
+     "power": 1.6,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": 1.0,
+     "from": [
+      0,
+      -11
+     ],
+     "z": 0,
+     "to": [
+      -4,
+      -10
+     ],
+     "z_to": 4,
+     "color": "#ff7a1a",
+     "dur": 2.5,
+     "size": 1.6,
+     "power": 1.6,
+     "aim": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4",
+     "world_az": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "Their water magic wasn't enough.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "cop": [
+     7,
+     -2,
+     -135
+    ],
+    "rosa": [
+     10.5,
+     -0.5,
+     -135
+    ]
+   },
+   "props": [
+    {
+     "prop": "gas_truck",
+     "pos": [
+      14,
+      -9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "cop",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "terror"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0,
+     "from": [
+      14,
+      -9
+     ],
+     "z": 2,
+     "to": [
+      14,
+      -9
+     ],
+     "z_to": 10,
+     "color": "#ff7a1a",
+     "dur": 2.0,
+     "size": 2.2,
+     "power": 1.8,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": 0.2,
+     "from": "cop",
+     "to": [
+      14,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#4fc8ff",
+     "dur": 1.2,
+     "size": 0.7,
+     "power": 1.0,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "from": "rosa",
+     "to": [
+      13,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#4fc8ff",
+     "dur": 1.2,
+     "size": 0.7,
+     "power": 1.0,
+     "aim": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 9,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": -60
+    }
+   ]
+  },
+  {
+   "text": "I didn't think. I raised my red fire... and pulled every flame in the street into my hands.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -4,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gas_truck",
+     "pos": [
+      14,
+      -9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w9",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 3.0,
+     "size": 1.3
+    },
+    {
+     "kind": "fire",
+     "at": "w8",
+     "from": [
+      14,
+      -9
+     ],
+     "z": 6,
+     "to": "me",
+     "color": "#ff7a1a",
+     "dur": 0.9,
+     "size": 1.8,
+     "power": 1.6,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": "w10",
+     "from": [
+      -4,
+      -10
+     ],
+     "z": 4,
+     "to": "me",
+     "color": "#ff7a1a",
+     "dur": 0.9,
+     "size": 1.6,
+     "power": 1.6,
+     "aim": false
+    },
+    {
+     "kind": "fire",
+     "at": "w12",
+     "from": [
+      6,
+      -11
+     ],
+     "z": 4,
+     "to": "me",
+     "color": "#ff2a3a",
+     "dur": 0.9,
+     "size": 1.6,
+     "power": 1.6,
+     "aim": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w8",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 60,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w8+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 100,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Every single one.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 1.4,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "When the smoke cleared, the kids were safe.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dusk",
+   "bus_park": [
+    [
+     -6,
+     -8,
+     0
+    ]
+   ],
+   "place": {
+    "mia": [
+     -5.5,
+     -4,
+     30
+    ],
+    "theo": [
+     -1,
+     -4.4,
+     0
+    ],
+    "jax": [
+     -10,
+     -3.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -4,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w6",
+     "world_az": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "The chief walked up to me. And took off my cuffs.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dusk",
+   "place": {
+    "chief": [
+     -5,
+     -1,
+     -90
+    ],
+    "me": [
+     1.8,
+     -1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "chief",
+     "do": "walk",
+     "to": [
+      -1.2,
+      -1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "chief",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "cuffs",
+     "at": 0,
+     "until": "w7"
+    },
+    {
+     "who": "chief",
+     "do": "hold",
+     "item": "cuffs",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w8",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": -1.3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 25,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Magic doesn't decide who you are, son. You do.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_dusk",
+   "place": {
+    "chief": [
+     -1.4,
+     -1.2,
+     -90
+    ],
+    "me": [
+     1.6,
+     -1.4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "chief",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "happy",
+     "listen_face": "teary"
+    },
+    {
+     "who": "chief",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "chief"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Now I wear a badge.",
+   "set": "ct_magiccity_hq",
+   "look": "ct_weird",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "cop": [
+     -3,
+     3,
+     20
+    ],
+    "chief": [
+     3.8,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "badge",
+     "at": 0.2
+    },
+    {
+     "who": "cop",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "chief",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.3,
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0.9,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "But tonight, another kid turns eighteen. And this time, I'm the one with the cuffs.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "remy": [
+     0,
+     3,
+     0
+    ],
+    "me": [
+     -6,
+     6,
+     60
+    ]
+   },
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "pos": [
+      0,
+      5.6,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "cuffs",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": "remy",
+     "color": "#8a3aff",
+     "dur": 2.0,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "00:00",
+     "pos": [
+      0,
+      -3,
+      9
+     ],
+     "show": "w3",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "remy"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 50,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Would you trust him? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.8,
+     3,
+     -60
+    ],
+    "remy": [
+     1.9,
+     3.2,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": "remy",
+     "at": 0,
+     "face": "worried",
+     "listen_face": "teary"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "teary"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "remy",
+     "color": "#8a3aff",
+     "dur": 2.0,
+     "size": 0.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      1,
+      8
+     ],
+     "show": "w3",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w3",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

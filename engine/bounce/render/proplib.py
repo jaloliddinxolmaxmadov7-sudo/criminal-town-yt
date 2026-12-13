@@ -836,8 +836,81 @@ def tiny_clock(k):
     k.sphere(0.1, (0, 0, 1.2), "#c9a046", rough=0.35)
 
 
+def gas_truck(k):
+    """A fuel tanker truck (nose to +x): red cab with windows and lights, a long silver tank with hazard stripes
+    and a FLAMMABLE diamond, dark wheels."""
+    k.box((2.4, 2.4, 2.2), (4.2, 0, 1.7), "#c8282e", rough=0.35)
+    k.box((0.1, 2.0, 0.9), (5.42, 0, 2.2), "#1f2a38", rough=0.1)
+    k.box((1.6, 0.1, 0.8), (4.2, 1.22, 2.2), "#1f2a38", rough=0.1)
+    k.box((1.6, 0.1, 0.8), (4.2, -1.22, 2.2), "#1f2a38", rough=0.1)
+    for v in (-0.8, 0.8):
+        k.box((0.1, 0.4, 0.25), (5.45, v, 1.0), "#fff0c8", emit=4.0)
+    k.box((8.6, 2.2, 0.3), (-0.6, 0, 0.75), "#2a2a30", rough=0.5)
+    k.cyl(1.25, 7.6, (-0.9, 0, 2.15), "#c8ccd4", rot=(0, 90, 0), rough=0.25)
+    for e in (-4.7, 2.9):
+        k.sphere(1.25, (e, 0, 2.15), "#c8ccd4", scale=(0.25, 1, 1), rough=0.25)
+    k.box((7.6, 2.56, 0.25), (-0.9, 0, 2.15), "#f2c230", rough=0.5)
+    k.box((0.9, 0.1, 0.9), (-0.9, 1.3, 2.4), "#d83a20", rot=(0, 45, 0), emit=0.6)
+    k.box((0.9, 0.1, 0.9), (-0.9, -1.3, 2.4), "#d83a20", rot=(0, 45, 0), emit=0.6)
+    for u in (-4.0, -2.6, 2.6, 4.4):
+        for v in (-1.1, 1.1):
+            k.cyl(0.55, 0.4, (u, v, 0.55), "#1a1a1e", rot=(90, 0, 0), rough=0.8)
+            k.cyl(0.3, 0.42, (u, v, 0.55), "#9aa0aa", rot=(90, 0, 0), rough=0.3)
+
+
+def birthday_cake(k):
+    """A round two-tier birthday cake with icing drips and 18 glowing candles."""
+    k.cyl(0.9, 0.6, (0, 0, 0.3), "#f4e4f0", rough=0.6)
+    k.cyl(0.65, 0.5, (0, 0, 0.85), "#ff9ac8", rough=0.6)
+    k.cyl(1.0, 0.06, (0, 0, 0.02), "#e8e8f0", rough=0.3)
+    import math as _m
+    for i in range(18):
+        a = 2 * _m.pi * i / 18
+        r = 0.5 if i % 2 else 0.75
+        z = 1.1 if i % 2 else 0.6
+        if i % 2 == 0:
+            r, z = 0.78, 0.6
+        else:
+            r, z = 0.5, 1.1
+        k.cyl(0.03, 0.28, (r * _m.cos(a), r * _m.sin(a), z + 0.14), "#7ad0ff", rough=0.5)
+        k.sphere(0.05, (r * _m.cos(a), r * _m.sin(a), z + 0.33), "#ffd36a", emit=8.0)
+
+
+def cuffs(k):
+    """Magic Police light-cuffs: two glowing blue rings joined by a short beam (held in the hands)."""
+    for x in (-0.35, 0.35):
+        k.torus(0.28, 0.06, (x, 0, 0), "#5ab0ff", rot=(90, 0, 0), emit=6.0)
+    k.box((0.5, 0.05, 0.05), (0, 0, 0), "#9ad0ff", emit=6.0)
+
+
+def badge(k):
+    """A gold Magic Police star badge with a blue gem (held up in the hand)."""
+    import math as _m
+    k.cyl(0.32, 0.06, (0, 0, 0), "#f0c050", rot=(90, 0, 0), rough=0.25)
+    for i in range(6):
+        a = 2 * _m.pi * i / 6
+        k.box((0.16, 0.06, 0.2), (0.36 * _m.cos(a), 0, 0.36 * _m.sin(a)), "#f0c050", rot=(0, -_m.degrees(a), 0), rough=0.25)
+    k.sphere(0.1, (0, -0.05, 0), "#4a8aff", emit=3.0)
+
+
+def city_car(k):
+    """A compact city car (nose to +x): rounded body, cabin with dark glass, round wheels with silver hubs,
+    head and tail lights (the one Kai lifts with one finger)."""
+    k.box((4.4, 2.0, 0.9), (0, 0, 0.95), "#2a5aa8", rough=0.25, bevel=0.25)
+    k.box((2.5, 1.8, 0.8), (-0.2, 0, 1.75), "#2a5aa8", rough=0.25, bevel=0.25)
+    k.box((2.3, 1.86, 0.6), (-0.2, 0, 1.78), "#1f2a38", rough=0.1, bevel=0.15)
+    k.box((0.12, 1.7, 0.6), (1.02, 0, 1.75), "#1f2a38", rough=0.1)
+    for u in (-1.4, 1.4):
+        for v in (-1.0, 1.0):
+            k.cyl(0.45, 0.32, (u, v, 0.45), "#1a1a1e", rot=(90, 0, 0), rough=0.8)
+            k.cyl(0.24, 0.34, (u, v, 0.45), "#c8ccd4", rot=(90, 0, 0), rough=0.3)
+    for v in (-0.65, 0.65):
+        k.box((0.06, 0.45, 0.22), (2.22, v, 1.0), "#fff0c8", emit=4.0)
+        k.box((0.06, 0.45, 0.22), (-2.22, v, 1.0), "#ff3030", emit=3.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "bucket pipe_seg bucket_row gold_pile water_stall helipad "
+    "city_car gas_truck birthday_cake cuffs badge bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "

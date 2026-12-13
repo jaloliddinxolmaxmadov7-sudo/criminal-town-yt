@@ -1152,3 +1152,305 @@ def hourglassmarket(rng, lk):
     surround(B, m, rng)
     sky_stuff(B, m, rng)
     B.build()
+
+
+# ------------------------------------------------------------------ MAGIC CITY (owner scenario 2026-12-14)
+# A believable modern downtown (textured facades, framed windows, balconies, cornices, shop fronts with awnings,
+# sidewalks with curbs, lamps, trees, parked cars, traffic lights) with a magic layer on top: floating lanterns,
+# rune billboards, a floating crystal spire on the skyline. Owner: "real city, not boxes and triangles".
+
+def _cyl(B, x, y, z, r, h, mm, sides=12):
+    B.cone((x, y, z), r, r, h, mm, sides=sides)
+
+
+def _ball(B, x, y, z, r, mm, sides=10):
+    for k in range(4):
+        a0, a1 = -math.pi / 2 + math.pi * k / 4, -math.pi / 2 + math.pi * (k + 1) / 4
+        B.cone((x, y, z + r * math.sin(a0)), r * math.cos(a0) + 0.02, r * math.cos(a1) + 0.02, r * (math.sin(a1) - math.sin(a0)), mm, sides=sides)
+
+
+def city_mats(lk):
+    m = materials(lk)
+    night = mood_of(lk) == "dark"
+    m["glass_lit"] = emit_mat("mc_glass_lit", "#ffd9a0", 2.4 if night else 0.9)
+    m["glass_blue"] = emit_mat("mc_glass_blue", "#9fd0ff", 1.6 if night else 0.6)
+    m["glass_dark"] = mat("mc_glass_dark", "#1f2a38", 0.08)
+    m["frame"] = mat("mc_frame", "#e8e2d6", 0.5)
+    m["frame_dark"] = mat("mc_frame_dark", "#2a2a30", 0.4)
+    m["metal"] = mat("mc_metal", "#6a6e78", 0.35)
+    m["steel"] = mat("mc_steel", "#9aa0aa", 0.25)
+    m["curb"] = tmat("mc_curb", "concrete2", 3, "#bdb8b0", 0.4)
+    m["walk"] = tmat("mc_walk", "paving", 6, "#c8c0b8", 0.3)
+    m["road"] = tmat("mc_road", "asphalt2", 10, "#5a5a60", 0.5)
+    m["stripe"] = mat("mc_stripe", "#f2f0e6", 0.6)
+    m["yellow"] = mat("mc_yellow", "#f2c230", 0.5)
+    m["lamp"] = emit_mat("mc_lamp", "#fff0c8", 6.0 if night else 2.0)
+    m["leaf"] = mat("mc_leaf", "#3f7a4a", 0.8)
+    m["leaf2"] = mat("mc_leaf2", "#5a9a52", 0.8)
+    m["bark"] = mat("mc_bark", "#5a4030", 0.9)
+    m["red"] = mat("mc_red", "#c8282e", 0.4)
+    m["tl_r"] = emit_mat("mc_tl_r", "#ff3030", 4.0)
+    m["tl_g"] = emit_mat("mc_tl_g", "#30ff70", 4.0)
+    m["siren_r"] = emit_mat("mc_siren_r", "#ff2030", 6.0)
+    m["siren_b"] = emit_mat("mc_siren_b", "#2060ff", 6.0)
+    m["rune"] = emit_mat("mc_rune", "#7af0ff", 3.0)
+    m["rune2"] = emit_mat("mc_rune2", "#c07aff", 3.0)
+    m["awn"] = [tmat("mc_awn%d" % i, "fabric", 2.5, c, 0.7) for i, c in enumerate(("#b8323a", "#2e6a5a", "#2a4a8a", "#c8902a", "#6a3a7a"))]
+    m["sign"] = [emit_mat("mc_sign%d" % i, c, 2.5) for i, c in enumerate(("#ff5a7a", "#5ad0ff", "#ffd25a", "#7aff9a", "#c07aff"))]
+    fac = []
+    for i, (kind, c, mix) in enumerate((("bricks", "#ffffff", 0.0), ("plaster", "#e8dcc4", 0.6), ("bricks", "#c8a090", 0.4),
+                                         ("plaster", "#b8c8d0", 0.6), ("concrete2", "#d8d0c0", 0.5), ("plaster", "#d8b890", 0.6),
+                                         ("bricks", "#9a8a80", 0.5), ("plaster", "#a8b8a0", 0.6))):
+        fac.append(tmat("mc_fac%d_%s" % (i, mood_of(lk)), kind, 4 if kind == "bricks" else 6, c, mix))
+    m["fac"] = fac
+    return m
+
+
+def facade_building(B, m, rng, x, y_front, w, floors, depth=14.0, kind=None, shop=True, yaw_front=0):
+    """A real-looking city building whose front faces +y at y_front: storefront (glass, door, awning, sign),
+    upper floors with framed windows (some lit), sills, floor ledges, optional balconies and a fire escape,
+    a cornice, and rooftop clutter (AC boxes, water tank, antenna)."""
+    fac = kind if kind is not None else m["fac"][rng.randrange(len(m["fac"]))]
+    gh, fh = 5.0, 3.4
+    H = gh + floors * fh
+    cy = y_front - depth / 2
+    B.box((x, cy, H / 2), (w, depth, H), fac)
+    yf = y_front + 0.06
+    # ground floor
+    if shop:
+        B.box((x, yf + 0.05, 0.25), (w, 0.3, 0.5), m["curb"])                    # base plinth
+        ng = max(1, int((w - 3) / 3.2))
+        gw = (w - 2.4) / ng
+        for i in range(ng):
+            gx = x - w / 2 + 1.2 + gw * (i + 0.5)
+            if i == ng // 2:
+                B.box((gx, yf, 1.6), (1.6, 0.15, 3.2), m["glass_dark"])              # door
+                B.box((gx, yf + 0.05, 3.3), (1.9, 0.2, 0.2), m["frame_dark"])
+                B.box((gx + 0.55, yf + 0.12, 1.6), (0.08, 0.1, 0.5), m["steel"])     # handle
+            else:
+                B.box((gx, yf, 2.0), (gw - 0.4, 0.12, 2.8), m["glass_lit"] if rng.random() < 0.7 else m["glass_blue"])
+                B.box((gx, yf + 0.05, 0.6), (gw - 0.2, 0.2, 0.2), m["frame_dark"])
+                B.box((gx, yf + 0.05, 3.45), (gw - 0.2, 0.2, 0.2), m["frame_dark"])
+            B.box((gx - gw / 2, yf + 0.05, 1.9), (0.2, 0.22, 3.8), m["frame_dark"])
+        B.box((x + w / 2 - 1.1, yf + 0.05, 1.9), (0.2, 0.22, 3.8), m["frame_dark"])
+        aw = m["awn"][rng.randrange(len(m["awn"]))]
+        B.box((x, yf + 1.0, 3.95), (w - 1.0, 2.0, 0.12), aw)                        # awning (sloped look via 2 slabs)
+        B.box((x, yf + 1.95, 3.7), (w - 1.0, 0.1, 0.5), aw)
+        sg = m["sign"][rng.randrange(len(m["sign"]))]
+        B.box((x, yf + 0.12, 4.55), (min(w - 2, 7.0), 0.18, 0.8), sg)               # glowing shop sign
+        B.box((x, yf + 0.05, 4.55), (min(w - 2, 7.0) + 0.3, 0.12, 1.0), m["frame_dark"])
+    B.box((x, yf + 0.15, gh), (w + 0.2, 0.5, 0.35), m["frame"])                     # ground-floor ledge
+    # upper floors
+    nwin = max(2, int(w / 2.8))
+    pitch = w / nwin
+    balc = rng.random() < 0.45
+    for f in range(floors):
+        z0 = gh + f * fh
+        for i in range(nwin):
+            wx = x - w / 2 + pitch * (i + 0.5)
+            lit = rng.random() < (0.55 if mood_of({}) else 0.5)
+            g = m["glass_lit"] if lit else (m["glass_dark"] if rng.random() < 0.6 else m["glass_blue"])
+            B.box((wx, yf, z0 + 1.75), (1.2, 0.1, 1.7), g)
+            B.box((wx, yf + 0.08, z0 + 2.68), (1.5, 0.18, 0.16), m["frame"])         # lintel
+            B.box((wx, yf + 0.14, z0 + 0.85), (1.55, 0.3, 0.14), m["frame"])         # sill
+            B.box((wx - 0.68, yf + 0.06, z0 + 1.75), (0.12, 0.14, 1.8), m["frame"])
+            B.box((wx + 0.68, yf + 0.06, z0 + 1.75), (0.12, 0.14, 1.8), m["frame"])
+            B.box((wx, yf + 0.06, z0 + 1.75), (0.06, 0.12, 1.7), m["frame"])         # mullion
+            if rng.random() < 0.12:                                                 # AC unit under a window
+                B.box((wx + 0.3, yf + 0.35, z0 + 0.45), (0.9, 0.6, 0.55), m["steel"])
+            if rng.random() < 0.15 and lit:                                         # flower box
+                B.box((wx, yf + 0.3, z0 + 0.98), (1.3, 0.35, 0.25), m["wood"])
+                B.box((wx, yf + 0.3, z0 + 1.18), (1.2, 0.3, 0.2), m["leaf2"])
+        if balc and f % 2 == 1:                                                     # balcony with railing
+            bw = min(w - 2, 6.0)
+            B.box((x, yf + 0.7, z0 + 0.15), (bw, 1.4, 0.2), m["frame"])
+            B.box((x, yf + 1.35, z0 + 0.75), (bw, 0.06, 0.06), m["metal"])
+            B.box((x, yf + 1.35, z0 + 1.15), (bw, 0.08, 0.08), m["metal"])
+            for k in range(int(bw / 0.5) + 1):
+                B.box((x - bw / 2 + k * 0.5, yf + 1.35, z0 + 0.7), (0.05, 0.05, 0.9), m["metal"])
+        B.box((x, yf + 0.1, z0 + fh), (w + 0.1, 0.3, 0.18), m["frame"])             # floor ledge
+    if fac in m["fac"][::2] and floors >= 3 and rng.random() < 0.6:                 # fire escape zigzag
+        fx = x + w / 2 - 2.0
+        for f in range(floors):
+            z0 = gh + f * fh
+            B.box((fx, yf + 0.8, z0 + 0.1), (2.6, 1.4, 0.1), m["frame_dark"])
+            B.box((fx, yf + 1.5, z0 + 0.55), (2.6, 0.05, 0.05), m["frame_dark"])
+            B.box((fx, yf + 1.5, z0 + 0.9), (2.6, 0.05, 0.05), m["frame_dark"])
+            s = 1 if f % 2 else -1
+            B.box((fx + s * 0.3, yf + 0.8, z0 + 1.8), (0.5, 1.0, 3.4), m["frame_dark"], yaw=0)
+    B.box((x, yf + 0.25, H + 0.35), (w + 0.6, 0.8, 0.7), m["frame"])               # cornice
+    B.box((x, cy, H + 0.15), (w, depth, 0.3), m["dark"])
+    for k in range(rng.randint(1, 3)):                                              # rooftop clutter
+        ax = x + rng.uniform(-w / 2 + 1.5, w / 2 - 1.5)
+        B.box((ax, cy + rng.uniform(-3, 2), H + 0.9), (1.6, 1.2, 1.2), m["steel"])
+    if rng.random() < 0.5:
+        tx = x + rng.uniform(-w / 3, w / 3)
+        for lx in (-0.9, 0.9):
+            for ly in (-0.9, 0.9):
+                B.box((tx + lx, cy + ly, H + 1.2), (0.15, 0.15, 2.4), m["wood"])
+        _cyl(B, tx, cy, H + 2.4, 1.3, 2.6, m["wood"], 12)
+        B.cone((tx, cy, H + 5.0), 1.35, 0.1, 0.9, m["dark"], sides=12)
+    if rng.random() < 0.4:
+        B.box((x - w / 3, cy, H + 3.0), (0.1, 0.1, 6.0), m["metal"])
+    return H
+
+
+def street_lamp(B, m, x, y, face=1):
+    _cyl(B, x, y, 0, 0.18, 6.5, m["frame_dark"], 8)
+    _cyl(B, x, y, 0, 0.3, 0.6, m["frame_dark"], 8)
+    B.box((x, y + face * 0.8, 6.4), (0.12, 1.7, 0.12), m["frame_dark"])
+    B.box((x, y + face * 1.6, 6.15), (0.6, 0.9, 0.35), m["frame_dark"])
+    B.box((x, y + face * 1.6, 5.92), (0.5, 0.75, 0.1), m["lamp"])
+
+
+def street_tree(B, m, rng, x, y):
+    B.box((x, y, 0.2), (1.6, 1.6, 0.4), m["curb"])
+    _cyl(B, x, y, 0.2, 0.2, 3.2, m["bark"], 8)
+    for k in range(5):
+        _ball(B, x + rng.uniform(-0.9, 0.9), y + rng.uniform(-0.9, 0.9), 3.4 + rng.uniform(0, 1.6), rng.uniform(1.0, 1.5),
+              m["leaf"] if k % 2 else m["leaf2"], 8)
+
+
+def car(B, m, x, y, yaw=0.0, color="#2a5aa8", police=False):
+    """A parked city car along x (yaw 0 = nose to +x): body, cabin with glass, wheels, lights; police = white/blue
+    livery, a red/blue light bar and a gold door badge."""
+    body = mat("mc_car_" + color.strip("#"), color, 0.25)
+    c, s = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+    def P(u, v): return (x + u * c - v * s, y + u * s + v * c)
+    B.box((*P(0, 0), 0.95), (4.6, 2.0, 0.9), body, yaw=yaw)
+    B.box((*P(-0.2, 0), 1.75), (2.6, 1.8, 0.75), body, yaw=yaw)
+    B.box((*P(-0.2, 0), 1.75), (2.4, 1.86, 0.6), m["glass_dark"], yaw=yaw)
+    B.box((*P(1.05, 0), 1.75), (0.12, 1.7, 0.6), m["glass_dark"], yaw=yaw)
+    for u in (-1.45, 1.45):
+        for v in (-1.0, 1.0):
+            q = P(u, v)
+            B.box((q[0], q[1], 0.45), (0.9, 0.32, 0.9), m["frame_dark"], yaw=yaw)
+            B.box((q[0], q[1], 0.45), (0.64, 0.36, 0.64), m["metal"], yaw=yaw + 45 if False else yaw)
+    for v in (-0.65, 0.65):
+        B.box((*P(2.31, v), 1.0), (0.06, 0.45, 0.22), m["lamp"], yaw=yaw)
+        B.box((*P(-2.31, v), 1.0), (0.06, 0.45, 0.22), m["tl_r"], yaw=yaw)
+    B.box((*P(0, 0), 0.55), (4.7, 2.05, 0.15), m["frame_dark"], yaw=yaw)
+    if police:
+        B.box((*P(0.2, 0), 0.95), (2.0, 2.04, 0.35), mat("mc_police_band", "#1a3a8a", 0.3), yaw=yaw)
+        B.box((*P(0.2, 1.03), 1.15), (0.5, 0.05, 0.5), m["gold"], yaw=yaw)
+        B.box((*P(0.2, -1.03), 1.15), (0.5, 0.05, 0.5), m["gold"], yaw=yaw)
+        B.box((*P(-0.2, -0.45), 2.22), (0.5, 0.7, 0.22), m["siren_r"], yaw=yaw)
+        B.box((*P(-0.2, 0.45), 2.22), (0.5, 0.7, 0.22), m["siren_b"], yaw=yaw)
+        B.box((*P(-0.2, 0), 2.14), (0.6, 1.6, 0.08), m["frame_dark"], yaw=yaw)
+
+
+def traffic_light(B, m, x, y):
+    _cyl(B, x, y, 0, 0.16, 4.6, m["frame_dark"], 8)
+    B.box((x, y, 5.2), (0.6, 0.5, 1.6), m["frame_dark"])
+    B.box((x, y + 0.27, 5.65), (0.38, 0.05, 0.38), m["tl_r"])
+    B.box((x, y + 0.27, 4.75), (0.38, 0.05, 0.38), m["tl_g"])
+
+
+def magiccity(rng, lk, hq=False):
+    """MAGIC CITY downtown street (owner 2026-12-14): actors on the near sidewalk/road around the origin, camera
+    from +y. Road along x (y -12..-2) with lane lines, crosswalk, curbs; sidewalks both sides with lamps, trees,
+    benches, hydrants, bins, a bus stop; a continuous row of detailed buildings behind (fronts at y -17) and side
+    blocks; parked cars (and Magic Police cars if hq); floating lanterns and a floating crystal spire overhead.
+    hq=True puts the MAGIC POLICE headquarters in the middle of the row (columns, blue sign, flags, police cars)."""
+    m = city_mats(lk)
+    plane("ct_floor", -900, -900, 900, 900, -0.05, m["walk"])
+    G = Batch("mc_ground")
+    G.box((0, -7, 0.02), (240, 10, 0.04), m["road"])
+    for x in range(-118, 119, 6):
+        G.box((x, -7, 0.05), (3.0, 0.18, 0.02), m["stripe"])
+    G.box((0, -2.0, 0.12), (240, 0.3, 0.24), m["curb"])
+    G.box((0, -12.0, 0.12), (240, 0.3, 0.24), m["curb"])
+    G.box((0, -14.5, 0.1), (240, 5, 0.2), m["walk"])
+    G.box((0, 4, 0.1), (240, 12, 0.2), m["walk"])
+    for k in range(7):                                                        # crosswalk at x 22
+        G.box((22, -2.6 - k * 1.3, 0.05), (4.0, 0.7, 0.02), m["stripe"])
+    for x in (-40, 10, 55):
+        _cyl(G, x, -7, 0.03, 0.5, 0.04, m["metal"], 12)                        # manholes
+    G.build()
+    B = Batch("mc_city")
+    x = -110.0
+    k = 0
+    while x < 110:
+        w = rng.choice((9.0, 10.0, 12.0, 14.0))
+        cx = x + w / 2
+        if hq and abs(cx) < 9:
+            x = 9.0
+            continue
+        facade_building(B, m, rng, cx, -17.0, w, rng.randint(3, 7))
+        x += w
+        k += 1
+    if hq:
+        stone = tmat("mc_hq_stone", "concrete2", 6, "#e4e0d8", 0.3)
+        B.box((0, -24, 9), (18, 14, 18), stone)
+        B.box((0, -16.6, 0.3), (19, 1.4, 0.6), m["curb"])
+        B.box((0, -15.8, 0.15), (16, 1.0, 0.3), m["curb"])
+        for cxx in (-6, -2, 2, 6):
+            _cyl(B, cxx, -16.4, 0.6, 0.55, 8.4, stone, 16)
+            B.box((cxx, -16.4, 9.2), (1.4, 1.4, 0.4), stone)
+        B.box((0, -16.5, 10.0), (19, 1.8, 1.4), stone)
+        B.box((0, -15.55, 10.0), (12, 0.2, 1.1), emit_mat("mc_hq_sign", "#3a7aff", 3.5))     # MAGIC POLICE sign panel
+        B.box((0, -17.0, 3.0), (4.0, 0.2, 6.0), m["glass_blue"])                            # big doors
+        for gx in (-4.5, 4.5):
+            for gz in (3.5, 7.0):
+                B.box((gx * 1.6, -16.95, gz + 8), (2.0, 0.12, 2.4), m["glass_lit"])
+        B.box((0, -16.9, 13.5), (3.0, 0.2, 3.0), m["gold"])                                 # badge emblem
+        B.box((0, -16.8, 13.5), (1.6, 0.2, 1.6), emit_mat("mc_hq_star", "#ffe27a", 3.0))
+        for fx_ in (-8.5, 8.5):
+            _cyl(B, fx_, -13.5, 0, 0.1, 9.0, m["steel"], 8)
+            B.box((fx_ + 1.0, -13.5, 8.2), (2.0, 0.05, 1.2), mat("mc_flag", "#2a4aa8", 0.6))
+        for i, cx_ in enumerate((-30, -18, 16, 30)):
+            car(B, m, cx_, -10.3, 0, "#f2f2f2", police=True)
+    # side blocks (frame the street; camera side open)
+    for sx in (-1, 1):
+        facade_building(B, m, rng, sx * 34, 30.0, 12, 5, depth=10, shop=True)
+    # sidewalk furniture
+    for x_ in range(-96, 97, 12):
+        street_lamp(B, m, x_, -2.9, -1)
+        street_lamp(B, m, x_ + 6, -13.0, 1)
+    for x_ in range(-90, 91, 18):
+        if not (hq and abs(x_) < 12):
+            street_tree(B, m, rng, x_ + 3, -14.2)
+    for x_ in (-46, -16, 40, 64):
+        B.box((x_, 7.5, 0.55), (3.2, 0.9, 0.12), m["wood"])                    # benches near side
+        B.box((x_, 7.9, 0.95), (3.2, 0.12, 0.7), m["wood"])
+        for lx in (-1.4, 1.4):
+            B.box((x_ + lx, 7.6, 0.27), (0.12, 0.8, 0.55), m["frame_dark"])
+    for x_ in (-58, -28, 34, 70):
+        _cyl(B, x_, -1.2, 0.2, 0.22, 0.7, m["red"], 10)                        # hydrants
+        _ball(B, x_, -1.2, 0.95, 0.24, m["red"], 8)
+    for x_ in (-36, 28, 52):
+        _cyl(B, x_, -14.0, 0.2, 0.4, 1.1, m["frame_dark"], 10)                 # bins
+    traffic_light(B, m, 19.5, -2.6)
+    traffic_light(B, m, 24.5, -12.6)
+    # bus stop
+    B.box((-70, -14.8, 2.4), (5, 0.1, 2.6), m["glass_blue"])
+    B.box((-70, -14.0, 3.8), (5.4, 2.0, 0.15), m["frame_dark"])
+    for lx in (-2.5, 2.5):
+        B.box((-70 + lx, -14.0, 1.9), (0.12, 0.12, 3.8), m["frame_dark"])
+    # parked cars on the far side of the road
+    cols = ("#c8323a", "#2a5aa8", "#e8e8e8", "#2a2a30", "#3a8a5a", "#e8c040")
+    for i, cx_ in enumerate((-80, -62, -45, 42, 60, 78)):
+        if hq and abs(cx_) < 34:
+            continue
+        car(B, m, cx_, -10.3, 0, cols[i % len(cols)])
+    # magic layer: floating lanterns, rune billboards, floating crystal spire on the skyline
+    lan = emit_mat("mc_float_lan", "#ffb060", 3.5)
+    for i in range(36):
+        lx, ly, lz = rng.uniform(-80, 80), rng.uniform(-30, 10), rng.uniform(10, 26)
+        B.box((lx, ly, lz), (0.6, 0.6, 0.8), lan)
+    for bx in (-52, 48):
+        B.box((bx, -17.3, 22.0), (8.0, 0.3, 4.0), m["frame_dark"])
+        for r in range(5):
+            B.box((bx - 3 + r * 1.5, -17.1, 22.0 + (r % 2) * 0.6), (0.8, 0.1, 0.8), m["rune"] if r % 2 else m["rune2"])
+    sp = tmat("mc_spire", "concrete2", 8, "#a8a0c8", 0.5)
+    for (sx_, sy_, h_) in ((-60, -120, 70), (40, -140, 95), (95, -110, 55), (-110, -130, 80)):
+        B.box((sx_, sy_, h_ / 2), (10, 10, h_), sp)
+        B.cone((sx_, sy_, h_), 6, 0.3, 14, sp, sides=8)
+        for z in range(10, int(h_), 6):
+            B.box((sx_, sy_ + 5.05, z), (7, 0.1, 1.2), m["glass_lit"])
+    B.cone((0, -180, 60), 14, 0.5, 24, mat("mc_island", "#6a5a50", 0.8), sides=10, rot=0)            # floating island
+    B.box((0, -180, 60.5), (26, 26, 1.0), mat("mc_isl_top", "#4a8a52", 0.8))
+    for cr in range(6):
+        B.cone((rng.uniform(-6, 6), -180 + rng.uniform(-6, 6), 61), 1.0, 0.1, rng.uniform(4, 9), m["crystal"][cr % 4], sides=6)
+    clouds(B, rng, -260, 260, -320, -120, 85, n=30, m=m)
+    B.build()

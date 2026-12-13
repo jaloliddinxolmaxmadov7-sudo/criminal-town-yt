@@ -1014,6 +1014,8 @@ def build_beat(plan, i):
         if b.get("life_item"):                      # "life_item": "bucket" = every extra carries one
             for a_ in ex:
                 hold_item(a_, b["life_item"], 0.0, dur)
+    for bp in b.get("bus_park", []):               # a parked school bus [x, y, yaw]
+        S.props.append(dict(kind="bus", pos=(bp[0], bp[1], 0.06), yaw=bp[2], path=[(0.0, bp[0], bp[1], bp[2]), (dur, bp[0], bp[1], bp[2])]))
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
     for name, tt, g in b.get("sfx", []):
