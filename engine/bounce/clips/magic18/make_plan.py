@@ -112,7 +112,7 @@ b("My friends stepped back. Even Mia.", set=MC, look="ct_dark",
 b("Then I heard the sirens.", set=HQ, look="ct_dark", place={"me": [0, 3, 180]},
   do=[F("me", "shock", 0), dict(who="me", do="look", turn=-40, at=0.3), F("me", "terror", "w3")],
   life=[0, 0], sfx=[["rise", 0.2, 0.8]],
-  shots=[spot(0, -10, "wide", "chest", az=0), sh("me", "close", "chest", 180, "w3")])
+  shots=[spot(5, -8, "wide", "chest", az=0), sh("me", "close", "chest", 180, "w3")])
 # 14 police line
 b("Magic Police! Hands where we can see them!", set=HQ, look="ct_dark",
   place={"cop": [-4, 1, -90], "cop2": [-7.5, -2.5, -70], "me": [3, 1.5, 90]},
@@ -156,14 +156,14 @@ b("And then, behind them, a gas truck exploded.", set=HQ, look="ct_dark",
   life=[0, 0], sfx=[["thud", "w6", 1.0]],
   shots=[sh("chief", "medium", "chest", -70, 0), spot(10, -6, "wide", "chest", at="w6", az=0)])
 # 20 fire everywhere, a bus full of kids in the middle
-b("Fire everywhere. And a bus full of kids right in the middle.", set=HQ, look="ct_dark", bus_park=[[-6, -8, 0]],
-  place={"mia": [-6, -5.4, 0], "theo": [-2.6, -5.6, 10]},
+b("Fire everywhere. And a bus full of kids right in the middle.", set=HQ, look="ct_dark", bus_park=[[-16, -9, 0]],
+  place={"mia": [-8, -4.6, 0], "theo": [-4.6, -4.8, 10]},
   props=[dict(prop="gas_truck", pos=[14, -9, 0], yaw=0)],
   do=[F("mia", "scream", 0), F("theo", "terror", 0), P("mia", "hands_on_head", "w4", face="scream")],
   fx=[dict(kind="fire", at=0, **{"from": [14, -9]}, z=2, to=[14, -9], z_to=10, color="#ff7a1a", dur=3.5, size=2.2, power=1.8, aim=False),
       dict(kind="fire", at=0.4, **{"from": [6, -10]}, z=0, to=[2, -9], z_to=5, color="#ff7a1a", dur=3.0, size=1.6, power=1.6, aim=False),
       dict(kind="fire", at=1.0, **{"from": [0, -11]}, z=0, to=[-4, -10], z_to=4, color="#ff7a1a", dur=2.5, size=1.6, power=1.6, aim=False)],
-  life=[0, 0], shots=[spot(0, -6, "wide", "chest", az=0), sh("mia", "close", "chest", 0, "w4")])
+  life=[0, 0], shots=[spot(-6, -5, "wide", "chest", az=15), sh("mia", "close", "chest", 0, "w4")])
 # 21 their water magic wasn't enough
 b("Their water magic wasn't enough.", set=HQ, look="ct_dark", place={"cop": [7, -2, -135], "rosa": [10.5, -0.5, -135]},
   props=[dict(prop="gas_truck", pos=[14, -9, 0], yaw=0)],
@@ -189,7 +189,7 @@ b("Every single one.", set=HQ, look="ct_dark", place={"me": [0, -4, 0]},
   fx=[dict(kind="aura", at=0, **{"from": "me"}, color=RED, dur=1.4, size=1.4)], life=[0, 0], sfx=[["thud", "w2", 0.8]],
   shots=[sh("me", "xclose", "chest", 0, 0)])
 # 24 smoke clears, kids safe
-b("When the smoke cleared, the kids were safe.", set=HQ, look="ct_dusk", bus_park=[[-6, -8, 0]],
+b("When the smoke cleared, the kids were safe.", set=HQ, look="ct_dusk", bus_park=[[-16, -9, 0]],
   place={"mia": [-5.5, -4, 30], "theo": [-1, -4.4, 0], "jax": [-10, -3.6, 40]},
   do=[F("mia", "happy", "w4"), F("theo", "happy", "w4"), F("jax", "happy", "w4"), P("theo", "both_arms_up", "w5", face="happy"),
       dict(who="mia", do="jump", dx=0, dy=0, height=2, at="w6")],
