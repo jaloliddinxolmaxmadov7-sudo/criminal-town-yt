@@ -109,10 +109,10 @@ b("My friends stepped back. Even Mia.", set=MC, look="ct_dark",
   fx=[dict(kind="aura", at=0, **{"from": "me"}, color=RED, dur=2.4, size=0.7)], life=[0, 0],
   shots=[sh("jax", "medium", "chest", 0, 0), sh("mia", "close", "chest", 0, "w5")])
 # 13 sirens
-b("Then I heard the sirens.", set=HQ, look="ct_dark", place={"me": [0, 3, 180]},
+b("Then I heard the sirens.", set=HQ, look="ct_dark", place={"me": [3, 3, 180]},
   do=[F("me", "shock", 0), dict(who="me", do="look", turn=-40, at=0.3), F("me", "terror", "w3")],
   life=[0, 0], sfx=[["rise", 0.2, 0.8]],
-  shots=[spot(5, -8, "wide", "chest", az=0), sh("me", "close", "chest", 180, "w3")])
+  shots=[spot(5, -8, "wide", "chest", az=0), sh("me", "close", "chest", 140, "w3")])
 # 14 police line
 b("Magic Police! Hands where we can see them!", set=HQ, look="ct_dark",
   place={"cop": [-4, 1, -90], "cop2": [-7.5, -2.5, -70], "me": [3, 1.5, 90]},

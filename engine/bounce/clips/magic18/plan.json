@@ -1355,7 +1355,7 @@
    "look": "ct_dark",
    "place": {
     "me": [
-     0,
+     3,
      3,
      180
     ]
@@ -1405,7 +1405,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 180,
+     "az": 140,
      "at": "w3",
      "world_az": true,
      "on": "me"
