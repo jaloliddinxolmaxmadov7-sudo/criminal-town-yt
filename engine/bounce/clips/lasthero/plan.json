@@ -673,7 +673,7 @@
      "id": "king",
      "at": [
       0,
-      -48,
+      -39,
       0
      ],
      "style": "shadowking",
@@ -684,7 +684,7 @@
       [
        "end",
        0,
-       -34
+       -33
       ]
      ],
      "speed": 2.0
@@ -738,7 +738,7 @@
     {
      "on": {
       "x": 0,
-      "y": 2
+      "y": 4
      },
      "size": "wide",
      "height": "chest",
@@ -746,8 +746,11 @@
      "az": 0
     },
     {
-     "on": "prop:khead",
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
      "height": "ground",
      "at": "w4",
      "az": 20
@@ -1194,13 +1197,14 @@
      "on": "me"
     },
     {
-     "on": "fx:0",
+     "on": {
+      "x": 0,
+      "y": -8
+     },
      "size": "wide",
      "height": "chest",
      "at": 3.05,
-     "az": 70,
-     "follow": true,
-     "world_az": true
+     "az": 150
     },
     {
      "on": "prop:khead",
@@ -1276,7 +1280,7 @@
      "on": "mia"
     },
     {
-     "size": "xclose",
+     "size": "medium",
      "height": "high",
      "az": 20,
      "at": "w5",
@@ -1368,9 +1372,9 @@
     {
      "on": {
       "x": 0,
-      "y": -3
+      "y": -5
      },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "at": 0,
      "az": 0
@@ -1392,7 +1396,7 @@
      "on": "jax"
     },
     {
-     "size": "xclose",
+     "size": "medium",
      "height": "high",
      "az": 10,
      "at": "w8",
@@ -1681,7 +1685,7 @@
      "from": "me",
      "color": "#ff2a3a",
      "dur": 3.2,
-     "size": 1.6
+     "size": 1.1
     }
    ],
    "life": [
@@ -1847,7 +1851,7 @@
      "from": "me",
      "color": "#ff7a1a",
      "dur": 2.6,
-     "size": 1.4
+     "size": 0.9
     }
    ],
    "life": [
@@ -1950,7 +1954,7 @@
      "from": "me",
      "color": "#ff2a3a",
      "dur": 7.5,
-     "size": 2.0
+     "size": 1.1
     },
     {
      "kind": "bolt",
@@ -2205,7 +2209,7 @@
      "size": "wide",
      "height": "chest",
      "at": "w2+0.05",
-     "az": 70,
+     "az": 25,
      "follow": true,
      "world_az": true
     },
@@ -2223,7 +2227,7 @@
      "size": "wide",
      "height": "chest",
      "at": "w6+0.05",
-     "az": -70,
+     "az": -25,
      "follow": true,
      "world_az": true
     },
@@ -2371,9 +2375,12 @@
      "az": 0
     },
     {
-     "on": "prop:khead",
-     "size": "close",
-     "height": "chest",
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "ground",
      "at": "w3",
      "az": -20
     }

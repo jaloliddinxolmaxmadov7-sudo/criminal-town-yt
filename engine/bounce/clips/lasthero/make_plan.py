@@ -58,9 +58,9 @@ b("Black hood, red fire in my hands.", set=TT, look="ct_dark", place={"me": [0, 
   fx=[dict(kind="aura", at="w2", **{"from": "me"}, color=RED, dur=1.6, size=1.2)], life=[0, 0], sfx=[["sparkle", "w3", 0.7]],
   shots=[sh("me", "close", "chest", 0, 0), sh("me", "medium", "ground", 30, "w2"), sh("me", "xclose", "chest", -15, "w5")])
 b("Shadow on the skyline, coming for this land.", set=PL, look="ct_dark", place={},
-  turkeys=[KING(at=[0, MY - 14, 0], walk=[["end", 0, MY]], speed=2.0, flap=0.9)], life=[0, 0],
+  turkeys=[KING(at=[0, MY - 5, 0], walk=[["end", 0, MY + 1]], speed=2.0, flap=0.9)], life=[0, 0],
   sfx=[["thud", "w1", 0.9], ["thud", "w5", 0.9]], frames=[dict(name="king", pos=[0, MY - 7, 0], size=[24, 18, 54]), KHEAD],
-  shots=[spot(0, 2, "wide", "chest", az=0), dict(on="prop:khead", size="medium", height="ground", at="w4", az=20)])
+  shots=[spot(0, 4, "wide", "chest", az=0), spot(0, -4, "wide", "ground", at="w4", az=20)])
 b("Every light goes out, every door is shut.", set=LN, look="ct_dark",
   place={"jax": [-10, 4, 90], "skye": [6, 3, -90], "kai": [12, 6, -90], "tess": [-16, 7, 90]},
   do=[F("jax", "terror", 0), dict(who="jax", do="run", to=[-3, 9], at=0), dict(who="jax", do="hide", at="w4"),
@@ -84,17 +84,17 @@ b("Everybody's running, but I'm standing up.", set=PL, look="ct_dark",
       dict(kind="bolt", at=5.3, **{"from": [0, MY]}, z=MZ, to="me", color=RED, dur=0.5, size=1.2, power=1.8)],
   life=[0, 0], sfx=[["whoosh", 2.6, 0.9], ["thud", 5.6, 1.0]], frames=[KFR, KHEAD],
   shots=[spot(0, 0, "wide", "chest", az=0), sh("me", "medium", "chest", 180, "w3", follow=True), sh("me", "medium", "ground", 160, 2.6, follow=True),
-         dict(on="fx:0", size="wide", height="chest", at=3.05, az=70, follow=True, world_az=True), dict(on="prop:khead", size="medium", height="ground", at=4.6, az=0),
+         spot(0, -8, "wide", "chest", at=3.05, az=150), dict(on="prop:khead", size="medium", height="ground", at=4.6, az=0),
          sh("me", "wide", "high", 180, 5.5)])
 # 29.8 pre-chorus: he is down
 b("Don't look back. Don't you dare lose.", set=PL, look="ct_dark", place={"me": [0, 2, 0], "mia": [4, -3, -30]},
   do=[dict(who="me", do="lie", at=0), F("me", "pain", 0), F("mia", "cry", 0)], life=[0, 0],
-  shots=[sh("me", "close", "high", 0, 0), sh("mia", "close", "chest", -30, "w3"), sh("me", "xclose", "high", 20, "w5")])
+  shots=[sh("me", "close", "high", 0, 0), sh("mia", "close", "chest", -30, "w3"), sh("me", "medium", "high", 20, "w5")])
 b("They need a hero, and it has to be you.", set=PL, look="ct_dark",
   place={"me": [0, 2, 0], "mia": [4, -3, -30], "jax": [-8, -7, 10], "skye": [8, -8, -10], "kai": [-3, -10, 0]},
   do=[dict(who="me", do="lie", at=0), F("me", "pain", 0), F("mia", "sob", 0), P("mia", "hands_on_head", "w4", face="sob")]
      + crowd_face("worried", 0, ("jax", "skye", "kai")),
-  life=[0, 0], shots=[spot(0, -3, "wide", "chest", az=0), sh("mia", "xclose", "chest", -30, "w4"), sh("jax", "close", "chest", 10, "w7"), sh("me", "xclose", "high", 10, "w8")])
+  life=[0, 0], shots=[spot(0, -5, "medium", "chest", az=0), sh("mia", "xclose", "chest", -30, "w4"), sh("jax", "close", "chest", 10, "w7"), sh("me", "medium", "high", 10, "w8")])
 # 38.8 chorus
 b("Stand up, stand up.", set=PL, look="ct_dark",
   place={"me": [0, 2, 0], "mia": [4, -3, -30], "jax": [-8, -7, 10], "skye": [8, -8, -10], "kai": [-3, -10, 0], "tess": [-13, -9, 15]},
@@ -110,20 +110,20 @@ b("This town needs you now.", set=PL, look="ct_dark",
 b("Stand up, stand up. Never take a bow.", set=PL, look="ct_dark", place={"me": [0, 2, 0]},
   turkeys=[KING(flap=1.0)],
   do=[F("me", "furious", 0), P("me", "both_arms_up", "w4", face="furious", keep=True)],
-  fx=[dict(kind="aura", at="w2", **{"from": "me"}, color=RED, dur=3.2, size=1.6)], life=[0, 0], sfx=[["rise", "w2", 0.8]], frames=[KFR, KHEAD],
+  fx=[dict(kind="aura", at="w2", **{"from": "me"}, color=RED, dur=3.2, size=1.1)], life=[0, 0], sfx=[["rise", "w2", 0.8]], frames=[KFR, KHEAD],
   shots=[sh("me", "close", "chest", 0, 0), sh("me", "medium", "ground", 25, "w2"), sh("me", "wide", "ground", -20, "w4")])
 b("All my life, I was nobody.", set=TT, look="ct_dark", place={"me": [0, -2, 0]},
   do=[F("me", "teary", 0), dict(who="me", do="look", turn=-15, nod=15, at="w3")], life=[0, 0],
   shots=[sh("me", "close", "chest", 15, 0), sh("me", "xclose", "chest", -10, "w3")])
 b("Now I'm all they've got.", set=PL, look="ct_dark", place={"me": [0, 2, 180]}, turkeys=[KING(flap=1.0)],
   do=[F("me", "furious", 0), P("me", "hold_forward", "w3", face="furious", keep=True)],
-  fx=[dict(kind="aura", at=0, **{"from": "me"}, color=ORANGE, dur=2.6, size=1.4)], life=[0, 0], frames=[KFR, KHEAD],
+  fx=[dict(kind="aura", at=0, **{"from": "me"}, color=ORANGE, dur=2.6, size=0.9)], life=[0, 0], frames=[KFR, KHEAD],
   shots=[sh("me", "xclose", "chest", 180, 0), sh("me", "medium", "ground", 150, "w3")])
 # 56.8 breakdown, silence, flash
 b("Hear the city calling, calling out your name.", set=PL, look="ct_dark", place={"me": [0, 2, 180]},
   turkeys=[KING(flap=1.4, flap_amp=30)],
   do=[F("me", "angry", 0), P("me", "both_arms_up", 0, face="furious", keep=True)],
-  fx=[dict(kind="aura", at=0, **{"from": "me"}, color=RED, dur=7.5, size=2.0),
+  fx=[dict(kind="aura", at=0, **{"from": "me"}, color=RED, dur=7.5, size=1.1),
       dict(kind="bolt", at="w4", **{"from": [0, MY]}, z=MZ + 6, to=[6, -10], z_to=0, color=RED, dur=0.6, size=1.0, power=1.6)],
   life=[0, 0], sfx=[["rise", "w4", 0.8]], frames=[KFR, KHEAD],
   shots=[sh("me", "wide", "ground", 160, 0), sh("me", "medium", "chest", 200, "w2"), dict(on="prop:khead", size="medium", height="ground", at="w4", az=0), dict(on="prop:khead", size="close", height="chest", at="w5", az=0), sh("me", "close", "chest", 170, "w6"),
@@ -135,15 +135,15 @@ b("One hero, one fire, one town to protect.", set=PL, look="ct_dark", place={"me
       dict(kind="fire", at="w4", **{"from": "me"}, to=[0, MY + 2], z_to=MZ + 6, color=GOLD, dur=0.7, size=1.8, power=1.8, cast_pose="point"),
       dict(kind="fire", at="w6", **{"from": "me"}, to=[0, MY + 2], z_to=MZ + 4, color=RED, dur=0.9, size=2.0, power=1.8, cast_pose="hold_forward")],
   life=[0, 0], sfx=[["whoosh", 0, 1.0]], frames=[KFR, KHEAD],
-  shots=[sh("me", "medium", "ground", 170, 0, follow=True), dict(on="fx:0", size="wide", height="chest", at="w2+0.05", az=70, follow=True, world_az=True),
-         sh("me", "medium", "chest", 140, "w4", follow=True), dict(on="fx:2", size="wide", height="chest", at="w6+0.05", az=-70, follow=True, world_az=True),
+  shots=[sh("me", "medium", "ground", 170, 0, follow=True), dict(on="fx:0", size="wide", height="chest", at="w2+0.05", az=25, follow=True, world_az=True),
+         sh("me", "medium", "chest", 140, "w4", follow=True), dict(on="fx:2", size="wide", height="chest", at="w6+0.05", az=-25, follow=True, world_az=True),
          dict(on="prop:khead", size="medium", height="ground", at=6.4, az=0)])
 b("Burn the shadow down.", set=PL, look="ct_dark", place={},
   turkeys=[KING(flap=2.0, flap_amp=30, scale_keys=[["w2", 1.0], ["end", 0.05]], z_keys=[["w2", 0], ["end", -6]])],
   fx=[dict(kind="fire", at=0, **{"from": [0, MY + 8]}, z=MZ, to=[0, MY], z_to=MZ, color=GOLD, dur=2.6, size=2.4, power=2.0, aim=False),
       dict(kind="aura", at="w2", **{"from": [0, MY + 4]}, color=GOLD, dur=2.2, size=2.6)],
   life=[0, 0], sfx=[["thud", 0, 1.0], ["thud", "w3", 1.0]], frames=[KFR, KHEAD],
-  shots=[dict(on="prop:khead", size="medium", height="ground", at=0, az=0), spot(0, 0, "wide", "chest", at="w2", az=0), dict(on="prop:khead", size="close", height="chest", at="w3", az=-20)])
+  shots=[dict(on="prop:khead", size="medium", height="ground", at=0, az=0), spot(0, 0, "wide", "chest", at="w2", az=0), spot(0, -6, "wide", "ground", at="w3", az=-20)])
 # 76.0 sunrise: the town cheers
 b("Criminal town", set=PL, look="ct_dusk",
   place={"me": [0, 3, 0], "mia": [4, 1, -30], "jax": [-7, -5, 10], "skye": [7, -6, -10], "kai": [-2, -8, 0], "tess": [-12, -6, 15], "remy": [12, -5, -15]},
