@@ -1090,10 +1090,16 @@
      "who": "aren",
      "do": "run",
      "to": [
-      0,
+      5,
       -26.5
      ],
      "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w7"
     },
     {
      "who": "aren",
@@ -1134,7 +1140,7 @@
     {
      "size": "wide",
      "height": "chest",
-     "az": 160,
+     "az": 200,
      "at": 0,
      "world_az": true,
      "follow": true,
@@ -1143,7 +1149,7 @@
     {
      "size": "medium",
      "height": "chest",
-     "az": 180,
+     "az": 90,
      "at": "w10",
      "world_az": true,
      "on": "aren"
@@ -1156,9 +1162,9 @@
    "look": "ct_dark",
    "place": {
     "aren": [
-     0,
+     5,
      -26.5,
-     180
+     90
     ]
    },
    "turkeys": [
@@ -1202,7 +1208,7 @@
      "size": 1.6,
      "color": "#ef4444",
      "pos": [
-      0,
+      4,
       -24,
       7
      ],
@@ -1214,7 +1220,7 @@
      "size": 1.6,
      "color": "#ef4444",
      "pos": [
-      0,
+      4,
       -24,
       7
      ],
@@ -1226,7 +1232,7 @@
      "size": 1.6,
      "color": "#ef4444",
      "pos": [
-      0,
+      4,
       -24,
       7
      ]
@@ -1257,7 +1263,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 180,
+     "az": 90,
      "at": 0,
      "world_az": true,
      "on": "aren"
@@ -1270,9 +1276,9 @@
    "look": "ct_dark",
    "place": {
     "aren": [
-     0,
+     5,
      -26.5,
-     180
+     90
     ]
    },
    "turkeys": [
@@ -1328,7 +1334,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 180,
+     "az": 90,
      "at": 0,
      "world_az": true,
      "on": "aren"
@@ -1336,7 +1342,7 @@
     {
      "size": "medium",
      "height": "chest",
-     "az": 160,
+     "az": 60,
      "at": "w8",
      "world_az": true,
      "on": "aren"
@@ -1349,9 +1355,9 @@
    "look": "ct_dark",
    "place": {
     "aren": [
-     0,
-     -26.6,
-     180
+     2.4,
+     -27.4,
+     70
     ]
    },
    "turkeys": [
@@ -1456,9 +1462,9 @@
    "look": "ct_mystery",
    "place": {
     "aren": [
-     0,
-     -26.6,
-     180
+     3,
+     -26,
+     90
     ],
     "pip": [
      -6,
@@ -1914,9 +1920,9 @@
    "look": "ct_dark",
    "place": {
     "aren": [
-     1.5,
-     -27.5,
-     140
+     4,
+     -25.5,
+     120
     ]
    },
    "props": [
@@ -1951,7 +1957,7 @@
      "color": "#facc15",
      "pos": [
       0,
-      -30.5,
+      -28.6,
       12.6
      ]
     }
@@ -1973,12 +1979,12 @@
      "size": "medium",
      "height": "chest",
      "at": 0,
-     "az": 180
+     "az": 0
     },
     {
      "size": "close",
      "height": "chest",
-     "az": 140,
+     "az": 120,
      "at": "w11",
      "world_az": true,
      "on": "aren"

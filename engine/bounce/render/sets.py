@@ -1088,6 +1088,9 @@ def build(name, scene, look=None):
     s = lk["sun"]
     if s["energy"] > 0:
         sun(s["energy"], s["elev"], s["az"], s["color"], s["angle"], s.get("shadow", True))
+        fill = lk.get("fill", 0.45 if str(lk.get("name", "")).startswith("ct_") or lk.get("mood") else 0.0)
+        if fill:                             # soft shadowless fill from the opposite side: faces turned away from the
+            sun(s["energy"] * fill, 28, s["az"] + 180, "#e8e4ff", 8.0, False)   # sun never go black
     base = name[:-6] if name.endswith("_night") and name != "baseplate_night" else name
     if base == "driveway":
         _driveway_set(rng)

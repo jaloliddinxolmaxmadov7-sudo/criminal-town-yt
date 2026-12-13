@@ -90,30 +90,30 @@ b("Hey! Pick on someone your own size!", set=HM, look="ct_dark", place={"aren": 
 # 12 Aren runs up; the King grabs his hourglass; his sand drains too
 b("Aren ran up the stairs. The King grabbed his hourglass, and Aren's sand started draining too.", set=HM, look="ct_dark",
   place={"aren": [1, -16, 180]}, turkeys=[KING()],
-  do=[dict(who="aren", do="run", to=[0, -26.5], at=0), HG("aren", "w5"), F("aren", "pain", "w12")],
+  do=[dict(who="aren", do="run", to=[5, -26.5], at=0), dict(who="aren", do="turn", yaw=90, at="w7"), HG("aren", "w5"), F("aren", "pain", "w12")],
   fx=[dict(kind="bolt", at="w11", **{"from": "aren"}, to=[0, -29], z_to=12, color=GOLD, dur=2.0, size=0.5, aim=False, pose=False, impact=False)],
   life=[0, 0],
-  shots=[sh("aren", "wide", "chest", 160, 0, follow=True), sh("aren", "medium", "chest", 180, "w10")])
+  shots=[sh("aren", "wide", "chest", 200, 0, follow=True), sh("aren", "medium", "chest", 90, "w10")])
 # 13 five, four, three
-b("Five seconds. Four. Three.", set=HM, look="ct_dark", place={"aren": [0, -26.5, 180]}, turkeys=[KING()],
+b("Five seconds. Four. Three.", set=HM, look="ct_dark", place={"aren": [5, -26.5, 90]}, turkeys=[KING()],
   do=[HG("aren", 0), F("aren", "pain", 0), dict(who="aren", do="flicker", at="w2", until="end")],
-  signs=[SIGN("5", pos=[0, -24, 7], show=0, hide="w2", color="#ef4444", size=1.6), SIGN("4", pos=[0, -24, 7], show="w2", hide="w3", color="#ef4444", size=1.6),
-         SIGN("3", pos=[0, -24, 7], show="w3", color="#ef4444", size=1.6)], life=[0, 0],
+  signs=[SIGN("5", pos=[4, -24, 7], show=0, hide="w2", color="#ef4444", size=1.6), SIGN("4", pos=[4, -24, 7], show="w2", hide="w3", color="#ef4444", size=1.6),
+         SIGN("3", pos=[4, -24, 7], show="w3", color="#ef4444", size=1.6)], life=[0, 0],
   sfx=[["ding", 0, 0.6], ["ding", "w2", 0.6], ["ding", "w3", 0.6]],
-  shots=[sh("aren", "close", "chest", 180, 0)])
+  shots=[sh("aren", "close", "chest", 90, 0)])
 # 14 the clock key in his pocket
-b("Then Aren remembered the clock key from the desert. Still in his pocket.", set=HM, look="ct_dark", place={"aren": [0, -26.5, 180]}, turkeys=[KING()],
+b("Then Aren remembered the clock key from the desert. Still in his pocket.", set=HM, look="ct_dark", place={"aren": [5, -26.5, 90]}, turkeys=[KING()],
   do=[F("aren", "sus", 0), dict(who="aren", do="hold", item="clock_key", at="w8"), F("aren", "grin", "w9")],
   fx=[dict(kind="aura", at="w8", **{"from": "aren"}, color=GOLD, dur=1.0, size=0.6, sfx="sparkle")], life=[0, 0],
-  shots=[sh("aren", "close", "chest", 180, 0), sh("aren", "medium", "chest", 160, "w8")])
+  shots=[sh("aren", "close", "chest", 90, 0), sh("aren", "medium", "chest", 60, "w8")])
 # 15 jams it into the throne and turns it backwards
-b("He jammed it into the throne and turned it backwards.", set=HM, look="ct_dark", place={"aren": [0, -26.6, 180]}, turkeys=[KING()], frames=[KEYHOLE],
+b("He jammed it into the throne and turned it backwards.", set=HM, look="ct_dark", place={"aren": [2.4, -27.4, 70]}, turkeys=[KING()], frames=[KEYHOLE],
   do=[dict(who="aren", do="hold", item="clock_key", at=0), P("aren", "hold_forward", "w2", face="furious", keep=True)],
   fx=[dict(kind="aura", at="w4", **{"from": [0, -28.5]}, z=4.5, color=GOLD, dur=1.6, size=1.4)], life=[0, 0], sfx=[["thud", "w2", 0.9], ["rise", "w5", 0.8]],
   shots=[prop("keyhole", "medium", 0, az=0), spot(0, -24, "wide", "chest", at="w5", az=0)])
 # 16 every stolen grain flies home
 b("Every gear screamed. Every stolen grain flew back home. To every chest. To every child.", set=HM, look=LK,
-  place={"aren": [0, -26.6, 180], "pip": [-6, -2, 0], "mira": [6, -2, 0], "kai": [12, 2, -30]}, turkeys=[KING()], frames=[THRONE],
+  place={"aren": [3, -26, 90], "pip": [-6, -2, 0], "mira": [6, -2, 0], "kai": [12, 2, -30]}, turkeys=[KING()], frames=[THRONE],
   do=[HG("pip", 0), HG("mira", 0), HG("kai", 0), F("pip", "joy", "w12"), F("mira", "joy", "w14"), F("kai", "joy", "w10")],
   fx=[dict(kind="bolt", at="w5", **{"from": [0, -29]}, z=12, to=[-6, -2], z_to=3, color=GOLD, dur=1.2, size=0.6),
       dict(kind="bolt", at="w6", **{"from": [0, -29]}, z=12, to=[6, -2], z_to=3, color=GOLD, dur=1.2, size=0.6),
@@ -139,11 +139,11 @@ b("The Ticking King crumbled into a tiny old clock. Just ticking. Quietly.", set
   sfx=[["ding", "w8", 0.4], ["ding", "w9", 0.4], ["ding", "w10", 0.4]],
   shots=[prop("throne", "wide", 0, az=0), dict(on="prop:tiny_clock", size="medium", height="chest", at="w7", az=0)])
 # 20 Aren's name on the back
-b("But on the back of the clock, someone had carved a name. Aren's name.", set=HM, look="ct_dark", place={"aren": [1.5, -27.5, 140]},
+b("But on the back of the clock, someone had carved a name. Aren's name.", set=HM, look="ct_dark", place={"aren": [4, -25.5, 120]},
   props=[dict(prop="tiny_clock", pos=[0, -29.6, 10.6])],
   do=[F("aren", "sus", 0), F("aren", "shock", "w11")],
-  signs=[SIGN("AREN", pos=[0, -30.5, 12.6], show="w10", color="#facc15", size=0.7)], life=[0, 0], sfx=[["rise", "w10", 0.7]],
-  shots=[dict(on="prop:tiny_clock", size="medium", height="chest", at=0, az=180), sh("aren", "close", "chest", 140, "w11")])
+  signs=[SIGN("AREN", pos=[0, -28.6, 12.6], show="w10", color="#facc15", size=0.7)], life=[0, 0], sfx=[["rise", "w10", 0.7]],
+  shots=[dict(on="prop:tiny_clock", size="medium", height="chest", at=0, az=0), sh("aren", "close", "chest", 120, "w11")])
 # 21 question
 b("Who made the Ticking King? Comment below.", set=HM, look="ct_dark", place={"aren": [0, 3, 0]},
   do=[F("aren", "sus", 0), dict(who="aren", do="hold", item="clock_key", at=0)],
