@@ -128,3 +128,63 @@ def give(giver, taker, t, item, hold_from=None, hold_to=None):
     taker.move(t - 0.2, 0.25, reach, ease="smooth")
     giver.move(t + 0.3, 0.35, {"rarm.swing": 0.0, "rarm.raise": 0.0}, ease="smooth")
     return t + 0.65
+
+
+KNEEL = {"root.z": -1.1, "torso.pitch": 32.0, "torso.roll": 0.0, "lleg.swing": -70.0, "rleg.swing": 80.0,
+         "lleg.raise": 0.0, "rleg.raise": 0.0, "larm.swing": 70.0, "rarm.swing": 55.0, "larm.raise": 8.0,
+         "rarm.raise": 8.0, "head.nod": -18.0}
+
+
+def struggle_up(a, t, stage="all", dur=None):
+    """A hurt hero getting up SLOWLY (owner 2026-12-14: "sekin qiynalib tursin").
+    stage "kneel": lying on the back -> props up on the arms -> rolls onto one knee, hands on the ground (~3.2 s)
+    stage "slip":  kneeling, shaking -> tries to push up -> slips back down to the knee (~3.0 s)
+    stage "rise":  kneeling -> slowly stands, hunched, a hand on the chest -> straightens (~3.4 s)
+    stage "all":   the three in a row. The whole time the body trembles (torso roll / head tilt)."""
+    k = 1.0
+    t0 = t
+    def mv(dt, d, vals, ease="smooth"):
+        a.move(t0 + dt * k, d * k, vals, ease=ease)
+    if stage in ("kneel", "all"):
+        if dur and stage == "kneel":
+            k = dur / 3.2
+        a.face(t0, "pain")
+        mv(0.3, 0.9, {"torso.pitch": -40.0, "lleg.swing": 50.0, "rleg.swing": 50.0, "larm.swing": -35.0,
+                      "rarm.swing": -35.0, "head.nod": -20.0}, "heavy")
+        mv(1.6, 1.0, KNEEL, "heavy")
+        end = t0 + 3.2 * k
+        if stage == "all":
+            t0 = end
+    if stage == "slip" or stage == "all":
+        if stage == "slip":
+            if dur:
+                k = dur / 3.0
+            a.move(t0, 0.05, KNEEL, ease="linear")
+            a.face(t0, "pain")
+        a.face(t0 + 0.6 * k, "furious")
+        mv(0.9, 0.6, {"root.z": -0.35, "torso.pitch": 18.0, "lleg.swing": -35.0, "rleg.swing": 45.0,
+                      "larm.swing": 35.0, "rarm.swing": 30.0, "head.nod": -8.0}, "heavy")
+        mv(1.6, 0.25, KNEEL, "smooth")
+        a.face(t0 + 1.6 * k, "pain")
+        end = t0 + 3.0 * k
+        if stage == "all":
+            t0 = end
+    if stage == "rise" or stage == "all":
+        if stage == "rise":
+            if dur:
+                k = dur / 3.4
+            a.move(t0, 0.05, KNEEL, ease="linear")
+            a.face(t0, "pain")
+        mv(0.4, 1.6, {"root.z": 0.0, "torso.pitch": 20.0, "lleg.swing": 0.0, "rleg.swing": 0.0,
+                      "larm.swing": 60.0, "larm.raise": 25.0, "rarm.swing": 10.0, "head.nod": 10.0}, "heavy")
+        a.face(t0 + 1.8 * k, "angry")
+        mv(2.2, 1.1, {"torso.pitch": 0.0, "larm.swing": 0.0, "larm.raise": 4.0, "rarm.swing": 0.0, "head.nod": 0.0}, "smooth")
+        end = t0 + 3.4 * k
+    t_start, t_end = t, end
+
+    @a.layer
+    def _tremble(actor, tt):
+        if tt < t_start + 0.2 or tt > t_end:
+            return {}
+        return {"torso.roll": 1.8 * math.sin(tt * 31.0), "head.tilt": 2.2 * math.sin(tt * 23.0 + 1.0)}
+    return end

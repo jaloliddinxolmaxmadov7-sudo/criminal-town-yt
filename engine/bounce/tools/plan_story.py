@@ -584,6 +584,8 @@ def build_beat(plan, i):
             backwards(a, t, t + d.get("dur", 1.4), d.get("dist", 5.0))
         elif verb == "get_up":
             FL.get_up(a, t, scene=S)
+        elif verb == "struggle_up":                  # {"stage": "kneel"|"slip"|"rise"|"all", "dur"}: slow, hurt get-up
+            U.struggle_up(a, t, d.get("stage", "all"), d.get("dur"))
         elif verb == "help_up":
             tg = actors[d["target"]]
             reach_down(a, t)
@@ -728,7 +730,7 @@ def build_beat(plan, i):
             else:
                 lx, ly = d.get("x", a.value("root.x", t)), d.get("y", a.value("root.y", t))
                 lz, lyaw = d.get("z", 0.0), d.get("yaw", 0.0)
-            done = U.lie(a, t, lx, ly, lz, lyaw, face="sleep" if verb == "sleep" else d.get("face"))
+            done = U.lie(a, t, lx, ly, lz, lyaw, dur=d.get("dur", 0.45), face="sleep" if verb == "sleep" else d.get("face"))
             if verb == "sleep":
                 U.sleep_layer(a, done, dur)
         elif verb == "eat":                          # pair with "hold" of a cookie / pizza_slice
