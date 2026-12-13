@@ -455,18 +455,16 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": -9
-     },
      "size": "medium",
-     "height": "chest",
+     "height": "high",
+     "az": 0,
      "at": 0,
-     "az": 0
+     "world_az": true,
+     "on": "me"
     },
     {
-     "size": "close",
-     "height": "chest",
+     "size": "medium",
+     "height": "high",
      "az": 0,
      "at": "w5",
      "world_az": true,
@@ -730,18 +728,16 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": -9
-     },
      "size": "medium",
-     "height": "chest",
+     "height": "high",
+     "az": 0,
      "at": 0,
-     "az": 0
+     "world_az": true,
+     "on": "me"
     },
     {
-     "size": "close",
-     "height": "chest",
+     "size": "medium",
+     "height": "high",
      "az": 0,
      "at": "w5",
      "world_az": true,
@@ -749,7 +745,7 @@
     },
     {
      "size": "close",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w7",
      "world_az": true,
@@ -838,8 +834,8 @@
    ],
    "shots": [
     {
-     "size": "xclose",
-     "height": "chest",
+     "size": "close",
+     "height": "high",
      "az": 0,
      "at": 0,
      "world_az": true,
@@ -936,22 +932,20 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": -9
-     },
      "size": "medium",
-     "height": "chest",
+     "height": "high",
+     "az": 0,
      "at": 0,
-     "az": 0
-    },
-    {
-     "size": "close",
-     "height": "chest",
-     "az": -20,
-     "at": "w2",
      "world_az": true,
      "on": "sis"
+    },
+    {
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
     }
    ]
   },
@@ -1144,7 +1138,7 @@
    "shots": [
     {
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": 0,
      "world_az": true,
@@ -1152,7 +1146,7 @@
     },
     {
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w3",
      "world_az": true,
@@ -1160,15 +1154,15 @@
     },
     {
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w6",
      "world_az": true,
      "on": "grandma"
     },
     {
-     "size": "xclose",
-     "height": "chest",
+     "size": "close",
+     "height": "high",
      "az": 0,
      "at": "w14",
      "world_az": true,
@@ -1902,7 +1896,7 @@
     },
     {
      "on": "prop:guard",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "at": "w8",
      "az": 0,
@@ -2187,7 +2181,7 @@
    "shots": [
     {
      "on": "prop:guard",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "at": 0,
      "az": 0,
@@ -2491,7 +2485,7 @@
      "z": 16.2,
      "color": "#ffd36a",
      "dur": 2.0,
-     "size": 0.6,
+     "size": 0.3,
      "sfx": "sparkle"
     },
     {
@@ -2504,7 +2498,7 @@
      "z": 16.2,
      "color": "#ffd36a",
      "dur": 2.0,
-     "size": 0.6,
+     "size": 0.3,
      "sfx": "sparkle"
     }
    ],
@@ -2530,7 +2524,7 @@
     },
     {
      "on": "prop:head",
-     "size": "xclose",
+     "size": "medium",
      "height": "chest",
      "at": "w5",
      "az": 0,
@@ -2738,7 +2732,7 @@
    "shots": [
     {
      "on": "prop:guard",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "at": 0,
      "az": 0,
@@ -2842,7 +2836,7 @@
    "shots": [
     {
      "on": "prop:guard",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "at": 0,
      "az": -20,
@@ -2862,7 +2856,7 @@
   },
   {
    "text": "Now we are the richest family in town. And the mayor? He eats bones.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_dusk",
    "place": {
     "me": [
@@ -3093,7 +3087,7 @@
    "shots": [
     {
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": 0,
      "world_az": true,
@@ -3101,7 +3095,7 @@
     },
     {
      "size": "close",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w7",
      "world_az": true,
@@ -3111,7 +3105,7 @@
   },
   {
    "text": "Would YOU eat bones for a treasure? Comment below.",
-   "set": "ct_bonetown",
+   "set": "ct_bonetown_empty",
    "look": "ct_dusk",
    "place": {
     "me": [
