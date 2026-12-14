@@ -67,7 +67,7 @@ b("Floor one. Take one coin... without waking the guardian.", set=F1, look="ct_d
   place={"me": [-1.5, 6, 180], "skye": [2.5, 7, 200]}, turkeys=[SLIME()],
   do=[F("me", "shock", 0), dict(who="me", do="look", nod=-20, at=0.2), F("skye", "sus", 0), dict(who="skye", do="look", nod=-20, at=0.3),
       F("skye", "smug", "w6")],
-  signs=[SIGN("TAKE 1 COIN", pos=[0, -28.6, 18], show="w2", color="#ffd257", size=1.0), SIGN("DON'T WAKE IT", pos=[0, -28.6, 16.2], show="w5", color="#ef4444", size=0.9)],
+  signs=[SIGN("TAKE 1 COIN", pos=[0, -28.6, 18], show=0, color="#ffd257", size=1.0), SIGN("DON'T WAKE IT", pos=[0, -28.6, 16.2], show="w5", color="#ef4444", size=0.9)],
   life=[0, 0], sfx=[["thud", 0, 0.5]], frames=[dict(name="qsign", pos=[0, -28.6, 17], size=[10, 1, 5])],
   shots=[prop("qsign", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w3"), sh("skye", "close", "chest", 200, "w6")])
 # 6 Skye tries first; slips on the coins
@@ -76,7 +76,7 @@ b("Easy, right? A girl named Skye tried first. Her foot slipped on the coins.", 
   do=[F("skye", "smug", 0), W("skye", [1.5, -0.5], "w4", gait="sneak"), dict(who="skye", do="fall", at="w11"), F("skye", "shock", "w11"),
       F("me", "worried", "w11")],
   life=[0, 0], sfx=[["boing", "w11", 0.6]],
-  shots=[sh("skye", "medium", "chest", 180, 0), spot(1.5, 2, "wide", "chest", at="w4", az=-30), sh("skye", "close", "ground", 90, "w11")])
+  shots=[sh("skye", "medium", "chest", 180, 0), spot(1.5, 2, "wide", "chest", at="w4", az=-30), spot(1.5, 1.5, "medium", "ground", at="w11", az=0)])
 # 7 Skye: oops
 b("Oops.", set=F1, look="ct_dark", place={"skye": [1.5, -0.5, 20]}, turkeys=[SLIME()],
   do=[dict(who="skye", do="get_up", at=0), F("skye", "terror", 0)], life=[0, 0],
@@ -121,19 +121,19 @@ b("Good slime. Nice slime.", set=F1, look="ct_dark", place={"me": [-2, 5, 180]},
   shots=[sh("me", "close", "chest", 180, 0), prop("pile", "medium", "w2", az=0, h="chest")])
 # 13 it yawns and sleeps; the coin lands; the wall prints $100
 b("It yawned, and went back to sleep. The coin landed in my hand. Then the wall printed a paper. Floor one complete. Reward: one hundred dollars.",
-  set=F1, look="ct_dark", place={"me": [-2, 5, 180]}, turkeys=[SLIME("eye", hide=1.0, scale_keys=[[0, 1.0], [0.5, 1.2]]), SLIME(show=1.0)], frames=[PRINTER, PILE],
-  do=[F("me", "shock", 0), dict(who="me", do="hold", item="gold_coin", at="w6"), F("me", "joy", "w8"), W("me", [26, 2], "w10"),
+  set=F1, look="ct_dark", place={"me": [-2, 5, 180]}, turkeys=[SLIME("eye", hide=1.0, scale_keys=[[0, 1.0], [0.5, 1.2]]), SLIME(show=1.0)], frames=[PILE, dict(name="qsign", pos=[0, -28.6, 17], size=[10, 1, 5])],
+  do=[F("me", "shock", 0), dict(who="me", do="hold", item="gold_coin", at="w6"), F("me", "joy", "w8"), 
       dict(who="me", do="hold", item="ticket", at="w17"), F("me", "joy", "w17")],
   fx=[dict(kind="aura", at="w6", **{"from": "me"}, color=GOLD, dur=0.7, size=0.8)],
-  signs=[SIGN("FLOOR 1 COMPLETE", pos=[30, 2, 8.6], show="w15", color="#4ade80", size=0.8), SIGN("+$100", pos=[30, 2, 7.2], show="w20", color="#facc15", size=1.0)],
+  signs=[SIGN("FLOOR 1 COMPLETE", pos=[0, -28.6, 16], show="w15", color="#4ade80", size=1.0), SIGN("+$100", over="me", show="w20", color="#facc15", size=1.0)],
   life=[0, 0], sfx=[["boing", 0.2, 0.4], ["ding", "w6", 0.6], ["ding", "w14", 0.5], ["sparkle", "w20", 0.7]],
-  shots=[prop("pile", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w5"), spot(14, 2, "wide", "chest", at="w10", az=0),
-         prop("printer", "medium", "w15", az=90, h="chest"), sh("me", "close", "chest", -110, "w21")])
+  shots=[prop("pile", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w5"), sh("me", "medium", "chest", 160, "w10"),
+         prop("qsign", "medium", "w15", az=0, h="chest"), sh("me", "close", "chest", 180, "w20")])
 # 14 me: a hundred dollars for one coin
-b("A hundred dollars! For one coin!", set=F1, look="ct_dusk", place={"me": [26, 2, 90]}, turkeys=[SLIME()],
+b("A hundred dollars! For one coin!", set=F1, look="ct_dusk", place={"me": [-2, 5, 180]}, turkeys=[SLIME()],
   do=[F("me", "joy", 0), dict(who="me", do="hold", item="ticket", at=0), dict(who="me", do="jump", at="w2"), dict(who="me", do="jump", at="w5")],
   signs=[SIGN("$100", over="me", show="w1", color="#4ade80", size=1.1)], life=[0, 0], sfx=[["sparkle", "w1", 0.6]],
-  shots=[sh("me", "close", "chest", 90, 0), sh("me", "medium", "ground", 70, "w3")])
+  shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "ground", 160, "w3")])
 # 15 the door to floor two opens; someone calls my name
 b("Then the door to floor two opened by itself. And from upstairs, someone was calling my name. Who is waiting on floor two? Comment below.",
   set=F1O, look="ct_dark", place={"me": [0, -1, 180]}, turkeys=[SLIME()], frames=[DOOR2],

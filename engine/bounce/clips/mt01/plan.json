@@ -723,7 +723,7 @@
    "signs": [
     {
      "text": "TAKE 1 COIN",
-     "show": "w2",
+     "show": 0,
      "size": 1.0,
      "color": "#ffd257",
      "pos": [
@@ -930,12 +930,14 @@
      "az": -30
     },
     {
-     "size": "close",
+     "on": {
+      "x": 1.5,
+      "y": 1.5
+     },
+     "size": "medium",
      "height": "ground",
-     "az": 90,
      "at": "w11",
-     "world_az": true,
-     "on": "skye"
+     "az": 0
     }
    ]
   },
@@ -1971,19 +1973,6 @@
    ],
    "frames": [
     {
-     "name": "printer",
-     "pos": [
-      30.5,
-      2,
-      4
-     ],
-     "size": [
-      3,
-      5,
-      7
-     ]
-    },
-    {
      "name": "pile",
      "pos": [
       0,
@@ -1994,6 +1983,19 @@
       16,
       14,
       8
+     ]
+    },
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      17
+     ],
+     "size": [
+      10,
+      1,
+      5
      ]
     }
    ],
@@ -2015,15 +2017,6 @@
      "do": "face",
      "face": "joy",
      "at": "w8"
-    },
-    {
-     "who": "me",
-     "do": "walk",
-     "to": [
-      26,
-      2
-     ],
-     "at": "w10"
     },
     {
      "who": "me",
@@ -2052,12 +2045,12 @@
     {
      "text": "FLOOR 1 COMPLETE",
      "show": "w15",
-     "size": 0.8,
+     "size": 1.0,
      "color": "#4ade80",
      "pos": [
-      30,
-      2,
-      8.6
+      0,
+      -28.6,
+      16
      ]
     },
     {
@@ -2065,11 +2058,7 @@
      "show": "w20",
      "size": 1.0,
      "color": "#facc15",
-     "pos": [
-      30,
-      2,
-      7.2
-     ]
+     "over": "me"
     }
    ],
    "life": [
@@ -2116,28 +2105,26 @@
      "on": "me"
     },
     {
-     "on": {
-      "x": 14,
-      "y": 2
-     },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
+     "az": 160,
      "at": "w10",
-     "az": 0
+     "world_az": true,
+     "on": "me"
     },
     {
-     "on": "prop:printer",
+     "on": "prop:qsign",
      "size": "medium",
      "height": "chest",
      "at": "w15",
-     "az": 90,
+     "az": 0,
      "world_az": true
     },
     {
      "size": "close",
      "height": "chest",
-     "az": -110,
-     "at": "w21",
+     "az": 180,
+     "at": "w20",
      "world_az": true,
      "on": "me"
     }
@@ -2149,9 +2136,9 @@
    "look": "ct_dusk",
    "place": {
     "me": [
-     26,
-     2,
-     90
+     -2,
+     5,
+     180
     ]
    },
    "turkeys": [
@@ -2253,7 +2240,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": 90,
+     "az": 180,
      "at": 0,
      "world_az": true,
      "on": "me"
@@ -2261,7 +2248,7 @@
     {
      "size": "medium",
      "height": "ground",
-     "az": 70,
+     "az": 160,
      "at": "w3",
      "world_az": true,
      "on": "me"
