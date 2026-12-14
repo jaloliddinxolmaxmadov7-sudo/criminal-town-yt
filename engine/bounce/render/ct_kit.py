@@ -1469,3 +1469,114 @@ def magiccity(rng, lk, hq=False, lights=1.0):
         B.box((5.0, -16.8, 11.0), (0.12, 0.2, 2.4), m["frame"])
     clouds(B, rng, -260, 260, -320, -120, 85, n=30, m=m)
     B.build()
+
+
+# ------------------------------------------------------------------ THE GOLD VAULT (RIFTWALKER ep5, 2026-12-14)
+# A huge treasure cave: a mountain of gold coins, crowns, goblets, chests and gems in the middle, the dragon
+# lies on top of it; glowing crystal clusters, jagged rock walls, stalactites, braziers with fire, golden
+# statues of people who answered the riddle wrong (statues=False = they woke up and left).
+
+def coin_heap(B, m, rng, x, y, r, h, n=300, gems=True):
+    """A mound of gold: a smooth emissive gold cone covered with tilted coins, goblets, crowns and gems."""
+    B.cone((x, y, 0), r, r * 0.12, h, m["gold_e"], sides=18)
+    for _ in range(int(r * 1.5)):                         # lumps so the heap is not a smooth cone
+        a = rng.uniform(0, 2 * math.pi); d = rng.uniform(0.25, 0.85) * r
+        rr = rng.uniform(0.18, 0.32) * r
+        z0 = max(0.0, h * (1 - d / r) - rr * 0.5)
+        B.cone((x + math.cos(a) * d, y + math.sin(a) * d, z0), rr, rr * 0.2, rr * 0.9, m["gold_e"], sides=10)
+    for _ in range(n):
+        a = rng.uniform(0, 2 * math.pi)
+        d = math.sqrt(rng.uniform(0, 1)) * r
+        z = h * (1 - d / r) * 0.97 + 0.05
+        cx, cy = x + math.cos(a) * d, y + math.sin(a) * d
+        B.cone((cx, cy, z), 0.3, 0.3, 0.08, m["coin"], sides=10, rot=rng.uniform(-0.5, 0.5))
+    for _ in range(n // 25):
+        a = rng.uniform(0, 2 * math.pi); d = math.sqrt(rng.uniform(0.05, 0.9)) * r
+        z = h * (1 - d / r) * 0.95
+        cx, cy = x + math.cos(a) * d, y + math.sin(a) * d
+        kind = rng.randrange(4)
+        if kind == 0:                                     # goblet
+            B.cone((cx, cy, z), 0.35, 0.08, 0.5, m["coin"], sides=10)
+            B.cone((cx, cy, z + 0.5), 0.08, 0.4, 0.6, m["coin"], sides=10)
+        elif kind == 1:                                   # crown with gem points
+            B.cone((cx, cy, z), 0.55, 0.6, 0.45, m["coin"], sides=12)
+            for j in range(5):
+                aa = j * 2 * math.pi / 5
+                B.cone((cx + math.cos(aa) * 0.55, cy + math.sin(aa) * 0.55, z + 0.45), 0.12, 0.0, 0.35, m["coin"], sides=4)
+            B.box((cx, cy + 0.58, z + 0.25), (0.22, 0.1, 0.22), m["crystal"][1])
+        elif kind == 2 and gems:                          # big gem
+            B.cone((cx, cy, z), 0.45, 0.0, 0.9, m["crystal"][rng.randrange(4)], sides=5)
+        else:                                             # treasure chest
+            yaw = rng.uniform(0, 180)
+            B.box((cx, cy, z + 0.45), (1.6, 1.0, 0.9), m["wood"], yaw=yaw)
+            B.box((cx, cy, z + 0.95), (1.7, 1.05, 0.12), m["coin"], yaw=yaw)
+            B.box((cx, cy, z + 1.05), (1.4, 0.8, 0.2), m["gold_e"], yaw=yaw)
+
+
+def gold_statue(B, m, x, y, yaw=0.0, s=1.0, pose=0):
+    """A person turned to gold: legs, body, head, arms (pose 0 arms up in fear, 1 arm reaching, 2 covering face)."""
+    g = m["statue"]
+    B.box((x, y, 0.3 * s), (2.0 * s, 2.0 * s, 0.6 * s), m["rock"], yaw=yaw)            # plinth of rock
+    for sx in (-1, 1):
+        B.box((x + sx * 0.32 * s, y, 1.45 * s), (0.42 * s, 0.45 * s, 1.7 * s), g, yaw=yaw)
+    B.box((x, y, 3.0 * s), (1.25 * s, 0.7 * s, 1.5 * s), g, yaw=yaw)
+    _ball(B, x, y, 4.25 * s, 0.6 * s, g)
+    c, sn = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+    for sx in (-1, 1):
+        ax, ay = x + sx * 0.85 * s * c, y + sx * 0.85 * s * sn
+        if pose == 0:
+            B.box((ax, ay, 4.2 * s), (0.32 * s, 0.32 * s, 1.5 * s), g, yaw=yaw)
+        elif pose == 1 and sx > 0:
+            B.box((ax - 0.9 * s * sn, ay + 0.9 * s * c, 3.5 * s), (0.32 * s, 1.6 * s, 0.32 * s), g, yaw=yaw)
+        else:
+            B.box((ax, ay, 2.8 * s), (0.32 * s, 0.32 * s, 1.3 * s), g, yaw=yaw)
+
+
+def goldvault(rng, lk, statues=True):
+    m = materials(lk)
+    m["gold_e"] = emit_mat("ct_gold_e", "#e6a62a", 0.42)
+    m["coin"] = emit_mat("ct_coin", "#ffd257", 0.9)
+    m["statue"] = emit_mat("ct_statue_gold", "#d9a12a", 0.35)
+    cave = tmat("ct_cave", "concrete2", 9, "#5a4636", 0.8)
+    m["rock"] = cave
+    plane("ct_vfloor", -900, -900, 900, 900, 0.0, tmat("ct_vfl", "concrete2", 10, "#4a3a2c", 0.8))
+    B = Batch("ct_goldvault")
+    # the gold mountain at the back (dragon lies on top: ~ (0, -24, 12)) + small heaps all around the floor
+    coin_heap(B, m, rng, 0, -26, 17, 12, n=900)
+    for (x, y, r, h) in ((-17, -12, 5, 3), (16, -13, 6, 3.5), (-26, -2, 4, 2.2), (25, -3, 4.5, 2.5), (-12, 9, 2.6, 1.2),
+                         (13, 10, 3, 1.4), (-30, 12, 4, 2), (30, 13, 4, 2), (8, -8, 2.4, 1.0), (-8, -9, 2.2, 1.0)):
+        coin_heap(B, m, rng, x, y, r, h, n=int(r * r * 9))
+    for _ in range(160):                                  # loose coins on the floor where the actors walk
+        x, y = rng.uniform(-24, 24), rng.uniform(-10, 14)
+        B.cone((x, y, 0.02), 0.26, 0.26, 0.06, m["coin"], sides=10, rot=rng.uniform(-0.2, 0.2))
+    # jagged rock walls in a horseshoe round the back and sides, stalactites hanging from rock arches
+    for k in range(64):                                   # full ring: the camera side is cave too
+        a = math.radians(k * 360 / 64)
+        R = rng.uniform(44, 52) if math.sin(a) > -0.2 else rng.uniform(56, 62)
+        x, y = math.cos(a) * R, -10 - math.sin(a) * R
+        h = rng.uniform(26, 48)
+        B.cone((x, y, 0), rng.uniform(7, 11), rng.uniform(0.5, 2.5), h, cave, sides=7)
+    for k in range(13):                                   # arches: thick rock beams high above with stalactites
+        y = -46 + k * 7.5
+        B.box((0, y, 46 + rng.uniform(-2, 2)), (100, 5, 6), cave)
+        for j in range(10):
+            x = rng.uniform(-44, 44)
+            L = rng.uniform(4, 11)
+            B.cone((x, y + rng.uniform(-2, 2), 43 - L), 0.05, rng.uniform(1.0, 2.2), L, cave, sides=6)
+    # glowing crystal clusters against the walls, braziers with fire, a stone path to the mountain
+    for (x, y, s_) in ((-34, -18, 1.8), (34, -20, 2.0), (-38, 2, 1.4), (38, 4, 1.5), (-22, -34, 2.2), (22, -36, 2.0),
+                       (-30, 16, 1.2), (30, 18, 1.3), (-6, -42, 2.4), (8, -40, 1.8), (-14, 26, 1.6), (12, 27, 1.8), (0, 29, 1.4)):
+        crystals(B, m, rng, x, y, s_)
+    fire = emit_mat("ct_fire", "#ff7a1a", 6.0)
+    fire2 = emit_mat("ct_fire2", "#ffd36a", 8.0)
+    for (x, y) in ((-20, 4), (20, 4), (-22, -10), (22, -10), (-14, 16), (14, 16), (-6, 23), (7, 23)):
+        B.cone((x, y, 0), 0.9, 0.5, 3.6, cave, sides=8)
+        B.cone((x, y, 3.6), 1.4, 1.6, 0.6, m["gold_e"], sides=10)
+        B.cone((x, y, 4.2), 1.1, 0.0, 2.0, fire, sides=7)
+        B.cone((x, y, 4.2), 0.6, 0.0, 2.8, fire2, sides=6)
+    for k in range(9):
+        B.box((rng.uniform(-1.5, 1.5), 4 - k * 2.4, 0.06), (rng.uniform(2.4, 3.4), 2.0, 0.12), tmat("ct_vpath", "paving", 6, "#8a7a62", 0.6), yaw=rng.uniform(-10, 10))
+    if statues:
+        for (x, y, yaw, p) in ((-11, -4, 30, 0), (11, -5, -30, 1), (-18, 6, 60, 2), (18, 7, -60, 0), (-6, -14, 10, 1), (6, -15, -10, 2)):
+            gold_statue(B, m, x, y, yaw, 1.05, p)
+    B.build()

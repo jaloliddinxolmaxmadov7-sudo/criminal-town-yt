@@ -1,0 +1,2938 @@
+{
+ "cine": true,
+ "cast": {
+  "aren": "criminal",
+  "pip": "pip",
+  "kai": "kai",
+  "tess": "tess",
+  "theo": "theo",
+  "grandma": "grandma",
+  "mayor": "mayor"
+ },
+ "beats": [
+  {
+   "text": "The clock with Aren's name started ticking louder. Then it cracked open, and a new rift swallowed him whole.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      1.8,
+      4.0,
+      3.0
+     ],
+     "hide": "w10"
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w12",
+     "face": "terror"
+    },
+    {
+     "who": "aren",
+     "do": "vanish",
+     "at": "w17"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TICK",
+     "show": "w4",
+     "size": 0.6,
+     "color": "#facc15",
+     "pos": [
+      2.6,
+      4.0,
+      4.6
+     ],
+     "hide": "w6"
+    },
+    {
+     "text": "TICK",
+     "show": "w6",
+     "size": 0.8,
+     "color": "#facc15",
+     "pos": [
+      1.0,
+      4.0,
+      4.9
+     ],
+     "hide": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": [
+      1.8,
+      4.0
+     ],
+     "z": 3,
+     "color": "#9a5bff",
+     "dur": 1.2,
+     "size": 1.2,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w14",
+     "from": "aren",
+     "color": "#9a5bff",
+     "dur": 2.0,
+     "size": 2.6,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.4
+    ],
+    [
+     "ding",
+     "w6",
+     0.5
+    ],
+    [
+     "thud",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -25,
+     "at": 0,
+     "world_az": true,
+     "still": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:tiny_clock",
+     "size": "close",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "crash": true
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w13",
+     "world_az": true,
+     "shake": [
+      "w14",
+      "w18"
+     ],
+     "dutch": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "He landed in a cave made of gold. Coins, crowns, chests. A mountain of treasure, taller than a house.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "drop",
+     "height": 12,
+     "at": 0.2,
+     "face": "dizzy"
+    },
+    {
+     "who": "aren",
+     "do": "get_up",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -25,
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      0,
+      6
+     ],
+     "z": 13,
+     "color": "#9a5bff",
+     "dur": 0.8,
+     "size": 0.9,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.9,
+     0.7
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "orbit": 26
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w15",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Okay. I'm rich. I am officially rich!",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "aren",
+     "do": "jump",
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "jump",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w3",
+     "size": 1.0,
+     "color": "#4ade80",
+     "over": "aren"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w4",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Then the mountain breathed. Two golden eyes opened. A dragon was sleeping on the gold.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -4,
+     5,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ],
+     "hide": "w5",
+     "z_keys": [
+      [
+       0,
+       4.4
+      ],
+      [
+       1.0,
+       5.0
+      ],
+      [
+       2.0,
+       4.4
+      ]
+     ]
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ],
+     "show": "w5"
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w10",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.3,
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "still": true
+    },
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w4",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w10",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Every coin here pays for one right answer. Answer my riddle, little thief, and take what you can carry.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w4",
+       -10
+      ],
+      [
+       "w10",
+       4
+      ],
+      [
+       "w15",
+       -12
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -30,
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "smug",
+     "at": "w16"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 ANSWER = 1 COIN",
+     "show": "w2",
+     "size": 0.9,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -14,
+      16
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "ground",
+     "at": "w10",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w15",
+     "az": 0,
+     "orbit": -20
+    }
+   ]
+  },
+  {
+   "text": "All around the cave stood golden statues. People who had answered wrong.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     6,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "walk",
+     "to": [
+      -3,
+      2
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -11,
+      "y": -4
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 20,
+     "orbit": 24
+    },
+    {
+     "on": {
+      "x": 11,
+      "y": -5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": -20,
+     "orbit": -20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w10",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "And one of them was still moving. A boy named Pip, turning to gold up to his chest.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     1.5,
+     4.5,
+     -90
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0,
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "pip",
+     "do": "look",
+     "nod": 12,
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 7.0,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "show": "w13",
+     "size": 0.7,
+     "color": "#facc15",
+     "over": "pip"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 6.5,
+      "y": 3.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 90
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 140,
+     "at": "w8",
+     "world_az": true,
+     "on": "pip"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 130,
+     "at": "w13",
+     "world_az": true,
+     "on": "pip"
+    }
+   ]
+  },
+  {
+   "text": "Please. Don't guess. It's a trick.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     2.3,
+     4.5,
+     -90
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "worried"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0,
+     "face": "teary",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 4.0,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 110,
+     "at": 0,
+     "world_az": true,
+     "on": "pip"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -110,
+     "at": "w3",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "What gets bigger, the more you take away from it?",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     -130
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w3",
+       -12
+      ],
+      [
+       "w8",
+       3
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -30,
+     "at": 0.2
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 4.0,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "show": "w4",
+     "size": 1.6,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -16,
+      18
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "dutch": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Aren looked at the gold. Then at Pip. Then at his own empty pocket.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     2,
+     4.5,
+     180
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     -120
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sad",
+     "at": "w6"
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": 30,
+     "at": "w10"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "smug",
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 6.0,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -120,
+     "at": "w4",
+     "world_az": true,
+     "on": "pip"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w9",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "A hole. The more you take, the bigger it gets.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     -130
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 4.0,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 170,
+     "at": "w4",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "The dragon roared so hard the whole mountain shook. Then it laughed.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -1,
+     4,
+     180
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     -130
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w2",
+       -18
+      ],
+      [
+       "w6",
+       6
+      ],
+      [
+       "w8",
+       -14
+      ]
+     ],
+     "hide": "w9"
+    },
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.9,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ],
+     "show": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "aren",
+     "do": "walk",
+     "to": [
+      -3,
+      7
+     ],
+     "at": "w3",
+     "gait": "run"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 5.0,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -21
+     ],
+     "z": 18.0,
+     "color": "#ff9a3a",
+     "dur": 1.6,
+     "size": 3.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ],
+    [
+     "rise",
+     "w3",
+     0.8
+    ],
+    [
+     "boing",
+     "w10",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true,
+     "shake": [
+      "w2",
+      "w8"
+     ]
+    },
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w5",
+      "w8"
+     ]
+    },
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w9",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Correct. Now choose. Take all the gold you can carry, or save the boy.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     -130
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w3",
+       -10
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -25,
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "teary",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 5.0,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "show": "w6",
+     "size": 1.1,
+     "color": "#facc15",
+     "pos": [
+      -6,
+      -18,
+      14
+     ]
+    },
+    {
+     "text": "PIP",
+     "show": "w11",
+     "size": 0.8,
+     "color": "#7ad0ff",
+     "over": "pip"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "world_az": true,
+     "orbit": 18
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -130,
+     "at": "w11",
+     "world_az": true,
+     "on": "pip"
+    }
+   ]
+  },
+  {
+   "text": "Aren didn't even look at the gold. He raised his hand, and purple rift magic exploded over Pip. The gold cracked like an eggshell and fell away.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     1.5,
+     5,
+     -90
+    ],
+    "pip": [
+     6.5,
+     3.5,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w7",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "shock",
+     "at": "w12"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w21"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 4.5,
+     "size": 1.0
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": "aren",
+     "to": "pip",
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.0,
+     "power": 1.5,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "aura",
+     "at": "w12",
+     "from": "pip",
+     "color": "#9a5bff",
+     "dur": 2.0,
+     "size": 2.2,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w19",
+     "from": "pip",
+     "color": "#f2b632",
+     "dur": 1.0,
+     "size": 1.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w12",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w19",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -140,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w8+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": "w15",
+     "world_az": true,
+     "shake": [
+      "w15",
+      "w18"
+     ],
+     "on": "pip"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 140,
+     "at": "w20",
+     "world_az": true,
+     "on": "pip"
+    }
+   ]
+  },
+  {
+   "text": "And one by one, every statue in the cave started to breathe again.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dusk",
+   "place": {
+    "kai": [
+     -11,
+     -4,
+     30
+    ],
+    "tess": [
+     11,
+     -5,
+     -30
+    ],
+    "theo": [
+     -18,
+     6,
+     60
+    ],
+    "grandma": [
+     18,
+     7,
+     -60
+    ],
+    "mayor": [
+     -6,
+     -14,
+     10
+    ],
+    "aren": [
+     1.5,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.3,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "theo",
+     "do": "get_up",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "nod": 15,
+     "at": "w5"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "kai",
+     "color": "#f2b632",
+     "dur": 0.9,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "tess",
+     "color": "#f2b632",
+     "dur": 0.9,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "theo",
+     "color": "#f2b632",
+     "dur": 0.9,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "grandma",
+     "color": "#f2b632",
+     "dur": 0.9,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": "mayor",
+     "color": "#f2b632",
+     "dur": 0.9,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ],
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3",
+     "world_az": true,
+     "on": "tess"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "orbit": -24
+    }
+   ]
+  },
+  {
+   "text": "I'm... I'm real again!",
+   "set": "ct_goldvault_free",
+   "look": "ct_dusk",
+   "place": {
+    "pip": [
+     3.2,
+     4,
+     90
+    ],
+    "aren": [
+     -0.8,
+     4.5,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "happy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "pip",
+     "do": "jump",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.2,
+      "y": 4.3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w2",
+     "world_az": true,
+     "on": "pip"
+    }
+   ]
+  },
+  {
+   "text": "A thousand years, and no one ever chose a person over gold. Take this.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ],
+    "pip": [
+     4,
+     5.5,
+     -160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w8",
+       -6
+      ],
+      [
+       "w12",
+       -16
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -22.8,
+      16.0
+     ],
+     "size": [
+      6,
+      6,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -25,
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "happy",
+     "at": "w9"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "ground",
+     "at": "w10",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The dragon dropped one coin into Aren's hand. On the coin was a face. Aren's face. But old.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     0
+    ],
+    "pip": [
+     3,
+     4.5,
+     -60
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w14"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "shock",
+     "at": "w15"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "aren",
+     "color": "#ffcf6a",
+     "dur": 0.8,
+     "size": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "OLD AREN?",
+     "show": "w15",
+     "size": 0.7,
+     "color": "#facc15",
+     "over": "aren"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.6
+    ],
+    [
+     "rise",
+     "w14",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "at": "w8",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w14",
+     "world_az": true,
+     "crash": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Who put Aren on the coin? Comment below.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     4,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "drag_happy",
+     "at": [
+      0,
+      -24,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.55,
+     "z": 5.0,
+     "hover": 0.45,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      4,
+      7
+     ],
+     "show": "w3",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  }
+ ]
+}

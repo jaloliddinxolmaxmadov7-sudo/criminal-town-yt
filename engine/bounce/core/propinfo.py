@@ -56,6 +56,7 @@ PROPS = {
     "birthday_cake": dict(size=(2.0, 2.0, 1.5)),
     "cuffs":        dict(size=(1.3, 0.4, 0.7), hand=True),
     "badge":        dict(size=(0.8, 0.2, 0.8), hand=True),
+    "gold_coin":    dict(size=(0.9, 0.2, 0.9), hand=True),
     "money_bag":    dict(size=(1.2, 1.2, 1.5), hand=True),
     "lever_base":   dict(size=(2.8, 2.2, 3.4)),
     "lever_handle": dict(size=(1.6, 0.6, 4.7)),

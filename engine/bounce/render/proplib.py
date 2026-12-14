@@ -893,6 +893,14 @@ def badge(k):
     k.sphere(0.1, (0, -0.05, 0), "#4a8aff", emit=3.0)
 
 
+def gold_coin(k):
+    """RIFTWALKER ep5: the dragon's glowing gold coin with an old man's face (Aren, old) on it (held up in the hand)."""
+    k.cyl(0.42, 0.08, (0, 0, 0), "#ffd257", rot=(90, 0, 0), rough=0.2, emit=1.2)
+    k.torus(0.4, 0.04, (0, -0.05, 0), "#c88a10", rot=(90, 0, 0), emit=0.6)
+    k.sphere(0.17, (0, -0.06, 0.05), "#e0a92a", scale=(1, 0.3, 1.15), emit=0.8)   # embossed head
+    k.box((0.26, 0.04, 0.08), (0, -0.07, -0.18), "#e0a92a", emit=0.8)              # beard
+
+
 def city_car(k):
     """A compact city car (nose to +x): rounded body, cabin with dark glass, round wheels with silver hubs,
     head and tail lights (the one Kai lifts with one finger)."""
@@ -939,7 +947,7 @@ def cake_one(k):
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge bucket pipe_seg bucket_row gold_pile water_stall helipad "
+    "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge gold_coin bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "

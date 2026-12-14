@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "heli", "bubbles")
+STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "heli", "bubbles")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,11 +194,13 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
-def dragon(k, mood="angry"):
+def dragon(k, mood="angry", gold=False):
     """The lake dragon (2026-12-12): a long-necked water serpent rising out of the water, head ~11 up at scale 1
     (use scale 4-5), coils breaking the surface behind it. mood: "angry" (glowing orange eyes, heavy brows),
     "sad" (droopy brows, big blue tears), "happy" (closed smiling eyes, grin). Faces +y."""
     body, belly, fin, dark = "#1aa7b0", "#c8f7ea", "#7c3aed", "#0b5f6e"
+    if gold:   # 2026-12-14 golddragon: the treasure dragon lying on its gold mountain
+        body, belly, fin, dark = "#d9a21e", "#fff0b0", "#b3261e", "#5a3a08"
     n = 12
     pts = []
     for i in range(n + 1):
@@ -251,7 +253,7 @@ def dragon(k, mood="angry"):
         k.torus(R, r, (0, y, -0.9), body, rot=(0, 90, 0), seg=24, ring=10, rough=0.35, emit=0.12)
         k.box((0.16, 1.3, 1.0), (0, y, R + r - 0.9), fin, emit=0.6, bevel=0.05)
     k.box((0.2, 2.6, 2.4), (0, -22.0, 0.6), fin, rot=(-30, 0, 0), emit=0.6, bevel=0.08)             # tail fin
-    for a in range(10):                                                                             # foam ring
+    for a in range(0 if gold else 10):                                                              # foam ring
         ang = a * 0.628
         k.sphere(0.6, (math.cos(ang) * 2.2, math.sin(ang) * 2.2, -0.85), "#e0fbff", scale=(1, 1, 0.4), emit=0.6)
 
@@ -605,6 +607,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
     elif style == "dragon":
         dragon(k, mood=arg or "angry")
+    elif style == "golddragon":
+        dragon(k, mood=arg or "angry", gold=True)
     elif style == "heli":
         heli(k, tank=(arg == "tank"))
     elif style == "bubbles":
