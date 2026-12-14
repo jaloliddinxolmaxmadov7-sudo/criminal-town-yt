@@ -1023,7 +1023,18 @@ def build_beat(plan, i):
     # shots
     group = list(actors.values())
     if b.get("shots"):
-        for sh in b["shots"]:
+        for k_sh, sh in enumerate(b["shots"]):
+            if plan.p.get("cine") and not sh.get("still"):     # reference-style moving camera on every shot
+                sgn = 1 if (i + k_sh) % 2 == 0 else -1
+                sz = sh.get("size", "medium")
+                d0 = dict(wide=dict(move="orbit", orbit=26 * sgn, amount=0.3, fov=62),
+                          medium=dict(move="push", amount=0.42, orbit=12 * sgn),
+                          close=dict(move="push", amount=0.34, orbit=8 * sgn),
+                          xclose=dict(move="push", amount=0.22, handheld=True)).get(sz, {})
+                if sh.get("follow"):
+                    d0 = dict(amount=0.2, fov=66 if sh.get("height") == "ground" else None)
+                    d0 = {k_: v_ for k_, v_ in d0.items() if v_ is not None}
+                sh = {**d0, **sh}
             on = sh.get("on")
             if isinstance(on, dict):                 # frame a spot (e.g. a turkey): invisible stand-in actor there
                 px = S.actor("_spot%d" % len(S.actors), avatar="red", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
@@ -1054,11 +1065,20 @@ def build_beat(plan, i):
             others = [x for x in actors.values() if x not in subj_list]
             c = None
             base_az = sh.get("az", 0)
+            # cinematic extras (owner reference 2026-12-14): orbit/dolly/roll/el/fov on any shot, whip transitions
+            xkw = {k: sh[k] for k in ("orbit", "orbit_drift", "drift", "dolly", "fov", "el", "pan", "tilt") if k in sh}
+            if "roll" in sh:
+                xkw["roll"] = sh["roll"]
             for daz in (0, 45, -45, 90, -90, 135, -135):      # auto-rotate until no cast member blocks the lens
-                c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
-                           az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
-                           follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
-                           world_az=sh.get("world_az", False))
+                if sh.get("whip") and t > 0.05 and S.cuts:
+                    c = C.whip(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
+                               az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
+                               follow=sh.get("follow", False), world_az=sh.get("world_az", False), **xkw)
+                else:
+                    c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
+                               az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
+                               follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
+                               world_az=sh.get("world_az", False), **xkw)
                 if not others or not _blocked(S, t, others):
                     break
                 S.cuts.pop()
@@ -1069,6 +1089,14 @@ def build_beat(plan, i):
                            follow=sh.get("follow", False), world_az=sh.get("world_az", False))
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
+            if "dutch" in sh:                          # {"dutch": 8} snap a dutch roll at the cut (or "dutch_at")
+                C.dutch(c, at(sh.get("dutch_at", sh.get("at", 0.0))), deg=sh["dutch"])
+            if "crash" in sh:                          # {"crash": "w3"} accelerating crash zoom into the subject
+                C.crash(c, at(sh["crash"]), amount=sh.get("crash_amount"))
+            if sh.get("handheld"):
+                C.handheld(c, t)
+            if "shake" in sh:                          # {"shake": ["w2", "w4"]}
+                C.shake(c, at(sh["shake"][0]), at(sh["shake"][1]))
             if "punch" in sh:
                 C.punch(c, at(sh["punch"]), sh.get("punch_amount", 0.13))
     else:

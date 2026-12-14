@@ -82,7 +82,7 @@ b("She was waiting for me. With a cake. And one candle.", set=BR, look="hall_nig
   props=[dict(prop="cake_one", on="desk", x=10.2, y=1.5)],
   do=[F("mia", "sad", 0), dict(who="mia", do="look", turn=-30, at="w4"), dict(who="mia", do="look", turn=0, at="w7")], life=[0, 0],
   frames=[dict(name="cake", pos=[10.2, 1.5, 3.1], size=[1.6, 1.6, 1.4])],
-  shots=[sh("mia", "medium", "chest", 0, 0), dict(on="prop:cake", size="medium", height="high", at="w5", az=0)])
+  shots=[sh("mia", "medium", "chest", 0, 0), sh("mia", "close", "chest", 15, "w5")])
 # 14 one more broken promise = dark forever
 b("If I broke one more promise... the whole town would be dark forever.", set=OUT, look="ct_dark", place={"me": [0, 4, 180]},
   do=[F("me", "worried", 0), F("me", "terror", "w6")], life=[0, 0], frames=[WIN],
@@ -109,7 +109,7 @@ b("She was holding the cake with both hands. The candle was almost burned down."
   props=[dict(prop="cake_one", pos=[5.2, 1.6, 2.6])],
   do=[P("mia", "hold_forward", 0, face="teary", keep=True), F("me", "sad", 0)], life=[0, 0],
   frames=[dict(name="cake", pos=[5.2, 1.6, 2.6], size=[1.6, 1.6, 1.4])],
-  shots=[sh("mia", "medium", "chest", 50, 0), dict(on="prop:cake", size="medium", height="high", at="w8", az=0)])
+  shots=[sh("mia", "medium", "chest", 50, 0), spot(4.3, 1.6, "medium", "chest", at="w8", az=0)])
 # 19 the last light flickered
 b("Outside, the last light in the city flickered.", set=OUT, look="ct_dark", place={},
   fx=[dict(kind="sparkle", at="w4", **{"from": [5, -16.5]}, z=11, color="#ffd9a0", dur=0.6, size=0.8)], life=[0, 0], sfx=[["tick", "w5", 0.8]], frames=[WIN],
