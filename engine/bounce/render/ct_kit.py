@@ -1465,7 +1465,7 @@ def magiccity(rng, lk, hq=False, lights=1.0):
     for cr in range(6):
         B.cone((rng.uniform(-6, 6), -180 + rng.uniform(-6, 6), 61), 1.0, 0.1, rng.uniform(4, 9), m["crystal"][cr % 4], sides=6)
     if lights <= 0.01:                                                      # the one window still lit: Mia's
-        B.box((5.0, -16.88, 11.0), (2.6, 0.15, 2.4), emit_mat("mc_last_window", "#ffd9a0", 6.0))
+        B.box((5.0, -16.88, 11.0), (2.6, 0.15, 2.4), emit_mat("mc_last_window", "#ffd9a0", 2.2))
         B.box((5.0, -16.8, 11.0), (0.12, 0.2, 2.4), m["frame"])
     clouds(B, rng, -260, 260, -320, -120, 85, n=30, m=m)
     B.build()

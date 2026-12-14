@@ -1019,10 +1019,10 @@
     },
     {
      "on": "prop:cake",
-     "size": "close",
-     "height": "chest",
+     "size": "medium",
+     "height": "high",
      "at": "w5",
-     "az": -60
+     "az": 0
     }
    ]
   },
@@ -1425,10 +1425,10 @@
     },
     {
      "on": "prop:cake",
-     "size": "close",
-     "height": "chest",
+     "size": "medium",
+     "height": "high",
      "at": "w8",
-     "az": 30
+     "az": 0
     }
    ]
   },
