@@ -39,19 +39,19 @@ b("I hid him on the roof of the old clock tower.", set=TT, look="ct_dark", place
   do=[dict(who="ren", do="sit", at=0), F("ren", "sad", 0), dict(who="me", do="walk", to=[-1.5, -1.5], at=0.2), F("me", "worried", 0)],
   life=[0, 0], shots=[spot(0, -2, "wide", "high", az=0), sh("ren", "medium", "chest", 0, "w6")])
 # 4 Ren: why are you helping me?
-b("Why are you helping me?", set=TT, look="ct_dark", place={"ren": [1.6, -1.2, 90], "me": [-1.6, -2.4, -90]},
+b("Why are you helping me?", set=TT, look="ct_dark", place={"ren": [2.4, -3.4, 40], "me": [-0.8, 0.2, -140]},
   do=[T("ren", "me", "teary", "worried")], life=[0, 0],
-  shots=[sh("ren", "close", "chest", 50, 0)])
+  shots=[sh("ren", "close", "chest", 40, 0)])
 # 5 me: because nobody ever helped me
-b("Because nobody ever helped me.", set=TT, look="ct_dark", place={"ren": [1.6, -2.4, 90], "me": [-1.6, -2.2, -90]},
+b("Because nobody ever helped me.", set=TT, look="ct_dark", place={"ren": [1.4, -0.6, 120], "me": [-1.4, -3.6, -60]},
   do=[T("me", "ren", "sad", "teary"), F("me", "smug", "w4")], life=[0, 0],
-  shots=[sh("me", "close", "chest", -40, 0), spot(0, -2.3, "medium", "chest", at="w3", az=0)])
+  shots=[sh("me", "close", "chest", -50, 0), spot(0, -2.1, "medium", "chest", at="w3", az=-20)])
 # 6 the door burst open: teachers storm up the stairs
 b("Then the door burst open.", set=TS, look="ct_dark", place={"t2": [7, 4, -60], "t1": [10, 6, -60], "t3": [12, 3, -60]},
   do=[dict(who="t2", do="run", to=[-2, -1], at=0), F("t2", "furious", 0), dict(who="t1", do="run", to=[2, 2], at=0.15), F("t1", "angry", 0),
       dict(who="t3", do="run", to=[5.5, -2.5], at=0.3), F("t3", "angry", 0)],
   life=[0, 0], sfx=[["thud", "w3", 1.0]],
-  shots=[sh("t2", "wide", "chest", 110, 0, follow=True)])
+  shots=[spot(2, 1, "wide", "high", az=30)])
 # 7 the principal and ten teachers
 b("The principal. And ten teachers behind him.", set=TT, look="ct_dark",
   place={"t2": [-12, 1, -90], "t1": [-14, 4, -90], "t3": [-14, -2, -90], "t4": [-16, 2, -90], "t5": [-16, -4, -90], "me": [1, -2, 90], "ren": [4, -3, 90]},
@@ -66,7 +66,7 @@ b("Step away from him, boy. Or you go down with him.", set=TT, look="ct_dark",
   shots=[sh("t2", "medium", "chest", -50, 0), sh("me", "close", "chest", 25, "w5")])
 # 9 a choice: hand Ren over, become the hero
 b("He gave me a choice. Hand Ren over, and become the hero of the academy.", set=TT, look="ct_dark",
-  place={"t2": [-4, -0.5, -90], "me": [1, -1.8, 90], "ren": [4.2, -1.0, 90]},
+  place={"t2": [-4, -0.5, -90], "me": [1, -2.6, 90], "ren": [4.2, 0.4, 90]},
   do=[P("t2", "hold_forward", "w4", face="smug"), F("me", "worried", 0), dict(who="me", do="look", turn=-60, at="w5"), dict(who="me", do="look", turn=0, at="w8")],
   life=[0, 0], shots=[sh("me", "close", "chest", 25, 0), sh("t2", "medium", "chest", -50, "w4"), sh("ren", "close", "chest", 40, "w8")])
 # 10 for one second I wanted it: the cheering crowd daydream
@@ -78,13 +78,13 @@ b("For one second... I wanted it. Everyone would finally know my name.", set=MC,
   life=[0, 0], sfx=[["sparkle", "w5", 0.7]],
   shots=[sh("me", "close", "chest", 0, 0), spot(0, -1, "wide", "chest", at="w5", az=0)])
 # 11 Ren didn't fight, just nodded
-b("Ren didn't fight. He just nodded.", set=TT, look="ct_dark", place={"ren": [4.2, -1.0, 90], "me": [1, -1.8, -90]},
+b("Ren didn't fight. He just nodded.", set=TT, look="ct_dark", place={"ren": [3.8, -3.4, 40], "me": [1, 0.2, -140]},
   do=[F("ren", "sad", 0), dict(who="ren", do="nod", at="w4"), F("me", "worried", 0)], life=[0, 0],
-  shots=[sh("ren", "close", "chest", 50, 0)])
+  shots=[sh("ren", "close", "chest", 38, 0)])
 # 12 Ren: it's okay. go.
-b("It's okay. Go.", set=TT, look="ct_dark", place={"ren": [3.4, -1.0, 90], "me": [0.4, -2.0, -90]},
+b("It's okay. Go.", set=TT, look="ct_dark", place={"ren": [3.2, -3.4, 40], "me": [0.4, 0.2, -140]},
   do=[T("ren", "me", "cry", "sad")], life=[0, 0],
-  shots=[sh("ren", "close", "chest", 35, 0), sh("ren", "xclose", "chest", 30, "w2")])
+  shots=[sh("ren", "close", "chest", 38, 0), sh("ren", "xclose", "chest", 15, "w2")])
 # 13 I lit my hands: not handing anyone over
 b("That's when I lit my hands. I'm not handing anyone over.", set=TT, look="ct_dark",
   place={"me": [0.5, -1.8, -90], "ren": [3.4, -2.8, -90], "t2": [-5, -0.5, -90], "t1": [-7, 3, -90], "t3": [-7, -3, -90]},
@@ -106,7 +106,7 @@ b("Blue chains flew at us. I blocked them with a wall of fire.", set=TT, look="c
 b("Ren's wings opened. Red light and orange fire, together.", set=TT, look="ct_dark",
   place={"ren": [3.0, -0.6, 90], "me": [0.3, -2.2, 90]}, turkeys=[WINGS(show="w1", flap=2.2, flap_amp=22)],
   do=[F("ren", "angry", 0), P("ren", "both_arms_up", "w1", face="redeyes", keep=True), P("me", "hold_forward", 0, face="furious", keep=True)],
-  fx=[dict(kind="aura", at="w1", **{"from": "ren"}, color=RED, dur=2.6, size=1.6), dict(kind="aura", at="w4", **{"from": "me"}, color=ORANGE, dur=2.0, size=1.2)],
+  fx=[dict(kind="aura", at="w1", **{"from": "ren"}, color=RED, dur=2.6, size=1.0), dict(kind="aura", at="w4", **{"from": "me"}, color=ORANGE, dur=2.0, size=1.2)],
   life=[0, 0], sfx=[["whoosh", "w1", 0.9], ["rise", "w4", 0.8]],
   shots=[sh("ren", "medium", "ground", 60, 0), spot(1.4, -2.2, "wide", "ground", at="w4", az=40)])
 # 16 the whole tower shook
