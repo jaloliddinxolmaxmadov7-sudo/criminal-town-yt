@@ -122,7 +122,7 @@ b("But under the gold, Ren found a stone door. Two names were carved on it, side
   signs=[SIGN("SOUL", pos=[-0.9, -8.6, 3.4], show="w13", color="#9ad0ff", size=0.6), SIGN("REN", pos=[0.9, -8.6, 3.4], show="w15", color="#ff4a5a", size=0.6),
          dict(text="?", pos=[0, -3, 7], show="w24", size=1.3)],
   life=[0, 0], sfx=[["rise", "w13", 0.7], ["thud", "w15", 0.6]],
-  shots=[prop("door", "medium", 0, az=0, h="chest"), sh("ren", "close", "chest", 30, "w9"), prop("door", "close", "w13", az=0, h="chest", crash=True),
+  shots=[spot(0, -3, "wide", "chest", az=0), sh("ren", "close", "chest", 30, "w9"), spot(0, -5, "medium", "chest", at="w13", az=0),
          sh("ren", "close", "chest", 30, "w21")])
 
 json.dump(dict(cine=True, cast={"me": "criminal", "ren": "milo"}, beats=B), open("plan.json", "w"), indent=1)

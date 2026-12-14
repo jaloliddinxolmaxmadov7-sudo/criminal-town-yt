@@ -1881,12 +1881,14 @@
    ],
    "shots": [
     {
-     "on": "prop:door",
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": -3
+     },
+     "size": "wide",
      "height": "chest",
      "at": 0,
-     "az": 0,
-     "world_az": true
+     "az": 0
     },
     {
      "size": "close",
@@ -1897,13 +1899,14 @@
      "on": "ren"
     },
     {
-     "on": "prop:door",
-     "size": "close",
+     "on": {
+      "x": 0,
+      "y": -5
+     },
+     "size": "medium",
      "height": "chest",
      "at": "w13",
-     "az": 0,
-     "world_az": true,
-     "crash": true
+     "az": 0
     },
     {
      "size": "close",
