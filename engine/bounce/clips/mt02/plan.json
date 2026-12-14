@@ -117,6 +117,7 @@
      "size": "wide",
      "height": "chest",
      "at": 0,
+     "world_az": true,
      "az": 0,
      "orbit": 20
     },
@@ -172,12 +173,12 @@
      "pos": [
       0,
       -28.6,
-      17
+      15.5
      ],
      "size": [
-      18,
+      16,
       1,
-      8
+      7
      ]
     }
    ],
@@ -363,14 +364,12 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": -14,
-      "y": 6
-     },
      "size": "wide",
      "height": "chest",
+     "az": -90,
      "at": 0,
-     "az": 0
+     "world_az": true,
+     "on": "me2"
     },
     {
      "on": {
@@ -380,6 +379,7 @@
      "size": "medium",
      "height": "chest",
      "at": "w6",
+     "world_az": true,
      "az": 0
     },
     {
@@ -457,6 +457,7 @@
      "size": "medium",
      "height": "chest",
      "at": 0,
+     "world_az": true,
      "az": 0
     },
     {
@@ -475,6 +476,7 @@
      "size": "medium",
      "height": "chest",
      "at": "w8",
+     "world_az": true,
      "az": 0,
      "orbit": 15
     }
@@ -635,9 +637,10 @@
       "x": 0,
       "y": 6
      },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "at": "w3",
+     "world_az": true,
      "az": 0
     },
     {
@@ -657,6 +660,7 @@
      "size": "medium",
      "height": "chest",
      "at": "w9",
+     "world_az": true,
      "az": 0,
      "shake": [
       "w9",
@@ -784,12 +788,12 @@
      "pos": [
       0,
       -28.6,
-      17
+      15.5
      ],
      "size": [
-      18,
+      16,
       1,
-      8
+      7
      ]
     }
    ],
@@ -956,6 +960,7 @@
      "size": "medium",
      "height": "chest",
      "at": "w16",
+     "world_az": true,
      "az": 0
     },
     {
