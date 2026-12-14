@@ -42,7 +42,7 @@ b("My reflection stepped out of the mirror. Same hoodie. Same red shoes. Same fi
   fx=[dict(kind="aura", at=0, **{"from": "me2"}, color=PURPLE, dur=1.2, size=1.6, sfx="whoosh"),
       dict(kind="aura", at="w11", **{"from": "me2"}, color=RED, dur=1.4, size=1.3)],
   life=[0, 0], sfx=[["rise", 0, 0.6], ["whoosh", "w11", 0.6]],
-  shots=[sh("me2", "wide", "chest", -90, 0), spot(-12, 6, "medium", "chest", at="w6", az=0), sh("me", "close", "chest", 90, "w9"), sh("me2", "close", "chest", -90, "w11")])
+  shots=[sh("me2", "wide", "chest", -90, 0), spot(-8, 6, "medium", "chest", at="w6", az=0), sh("me", "close", "chest", 90, "w9"), sh("me2", "close", "chest", -90, "w11")])
 # 3 the reflection: I'm you, but I never stop, and I never lose
 b("I'm you. But I never stop. And I never lose.", set=F2, look="ct_dark", place={"me": [3, 6, 90], "me2": [-3, 6, -90]},
   do=[T("me2", "me", "redeyes", "terror"), P("me2", "hold_forward", 0, face="redeyes", keep=True)],
