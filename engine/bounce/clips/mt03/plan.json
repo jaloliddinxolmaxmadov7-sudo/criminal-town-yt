@@ -177,11 +177,11 @@
     },
     {
      "on": {
-      "x": -22,
-      "y": -14
+      "x": 0,
+      "y": -6
      },
-     "size": "medium",
-     "height": "chest",
+     "size": "wide",
+     "height": "high",
      "at": "w6",
      "world_az": true,
      "az": 0
@@ -1935,12 +1935,15 @@
    ],
    "shots": [
     {
-     "on": "prop:qsign",
+     "on": {
+      "x": 0.5,
+      "y": 2
+     },
      "size": "medium",
      "height": "chest",
      "at": 0,
-     "az": 0,
-     "world_az": true
+     "world_az": true,
+     "az": 180
     },
     {
      "size": "close",
@@ -1959,7 +1962,7 @@
      "height": "chest",
      "at": "w11",
      "world_az": true,
-     "az": 180
+     "az": 160
     }
    ]
   },

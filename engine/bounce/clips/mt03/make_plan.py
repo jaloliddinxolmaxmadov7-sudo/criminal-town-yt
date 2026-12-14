@@ -31,7 +31,7 @@ b("Floor three looked like a bank. Stacks of cash up to the ceiling. And in the 
   do=[W("me", [0, 5], 0.1), F("me", "shock", "w6"), F("me", "sus", "w14"), F("me", "worried", "w22")],
   signs=[FLOOR3, SIGN("KNOCK", pos=[0, -7.5, 9], show="w26", hide="w29", color="#ffffff", size=0.6)],
   life=[0, 0], sfx=[["sparkle", "w6", 0.6], ["boing", "w14", 0.4], ["thud", "w26", 0.6], ["thud", "w27", 0.6]],
-  shots=[spot(0, 0, "wide", "chest", az=0), spot(-22, -14, "medium", "chest", at="w6", az=0), prop("safef", "medium", "w12", az=0, h="chest", crash=True),
+  shots=[spot(0, 0, "wide", "chest", az=0), spot(0, -6, "wide", "high", at="w6", az=0), prop("safef", "medium", "w12", az=0, h="chest", crash=True),
          sh("me", "close", "chest", 180, "w18"), prop("safef", "medium", "w24", az=0, h="chest", shake=["w26", "w29"])])
 # 1 Skye inside: get me out, it eats money
 b("Get me out! It eats money! And anyone who touches it!", set=F3, look="ct_dark", place=dict(ME), turkeys=[SAFE()], frames=[SAFEF],
@@ -93,7 +93,7 @@ b("The wall printed a paper. Floor three complete. One thousand dollars. For bot
   do=[dict(who="me", do="hold", item="ticket", at="w3"), F("me", "joy", "w4"), F("skye", "joy", "w9"), P("skye", "both_arms_up", "w10", face="joy")],
   signs=[SIGN("FLOOR 3 COMPLETE", pos=[0, -28.6, 18], show="w4", color="#4ade80", size=1.0), SIGN("$1000", pos=[0.5, 2, 8.6], show="w8", color="#facc15", size=1.0)],
   life=[0, 0], sfx=[["ding", "w3", 0.6], ["sparkle", "w8", 0.7]],
-  shots=[prop("qsign", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w7"), spot(0.5, 2, "medium", "chest", at="w11", az=180)])
+  shots=[spot(0.5, 2, "medium", "chest", az=180), sh("me", "close", "chest", 180, "w7"), spot(0.5, 2, "medium", "chest", at="w11", az=160)])
 # 8b the note: floor four is mine, come alone, a red crown
 b("But under the numbers, someone had written: Floor four is mine. Come alone. Signed with a little red crown. Who is waiting on floor four? Comment below.",
   set=F3O, look="ct_dark", place={"me": [-1.2, 2, 180], "skye": [2.2, 2.5, 180]},
