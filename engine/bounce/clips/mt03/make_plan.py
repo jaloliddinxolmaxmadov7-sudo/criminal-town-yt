@@ -31,7 +31,7 @@ b("Floor three looked like a bank. Stacks of cash up to the ceiling. And in the 
   do=[W("me", [0, 5], 0.1), F("me", "shock", "w6"), F("me", "sus", "w14"), F("me", "worried", "w22")],
   signs=[FLOOR3, SIGN("KNOCK", pos=[0, -7.5, 9], show="w26", hide="w29", color="#ffffff", size=0.6)],
   life=[0, 0], sfx=[["sparkle", "w6", 0.6], ["boing", "w14", 0.4], ["thud", "w26", 0.6], ["thud", "w27", 0.6]],
-  shots=[spot(0, 0, "wide", "chest", az=0, orbit=20), spot(-20, -2, "medium", "chest", at="w6", az=0), prop("safef", "medium", "w12", az=0, h="chest", crash=True),
+  shots=[spot(0, 0, "wide", "chest", az=0), spot(-22, -14, "medium", "chest", at="w6", az=0), prop("safef", "medium", "w12", az=0, h="chest", crash=True),
          sh("me", "close", "chest", 180, "w18"), prop("safef", "medium", "w24", az=0, h="chest", shake=["w26", "w29"])])
 # 1 Skye inside: get me out, it eats money
 b("Get me out! It eats money! And anyone who touches it!", set=F3, look="ct_dark", place=dict(ME), turkeys=[SAFE()], frames=[SAFEF],
@@ -48,7 +48,7 @@ b("Floor three. Feed the vault, and it opens. One thousand dollars.", set=F3, lo
 b("I had exactly six hundred dollars. Everything I won on floors one and two. The safe opened its door like a mouth. Teeth made of coins.",
   set=F3, look="ct_dark", place=dict(ME), turkeys=[SAFE(hide="w15"), SAFE("open", show="w15")], frames=[SAFEF],
   do=[dict(who="me", do="hold", item="money_bag", at=0), F("me", "sus", 0), F("me", "terror", "w16")],
-  signs=[SIGN("$600", over="me", show="w3", hide="w14", color="#4ade80", size=1.0)], life=[0, 0], sfx=[["ding", "w3", 0.5], ["rise", "w15", 0.8]],
+  signs=[SIGN("$600", pos=[0, 4, 8.6], show="w3", hide="w14", color="#4ade80", size=1.0)], life=[0, 0], sfx=[["ding", "w3", 0.5], ["rise", "w15", 0.8]],
   shots=[sh("me", "medium", "chest", 180, 0), sh("me", "close", "chest", 170, "w7"), prop("safef", "medium", "w14", az=0, h="chest", crash=True), sh("me", "close", "chest", 180, "w22")])
 # 4 me: six hundred, that's all I've got
 b("Six hundred. That's all I've got.", set=F3, look="ct_dark", place={"me": [0, 1, 180]}, turkeys=[SAFE("open")], frames=[SAFEF],
@@ -91,15 +91,15 @@ b("Money comes back. Friends don't.", set=F3, look="ct_dusk", place={"skye": [1.
 b("The wall printed a paper. Floor three complete. One thousand dollars. For both of us.",
   set=F3O, look="ct_dark", place={"me": [-1.8, 2, 180], "skye": [2.8, 2.5, 180]}, frames=[QSIGN],
   do=[dict(who="me", do="hold", item="ticket", at="w3"), F("me", "joy", "w4"), F("skye", "joy", "w9"), P("skye", "both_arms_up", "w10", face="joy")],
-  signs=[SIGN("FLOOR 3 COMPLETE", pos=[0, -28.6, 18], show="w4", color="#4ade80", size=1.0), SIGN("$1000", over="me", show="w8", color="#facc15", size=1.0)],
+  signs=[SIGN("FLOOR 3 COMPLETE", pos=[0, -28.6, 18], show="w4", color="#4ade80", size=1.0), SIGN("$1000", pos=[0.5, 2, 8.6], show="w8", color="#facc15", size=1.0)],
   life=[0, 0], sfx=[["ding", "w3", 0.6], ["sparkle", "w8", 0.7]],
   shots=[prop("qsign", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w7"), spot(0.5, 2, "medium", "chest", at="w11", az=180)])
 # 8b the note: floor four is mine, come alone, a red crown
 b("But under the numbers, someone had written: Floor four is mine. Come alone. Signed with a little red crown. Who is waiting on floor four? Comment below.",
   set=F3O, look="ct_dark", place={"me": [-1.2, 2, 180], "skye": [2.2, 2.5, 180]},
   do=[dict(who="me", do="hold", item="ticket", at=0), F("me", "sus", 0), F("me", "shock", "w7"), F("skye", "worried", "w10"), F("me", "angry", "w17")],
-  signs=[SIGN("FLOOR 4 IS MINE", over="me", show="w7", color="#ef4444", size=0.6), SIGN("COME ALONE", pos=[-1.2, 2, 6.6], show="w12", color="#ef4444", size=0.55),
-         SIGN("RED CROWN", pos=[-1.2, 2, 7.6], show="w14", color="#ef4444", size=0.5), dict(text="?", pos=[2.2, 2.5, 7], show="w19", size=1.2)],
+  signs=[SIGN("FLOOR 4 IS MINE", pos=[-1.8, 2, 9.0], show="w7", color="#ef4444", size=0.6), SIGN("COME ALONE", pos=[-1.8, 2, 8.0], show="w12", color="#ef4444", size=0.55),
+         SIGN("RED CROWN", pos=[-1.8, 2, 7.1], show="w14", color="#ef4444", size=0.5), dict(text="?", pos=[2.2, 2.5, 7], show="w19", size=1.2)],
   life=[0, 0], sfx=[["rise", "w7", 0.8], ["thud", "w14", 0.6]],
   shots=[sh("me", "close", "chest", 180, 0), sh("me", "xclose", "chest", 180, "w6", handheld=True), sh("skye", "close", "chest", 180, "w10"), spot(0, -10, "wide", "chest", at="w14", az=0, orbit=14), sh("me", "close", "chest", 180, "w20")])
 
