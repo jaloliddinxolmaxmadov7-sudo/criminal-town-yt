@@ -1,0 +1,1645 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "kai": "kai",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "pip": "pip",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, at exactly midnight, the river turns to gold. Real gold. Everybody runs to the water with buckets. My neighbor filled ten buckets. The mayor built a gold mountain in front of his house.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     -1,
+     3,
+     0
+    ],
+    "kai": [
+     -9,
+     0,
+     -90
+    ],
+    "mayor": [
+     8,
+     3,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "name": "mountain",
+     "pos": [
+      11,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "bucket_row",
+     "name": "ten",
+     "pos": [
+      -6,
+      -2,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -8,
+      -10
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "bucket",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w26",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "yaw": 180,
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.2,
+     "from": [
+      0,
+      -20
+     ],
+     "z": 0,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 3.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "signs": [
+    {
+     "text": "00:00",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -16,
+      8
+     ],
+     "hide": "w9"
+    },
+    {
+     "text": "x10",
+     "show": "w20",
+     "size": 1.0,
+     "color": "#4ade80",
+     "pos": [
+      -6,
+      -2,
+      3
+     ]
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "life_item": "bucket",
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ],
+    [
+     "sparkle",
+     0.4,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 170,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": -6,
+      "y": -2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w16",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 11,
+      "y": -4
+     },
+     "size": "medium",
+     "height": "ground",
+     "at": "w23",
+     "world_az": true,
+     "az": 0,
+     "orbit": 16
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w30",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "But every night, the river got a little colder. And a little quieter. Tonight, I heard crying. Under the gold.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     -8,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 25,
+     "at": "w13"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w14",
+     "from": [
+      0,
+      -20
+     ],
+     "z": 0,
+     "color": "#bfe6ff",
+     "dur": 1.6,
+     "size": 2.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w13",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 18
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w13",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Hello? Who's down there?",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     -9,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Something huge rose out of the river. A dragon. And it was crying.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     -6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "z_keys": [
+      [
+       0,
+       -80
+      ],
+      [
+       "w5",
+       -9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "ajdar",
+     "pos": [
+      0,
+      -44,
+      -9
+     ],
+     "size": [
+      22,
+      30,
+      52
+     ]
+    },
+    {
+     "name": "bosh",
+     "pos": [
+      0,
+      -23,
+      25
+     ],
+     "size": [
+      12,
+      18,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 3,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w5",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "shake": [
+      0.3,
+      1.6
+     ],
+     "on": "me"
+    },
+    {
+     "on": "prop:ajdar",
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The gold is my scales. Every night you take them. And every night, I freeze.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     -6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "bosh",
+     "pos": [
+      0,
+      -23,
+      25
+     ],
+     "size": [
+      12,
+      18,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -25,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:bosh",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:bosh",
+     "size": "close",
+     "height": "chest",
+     "at": "w9",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole town stared at their buckets. Nobody moved. So I went first. I poured my bucket back into the river.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     1,
+     180
+    ],
+    "kai": [
+     -7,
+     2,
+     20
+    ],
+    "grandma": [
+     -12,
+     5,
+     30
+    ],
+    "mayor": [
+     8,
+     3,
+     -20
+    ],
+    "pip": [
+     -4,
+     7,
+     10
+    ],
+    "mia": [
+     4,
+     7,
+     -10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "bucket",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "bucket",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      -11
+     ],
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 118,
+      "torso.pitch": 20,
+      "rarm.raise": -4
+     },
+     "at": "w17",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w18",
+     "from": [
+      0,
+      -12
+     ],
+     "z": 2,
+     "to": [
+      0,
+      -40
+     ],
+     "z_to": 14,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w18",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4",
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w9",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 172,
+     "at": "w14",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Sorry. We didn't know.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     -11,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -25,
+     "at": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then my neighbor. Then the kids. Then even the mayor, with his whole mountain. The scales flew back onto the dragon, one by one. It stopped shaking. And it smiled.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     -2.5,
+     -10,
+     180
+    ],
+    "kai": [
+     3,
+     -10,
+     180
+    ],
+    "pip": [
+     -8,
+     -9,
+     180
+    ],
+    "mia": [
+     8.5,
+     -9,
+     180
+    ],
+    "mayor": [
+     10,
+     -6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "hide": "w27",
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "id": "dr_happy",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:happy",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "show": "w27",
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_pile",
+     "name": "mountain",
+     "pos": [
+      16,
+      -2,
+      0
+     ],
+     "hide": "w14"
+    }
+   ],
+   "frames": [
+    {
+     "name": "ajdar",
+     "pos": [
+      0,
+      -44,
+      -9
+     ],
+     "size": [
+      22,
+      30,
+      52
+     ]
+    },
+    {
+     "name": "bosh",
+     "pos": [
+      0,
+      -23,
+      25
+     ],
+     "size": [
+      12,
+      18,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "bucket",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 118,
+      "torso.pitch": 20,
+      "rarm.raise": -4
+     },
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "pip",
+     "do": "hold",
+     "item": "bucket",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 118,
+      "torso.pitch": 20,
+      "rarm.raise": -4
+     },
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "bucket",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 118,
+      "torso.pitch": 20,
+      "rarm.raise": -4
+     },
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": "w20"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w27"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w27"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w27"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "happy",
+     "at": "w27"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w27"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w1",
+     "from": [
+      3,
+      -12
+     ],
+     "z": 2,
+     "to": [
+      0,
+      -40
+     ],
+     "z_to": 14,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w3",
+     "from": [
+      -8,
+      -11
+     ],
+     "z": 2,
+     "to": [
+      0,
+      -40
+     ],
+     "z_to": 16,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": [
+      8.5,
+      -11
+     ],
+     "z": 2,
+     "to": [
+      0,
+      -40
+     ],
+     "z_to": 18,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": [
+      16,
+      -2
+     ],
+     "z": 3,
+     "to": [
+      0,
+      -40
+     ],
+     "z_to": 20,
+     "color": "#ffcf6a",
+     "dur": 1.4,
+     "size": 1.4,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w16",
+     "from": [
+      0,
+      -44
+     ],
+     "z": 14,
+     "color": "#ffcf6a",
+     "dur": 2.4,
+     "size": 4.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w16",
+     0.8
+    ],
+    [
+     "ding",
+     "w27",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w3",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:mountain",
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:ajdar",
+     "size": "wide",
+     "height": "ground",
+     "at": "w16",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:bosh",
+     "size": "medium",
+     "height": "chest",
+     "at": "w26",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Thank you. Now let me pay you back. The right way.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     -3,
+     -10,
+     180
+    ],
+    "kai": [
+     3,
+     -10,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_happy",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:happy",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "bosh",
+     "pos": [
+      0,
+      -23,
+      25
+     ],
+     "size": [
+      12,
+      18,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -25,
+     "at": 0.2
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:bosh",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "It breathed one golden breath over the town, and every street lamp turned to real gold. One for every family. But before it sank, it whispered to me. The tower in the city took my mother. Who built the Money Tower? Comment below.",
+   "set": "ct_goldriver",
+   "look": "alien_night",
+   "place": {
+    "me": [
+     0,
+     1,
+     0
+    ],
+    "kai": [
+     -7,
+     2,
+     20
+    ],
+    "grandma": [
+     -12,
+     5,
+     30
+    ],
+    "mayor": [
+     8,
+     3,
+     -20
+    ],
+    "pip": [
+     -4,
+     7,
+     10
+    ],
+    "mia": [
+     4,
+     7,
+     -10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dr_happy",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:happy",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "hide": "w26",
+     "pitch_keys": [
+      [
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "id": "dr_sad",
+     "at": [
+      0,
+      -48,
+      0
+     ],
+     "style": "dragon:sad",
+     "scale": 4.5,
+     "z": -9.0,
+     "hover": 0.4,
+     "show": "w26",
+     "z_keys": [
+      [
+       "w26",
+       -9
+      ],
+      [
+       "w36",
+       -60
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w13",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w13",
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w14",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w20"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w26"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": [
+      0,
+      -10
+     ],
+     "z": 6,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 6.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": [
+      -16,
+      6
+     ],
+     "z": 7,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      16,
+      6
+     ],
+     "z": 7,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": [
+      -24,
+      10
+     ],
+     "z": 7,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": [
+      24,
+      10
+     ],
+     "z": 7,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w12",
+     "size": 1.3,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "hide": "w20"
+    },
+    {
+     "text": "MONEY TOWER?",
+     "show": "w37",
+     "size": 0.9,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      1,
+      7.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.8
+    ],
+    [
+     "rise",
+     "w26",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 20
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w12",
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w20",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": "w27",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w37",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  }
+ ]
+}

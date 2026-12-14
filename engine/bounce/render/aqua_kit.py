@@ -280,11 +280,14 @@ def _far_ring(B, m, rng, r0, r1, n, s=(2.2, 4.0), a0=0.0, a1=2 * math.pi, z0=0.0
 SHORE_Y = -15.0
 
 
-def shore(rng, lk, level=0):
+def shore(rng, lk, level=0, gold=False):
     """The plaza on the lake shore. Actors around the origin; the lake behind them (-y, from y -15), the city on
     both sides and behind the camera. level 0: the lake is full; 1: almost empty (water far down, dry bed)."""
     m = materials(lk)
     night = m["night"]
+    if gold:   # 2026-12-14 "the river of gold at midnight": molten-gold water, warm sparkling waves
+        m["water"] = mat("aq_water_gold", "#f2b632", 0.12, emit=1.1 if night else 0.5)
+        m["wave"] = emit_mat("aq_wave_gold", "#fff0a0", 2.2 if night else 1.4)
     wl = -0.9 if level == 0 else -9.5
     plane("aq_land", -1400, SHORE_Y, 1400, 1400, 0.0, m["ground"])
     plane("aq_land_w", -1400, -1400, -430, SHORE_Y, 0.0, m["ground"])
