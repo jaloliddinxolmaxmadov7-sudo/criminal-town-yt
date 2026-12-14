@@ -1534,7 +1534,7 @@ def gold_statue(B, m, x, y, yaw=0.0, s=1.0, pose=0):
             B.box((ax, ay, 2.8 * s), (0.32 * s, 0.32 * s, 1.3 * s), g, yaw=yaw)
 
 
-def goldvault(rng, lk, statues=True, hourglasses=False):
+def goldvault(rng, lk, statues=True, hourglasses=False, crystal=False):
     m = materials(lk)
     m["gold_e"] = emit_mat("ct_gold_e", "#e6a62a", 0.42)
     m["coin"] = emit_mat("ct_coin", "#ffd257", 0.9)
@@ -1544,7 +1544,15 @@ def goldvault(rng, lk, statues=True, hourglasses=False):
     plane("ct_vfloor", -900, -900, 900, 900, 0.0, tmat("ct_vfl", "concrete2", 10, "#4a3a2c", 0.8))
     B = Batch("ct_goldvault")
     # the gold mountain at the back (dragon lies on top: ~ (0, -24, 12)) + small heaps all around the floor
-    if hourglasses:   # RIFTWALKER ep6: the vault of stolen years - a mountain of hourglasses instead of coins
+    if crystal:       # SIDE CHARACTER ep5: Soul's tomb - a mountain of glowing memory crystals, Soul's giant statue behind it
+        B.cone((0, -26, 0), 17, 2.0, 12, emit_mat("ct_tcbase", "#3a4a8a", 0.45), sides=18)
+        for _ in range(260):
+            a = rng.uniform(0, 2 * math.pi); d = math.sqrt(rng.uniform(0, 1)) * 16.5
+            z = 12 * (1 - d / 17) * 0.95
+            h = rng.uniform(1.0, 3.6) * (1.6 - d / 17)
+            B.cone((math.cos(a) * d, -26 + math.sin(a) * d, z - 0.3), rng.uniform(0.4, 0.9), 0.0, h, m["crystal"][rng.randrange(4)], sides=5)
+        statue(B, m, 0, -42, s=2.0)
+    elif hourglasses:   # RIFTWALKER ep6: the vault of stolen years - a mountain of hourglasses instead of coins
         B.cone((0, -26, 0), 17, 2.0, 12, tmat("ct_vsand", "concrete2", 6, "#d9b56a", 0.7), sides=18)
         for _ in range(140):
             a = rng.uniform(0, 2 * math.pi); d = math.sqrt(rng.uniform(0, 1)) * 16
