@@ -1357,7 +1357,7 @@ def traffic_light(B, m, x, y):
     B.box((x, y + 0.27, 4.75), (0.38, 0.05, 0.38), m["tl_g"])
 
 
-def magiccity(rng, lk, hq=False, lights=1.0):
+def magiccity(rng, lk, hq=False, lights=1.0, tower=False):
     """MAGIC CITY downtown street (owner 2026-12-14): actors on the near sidewalk/road around the origin, camera
     from +y. Road along x (y -12..-2) with lane lines, crosswalk, curbs; sidewalks both sides with lamps, trees,
     benches, hydrants, bins, a bus stop; a continuous row of detailed buildings behind (fronts at y -17) and side
@@ -1385,12 +1385,14 @@ def magiccity(rng, lk, hq=False, lights=1.0):
     while x < 110:
         w = rng.choice((9.0, 10.0, 12.0, 14.0))
         cx = x + w / 2
-        if hq and abs(cx) < 9:
+        if (hq or tower) and abs(cx) < 9:
             x = 9.0
             continue
         facade_building(B, m, rng, cx, -17.0, w, rng.randint(3, 7))
         x += w
         k += 1
+    if tower:
+        money_tower(B, m, rng)
     if hq:
         stone = tmat("mc_hq_stone", "concrete2", 6, "#e4e0d8", 0.3)
         B.box((0, -24, 9), (18, 14, 18), stone)
@@ -1579,4 +1581,84 @@ def goldvault(rng, lk, statues=True):
     if statues:
         for (x, y, yaw, p) in ((-11, -4, 30, 0), (11, -5, -30, 1), (-18, 6, 60, 2), (18, 7, -60, 0), (-6, -14, 10, 1), (6, -15, -10, 2)):
             gold_statue(B, m, x, y, yaw, 1.05, p)
+    B.build()
+
+
+# ------------------------------------------------------------------ THE MONEY TOWER (new serial, 2026-12-14)
+# A black-and-gold skyscraper in the middle of the city that pays real money: every floor is a quest with a
+# monster guarding a pile of gold. Exterior = magiccity(tower=True); interior floors = tower_floor().
+
+def money_tower(B, m, rng):
+    dark = tmat("mt_dark", "concrete2", 6, "#24202c", 0.9)
+    gold = emit_mat("mt_gold", "#f2b632", 1.4)
+    win = emit_mat("mt_win", "#ffcf5a", 2.4)
+    B.box((0, -26, 2.0), (20, 18, 4.0), dark)                      # plinth with steps
+    for k in range(4):
+        B.box((0, -16.4 + k * 0.5, 0.25 + k * 0.5 - 0.25), (12 - k, 1.0, 0.5 + k * 0.5), dark)
+    for (w, z0, z1) in ((16, 4, 60), (13, 60, 100), (10, 100, 130)):
+        B.box((0, -26, (z0 + z1) / 2), (w, w, z1 - z0), dark)
+        B.box((0, -26, z1), (w + 0.6, w + 0.6, 0.6), gold)          # gold ledge
+        for z in range(int(z0) + 3, int(z1) - 1, 4):               # gold window grid on the front and sides
+            for i in range(-(int(w) // 2) + 1, int(w) // 2, 2):
+                if rng.random() < 0.85:
+                    B.box((i, -26 + w / 2 + 0.05, z), (1.0, 0.1, 1.8), win)
+                    B.box((-w / 2 - 0.05, -26 + i, z), (0.1, 1.0, 1.8), win)
+                    B.box((w / 2 + 0.05, -26 + i, z), (0.1, 1.0, 1.8), win)
+    for sx in (-1, 1):                                            # gold corner fins
+        B.box((sx * 8.1, -17.9, 32), (0.5, 0.5, 56), gold)
+    B.cone((0, -26, 130.6), 5.0, 0.2, 18, gold, sides=8)           # golden spire
+    B.box((0, -26, 150), (2.4, 2.4, 2.4), emit_mat("mt_eye", "#ff3344", 5.0))   # red light on top: nobody comes back
+    B.box((0, -16.95, 3.5), (5.0, 0.2, 7.0), emit_mat("mt_door", "#ffe08a", 2.2))  # glowing entrance
+    for sx in (-1, 1):
+        _cyl(B, sx * 3.4, -16.6, 0, 0.5, 7.5, gold, 12)
+    B.box((0, -16.9, 10.5), (12, 0.3, 2.2), dark)                  # sign board (text from the plan sign)
+    for k in range(40):                                           # gold coins blowing round the entrance
+        B.cone((rng.uniform(-9, 9), rng.uniform(-15, -8), 0.03), 0.26, 0.26, 0.06, gold, sides=10)
+
+
+def tower_floor(rng, lk, door_open=False, guard_pile=True):
+    """Floor 1 of the Money Tower: a square marble-and-brick hall, gold pillars, a mountain of coins in the middle
+    (the slime guardian sleeps on it at (0,-12)), a reward printer in the right wall, the stairs door at the back
+    (dark, or glowing open with stairs up)."""
+    m = materials(lk)
+    m["gold_e"] = emit_mat("ct_gold_e", "#e6a62a", 0.42)
+    m["coin"] = emit_mat("ct_coin", "#ffd257", 0.9)
+    marble = tmat("mt_marble", "paving", 6, "#d8d2c8", 0.4)
+    wall = tmat("mt_wall", "bricks", 5, "#5a4a5a", 0.6)
+    gold = emit_mat("mt_gold2", "#f2b632", 0.9)
+    plane("mt_floor", -900, -900, 900, 900, 0.0, marble)
+    B = Batch("mt_floor1")
+    for (cx, cy, w, d) in ((0, -30, 64, 1.2), (-32, -4, 1.2, 54), (32, -4, 1.2, 54), (0, 23, 64, 1.2)):
+        B.box((cx, cy, 11), (w, d, 22), wall)
+    B.box((0, -4, 22.5), (66, 56, 1.0), tmat("mt_ceil", "concrete2", 8, "#3a3040", 0.7))
+    for x in (-24, -12, 12, 24):                                  # gold pillars + hanging lamps
+        for y in (-20, 10):
+            _cyl(B, x, y, 0, 1.0, 22, gold, 14)
+            B.box((x, y + 3, 18), (1.2, 1.2, 1.6), emit_mat("mt_lamp", "#fff0c0", 4.0))
+    if guard_pile:
+        coin_heap(B, m, rng, 0, -12, 9, 5.5, n=420)
+    else:
+        coin_heap(B, m, rng, 0, -12, 9, 5.0, n=380)
+    for (x, y, r, h) in ((-18, -18, 3, 1.4), (17, -17, 3.4, 1.6), (-20, 6, 2.2, 1.0), (20, 7, 2.4, 1.1)):
+        coin_heap(B, m, rng, x, y, r, h, n=int(r * r * 8))
+    for _ in range(90):
+        B.cone((rng.uniform(-16, 16), rng.uniform(-4, 14), 0.02), 0.26, 0.26, 0.06, m["coin"], sides=10)
+    # red carpet from the entrance to the pile
+    B.box((0, 8, 0.03), (4, 26, 0.06), mat("mt_carpet", "#8a1a24", 0.8))
+    # reward printer in the right wall: a gold machine with a glowing slot
+    B.box((31, 2, 3), (1.6, 4, 6), gold)
+    B.box((30.1, 2, 3.6), (0.2, 2.2, 0.5), emit_mat("mt_slot", "#7cf0a0", 4.0))
+    B.box((30.1, 2, 5.2), (0.2, 3.0, 1.2), emit_mat("mt_screen", "#1a3a2a", 1.0))
+    # the stairs door at the back wall
+    B.box((0, -29.3, 6), (8, 0.4, 12), gold)
+    if door_open:
+        B.box((0, -29.0, 5.5), (6, 0.2, 11), emit_mat("mt_dopen", "#ffeeb0", 5.0))
+        for k in range(8):
+            B.box((0, -31 - k * 1.2, 0.5 + k * 1.1), (5, 1.2, 0.4), marble)
+    else:
+        B.box((0, -29.0, 5.5), (6, 0.2, 11), mat("mt_dshut", "#1a1418", 0.5))
+        B.box((0, -28.8, 6), (1.4, 0.1, 1.4), emit_mat("mt_lock", "#ff3344", 3.0))
+    B.box((0, -28.8, 13.0), (5, 0.1, 1.2), emit_mat("mt_two", "#ffd257", 2.5))   # "2" plaque light
+    crystals(B, m, rng, -28, -26, 1.2)
+    crystals(B, m, rng, 28, -26, 1.2)
     B.build()

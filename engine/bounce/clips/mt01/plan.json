@@ -1,0 +1,2458 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "skye": "skye",
+  "skye2": "skye",
+  "kai": "kai",
+  "theo": "theo",
+  "tess": "tess",
+  "mia": "mia",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "In the middle of my city stands a tower that pays real money.",
+   "set": "ct_moneytower",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -3,
+     4,
+     10
+    ],
+    "kai": [
+     6,
+     6,
+     -40
+    ],
+    "theo": [
+     -14,
+     7,
+     90
+    ],
+    "tess": [
+     14,
+     3,
+     -90
+    ]
+   },
+   "frames": [
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -26,
+      40
+     ],
+     "size": [
+      18,
+      18,
+      80
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      -9,
+      9
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "tess",
+     "do": "walk",
+     "to": [
+      8,
+      0
+     ],
+     "at": 0.4
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONEY TOWER",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.6,
+      10.5
+     ]
+    },
+    {
+     "text": "$$$",
+     "show": "w9",
+     "size": 1.4,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -16.6,
+      14
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -10
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Every floor has a quest. Finish it, and the tower pays you.",
+   "set": "ct_moneytower",
+   "look": "ct_dusk",
+   "place": {
+    "mia": [
+     1,
+     -13,
+     0
+    ],
+    "jax": [
+     -6,
+     -6,
+     20
+    ],
+    "me": [
+     -7,
+     6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      3,
+      -4
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONEY TOWER",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.6,
+      10.5
+     ]
+    },
+    {
+     "text": "+$500",
+     "show": "w7",
+     "size": 1.0,
+     "color": "#4ade80",
+     "over": "mia"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w6",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Nobody knows who built it. And nobody who reached the top ever came back down.",
+   "set": "ct_moneytower",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     4,
+     20
+    ]
+   },
+   "frames": [
+    {
+     "name": "top",
+     "pos": [
+      0,
+      -26,
+      140
+     ],
+     "size": [
+      10,
+      10,
+      24
+     ]
+    },
+    {
+     "name": "tower",
+     "pos": [
+      0,
+      -26,
+      40
+     ],
+     "size": [
+      18,
+      18,
+      80
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -35,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONEY TOWER",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.6,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:tower",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -12,
+     "orbit": 16
+    },
+    {
+     "on": "prop:top",
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I needed money. So I walked in.",
+   "set": "ct_moneytower",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -3,
+     4,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      -14.5
+     ],
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONEY TOWER",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.6,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 165,
+     "at": "w3",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Floor one. A whole room full of gold coins. And on top of the gold, a slime. A big, hungry, sleeping slime.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     14,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      6
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w17"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 1",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ],
+    [
+     "boing",
+     "w14",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "orbit": 20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": "w11",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w17",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Floor one. Take one coin... without waking the guardian.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.5,
+     6,
+     180
+    ],
+    "skye": [
+     2.5,
+     7,
+     200
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -20,
+     "at": 0.2
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "nod": -20,
+     "at": 0.3
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TAKE 1 COIN",
+     "show": "w2",
+     "size": 1.0,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      18
+     ]
+    },
+    {
+     "text": "DON'T WAKE IT",
+     "show": "w5",
+     "size": 0.9,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -28.6,
+      16.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -26
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w6",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Easy, right? A girl named Skye tried first. Her foot slipped on the coins.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -3,
+     6,
+     170
+    ],
+    "skye": [
+     1.5,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "walk",
+     "to": [
+      1.5,
+      -0.5
+     ],
+     "at": "w4",
+     "gait": "sneak"
+    },
+    {
+     "who": "skye",
+     "do": "fall",
+     "at": "w11"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 150,
+     "at": "w4",
+     "world_az": true,
+     "follow": true,
+     "on": "skye"
+    },
+    {
+     "size": "close",
+     "height": "ground",
+     "az": 90,
+     "at": "w11",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Oops.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     1.5,
+     -0.5,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "The slime woke up. It swallowed her whole. Then it spat her out at the door. Covered in goo. With nothing.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     1.5,
+     -1,
+     20
+    ],
+    "skye2": [
+     0,
+     17,
+     180
+    ],
+    "me": [
+     -4,
+     6,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "hide": "w2"
+    },
+    {
+     "id": "slime_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:angry",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w3",
+       1.3
+      ],
+      [
+       "w5",
+       1.45
+      ],
+      [
+       "w7",
+       1.1
+      ],
+      [
+       "w10",
+       1.35
+      ],
+      [
+       "w11",
+       1.0
+      ]
+     ],
+     "show": "w2",
+     "hover": 0.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1",
+     "face": "scream"
+    },
+    {
+     "who": "skye",
+     "do": "vanish",
+     "at": "w6"
+    },
+    {
+     "who": "skye2",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "skye2",
+     "do": "fall",
+     "at": "w11"
+    },
+    {
+     "who": "skye2",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": "skye",
+     "color": "#5ef2a0",
+     "dur": 0.8,
+     "size": 1.6,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "bolt",
+     "at": "w10",
+     "from": [
+      0,
+      -10
+     ],
+     "z": 6,
+     "to": [
+      0,
+      17
+     ],
+     "z_to": 1.5,
+     "color": "#5ef2a0",
+     "dur": 0.7,
+     "size": 1.0,
+     "impact": true
+    },
+    {
+     "kind": "aura",
+     "at": "w12",
+     "from": "skye2",
+     "color": "#5ef2a0",
+     "dur": 2.0,
+     "size": 1.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.8
+    ],
+    [
+     "thud",
+     "w6",
+     0.7
+    ],
+    [
+     "boing",
+     "w11",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0.2,
+      1.0
+     ]
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w3",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w10+0.05",
+     "az": 150,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w14",
+     "world_az": true,
+     "on": "skye2"
+    }
+   ]
+  },
+  {
+   "text": "Ew! My hair!",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     0,
+     17,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0.2,
+     "face": "angry"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "skye",
+     "color": "#5ef2a0",
+     "dur": 1.6,
+     "size": 1.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "My turn. I used my magic. Red fire in my hand. Not to fight. To melt one coin out of the pile, and float it to me.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "me",
+     "color": "#ff3b2f",
+     "dur": 3.6,
+     "size": 1.3
+    },
+    {
+     "kind": "fire",
+     "at": "w8",
+     "from": "me",
+     "to": [
+      3,
+      -5
+     ],
+     "z_to": 2.0,
+     "color": "#ff3b2f",
+     "dur": 1.2,
+     "size": 1.4,
+     "power": 1.4,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "bolt",
+     "at": "w19",
+     "from": [
+      3,
+      -5
+     ],
+     "z": 2.0,
+     "to": "me",
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w8",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w19",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w8+0.05",
+     "az": -25,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": "fx:2",
+     "size": "medium",
+     "height": "chest",
+     "at": "w19+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The slime opened one eye. It stared right at me. I froze.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "hide": "w2"
+    },
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w4",
+       1.1
+      ]
+     ],
+     "show": "w2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me",
+     "color": "#ff3b2f",
+     "dur": 1.0,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Good slime. Nice slime.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": "w2",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "It yawned, and went back to sleep. The coin landed in my hand. Then the wall printed a paper. Floor one complete. Reward: one hundred dollars.",
+   "set": "ct_tower_f1",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       1.2
+      ]
+     ],
+     "hide": 1.0
+    },
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "show": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "printer",
+     "pos": [
+      30.5,
+      2,
+      4
+     ],
+     "size": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      26,
+      2
+     ],
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "ticket",
+     "at": "w17"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "me",
+     "color": "#ffcf6a",
+     "dur": 0.7,
+     "size": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 1 COMPLETE",
+     "show": "w15",
+     "size": 0.8,
+     "color": "#4ade80",
+     "pos": [
+      30,
+      2,
+      8.6
+     ]
+    },
+    {
+     "text": "+$100",
+     "show": "w20",
+     "size": 1.0,
+     "color": "#facc15",
+     "pos": [
+      30,
+      2,
+      7.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.4
+    ],
+    [
+     "ding",
+     "w6",
+     0.6
+    ],
+    [
+     "ding",
+     "w14",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w20",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": -60,
+     "at": "w10",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:printer",
+     "size": "medium",
+     "height": "chest",
+     "at": "w15",
+     "az": -80,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w21",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "A hundred dollars! For one coin!",
+   "set": "ct_tower_f1",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     26,
+     2,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$100",
+     "show": "w1",
+     "size": 1.1,
+     "color": "#4ade80",
+     "over": "me"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": -70,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then the door to floor two opened by itself. And from upstairs, someone was calling my name. Who is waiting on floor two? Comment below.",
+   "set": "ct_tower_f1_open",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     -1,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "door2",
+     "pos": [
+      0,
+      -28.5,
+      6
+     ],
+     "size": [
+      9,
+      2,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -10,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w12"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      -4
+     ],
+     "at": "w18"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w20"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": [
+      0,
+      -28.5
+     ],
+     "z": 6,
+     "color": "#ffeeb0",
+     "dur": 1.0,
+     "size": 1.6,
+     "sfx": "whoosh"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 2",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "...!",
+     "show": "w12",
+     "size": 0.9,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -30,
+      12
+     ],
+     "hide": "w18"
+    },
+    {
+     "text": "?",
+     "pos": [
+      0,
+      -1,
+      7
+     ],
+     "show": "w20",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:door2",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w11",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:door2",
+     "size": "wide",
+     "height": "chest",
+     "at": "w18",
+     "az": 20,
+     "world_az": true,
+     "orbit": -14
+    }
+   ]
+  }
+ ]
+}

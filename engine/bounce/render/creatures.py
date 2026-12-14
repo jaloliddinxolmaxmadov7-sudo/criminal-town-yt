@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "heli", "bubbles")
+STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "heli", "bubbles")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -256,6 +256,42 @@ def dragon(k, mood="angry", gold=False):
     for a in range(0 if gold else 10):                                                              # foam ring
         ang = a * 0.628
         k.sphere(0.6, (math.cos(ang) * 2.2, math.sin(ang) * 2.2, -0.85), "#e0fbff", scale=(1, 1, 0.4), emit=0.6)
+
+
+def bigslime(k, mood="sleep"):
+    """THE MONEY TOWER floor-1 guardian (2026-12-14): a huge glossy green slime blob (~2.6 wide, 2 tall at scale 1),
+    gold coins and a crown stuck inside it, drips down the sides. mood: "sleep" (closed eyes, drool bubble),
+    "eye" (one big eye open, one shut), "angry" (both eyes wide, mouth open). Faces +y."""
+    body, deep, coin = "#3fe08a", "#1fa860", "#ffd257"
+    k.sphere(1.35, (0, 0, 1.0), body, scale=(1.0, 0.95, 0.78), rough=0.08, emit=0.35)
+    k.sphere(0.95, (0, 0, 1.75), body, scale=(1.0, 0.95, 0.85), rough=0.08, emit=0.35)
+    k.sphere(1.45, (0, 0, 0.25), deep, scale=(1.05, 1.0, 0.25), rough=0.1, emit=0.25)          # puddle base
+    for (x, y, z) in ((-0.6, 0.3, 0.9), (0.5, -0.2, 1.2), (0.1, 0.5, 0.6), (-0.2, -0.6, 1.5), (0.7, 0.4, 0.5)):
+        k.cyl(0.18, 0.04, (x, y, z), coin, rot=(60, 20, 0), emit=1.0)                         # coins inside
+    k.cyl(0.3, 0.25, (0.2, -0.3, 1.9), coin, emit=0.8)                                        # a swallowed crown
+    for a in range(7):                                                                        # drips
+        ang = a * 0.9
+        k.sphere(0.22, (math.cos(ang) * 1.25, math.sin(ang) * 1.2, 0.55), body, scale=(1, 1, 1.6), emit=0.35, rough=0.08)
+    ey, ez = 1.05, 1.55
+    for sx in (-1, 1):
+        shut = mood == "sleep" or (mood == "eye" and sx < 0)
+        if shut:
+            k.box((0.5, 0.08, 0.1), (sx * 0.45, ey, ez), "#0e3a22", bevel=0.03)
+            k.box((0.18, 0.08, 0.1), (sx * 0.45 + 0.24, ey, ez - 0.07), "#0e3a22", rot=(0, 40, 0), bevel=0.03)
+            k.box((0.18, 0.08, 0.1), (sx * 0.45 - 0.24, ey, ez - 0.07), "#0e3a22", rot=(0, -40, 0), bevel=0.03)
+        else:
+            r = 0.36 if mood == "eye" else 0.3
+            k.sphere(r, (sx * 0.45, ey - 0.05, ez), "#ffffff", scale=(1, 0.5, 1.1), rough=0.2)
+            k.sphere(r * 0.5, (sx * 0.45, ey + 0.1, ez - 0.03), "#101010", scale=(1, 0.5, 1.1), rough=0.2)
+            k.sphere(r * 0.15, (sx * 0.42, ey + 0.16, ez + 0.08), "#ffffff", emit=1.0)
+            if mood == "angry":
+                k.box((0.55, 0.1, 0.12), (sx * 0.45, ey, ez + 0.42), "#0e3a22", rot=(0, sx * 25, 0), bevel=0.03)
+    if mood == "angry":
+        k.sphere(0.45, (0, ey - 0.1, 1.0), "#0e3a22", scale=(1.2, 0.4, 0.7))                     # open mouth
+    else:
+        k.box((0.6, 0.08, 0.08), (0, ey, 1.08), "#0e3a22", bevel=0.03)
+        if mood == "sleep":
+            k.sphere(0.22, (0.45, ey + 0.1, 1.05), "#bfffe0", rough=0.05, emit=0.6)              # drool bubble
 
 
 def heli(k, tank=False):
@@ -607,6 +643,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
     elif style == "dragon":
         dragon(k, mood=arg or "angry")
+    elif style == "bigslime":
+        bigslime(k, mood=arg or "sleep")
     elif style == "golddragon":
         dragon(k, mood=arg or "angry", gold=True)
     elif style == "heli":
