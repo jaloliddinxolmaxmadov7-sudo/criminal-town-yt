@@ -909,8 +909,37 @@ def city_car(k):
         k.box((0.06, 0.45, 0.22), (-2.22, v, 1.0), "#ff3030", emit=3.0)
 
 
+def _lamp_post(k, on):
+    k.cyl(0.18, 6.5, (0, 0, 3.25), "#2a2a30", rough=0.4)
+    k.cyl(0.32, 0.6, (0, 0, 0.3), "#2a2a30", rough=0.4)
+    k.box((0.12, 1.7, 0.12), (0, 0.8, 6.4), "#2a2a30", rough=0.4)
+    k.box((0.6, 0.9, 0.35), (0, 1.6, 6.15), "#2a2a30", rough=0.4)
+    k.box((0.5, 0.75, 0.1), (0, 1.6, 5.92), "#fff0c8" if on else "#202430", emit=8.0 if on else 0.0)
+    if on:
+        k.sphere(0.35, (0, 1.6, 5.75), "#fff0c8", scale=(1, 1, 0.4), emit=6.0)
+
+
+def lamp_post(k):
+    """A street lamp that is ON (glowing head, arm toward +y)."""
+    _lamp_post(k, True)
+
+
+def lamp_post_off(k):
+    """The same street lamp, dead (dark head)."""
+    _lamp_post(k, False)
+
+
+def cake_one(k):
+    """A small round birthday cake with ONE tall candle."""
+    k.cyl(0.75, 0.55, (0, 0, 0.28), "#f4e4f0", rough=0.6)
+    k.cyl(0.8, 0.05, (0, 0, 0.02), "#e8e8f0", rough=0.3)
+    k.cyl(0.78, 0.08, (0, 0, 0.58), "#ff9ac8", rough=0.6)
+    k.cyl(0.05, 0.45, (0, 0, 0.85), "#7ad0ff", rough=0.5)
+    k.sphere(0.08, (0, 0, 1.12), "#ffd36a", scale=(1, 1, 1.6), emit=10.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "city_car gas_truck birthday_cake cuffs badge bucket pipe_seg bucket_row gold_pile water_stall helipad "
+    "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "

@@ -1236,7 +1236,7 @@ def facade_building(B, m, rng, x, y_front, w, floors, depth=14.0, kind=None, sho
                 B.box((gx, yf + 0.05, 3.3), (1.9, 0.2, 0.2), m["frame_dark"])
                 B.box((gx + 0.55, yf + 0.12, 1.6), (0.08, 0.1, 0.5), m["steel"])     # handle
             else:
-                B.box((gx, yf, 2.0), (gw - 0.4, 0.12, 2.8), m["glass_lit"] if rng.random() < 0.7 else m["glass_blue"])
+                B.box((gx, yf, 2.0), (gw - 0.4, 0.12, 2.8), (m["glass_lit"] if rng.random() < 0.7 else m["glass_blue"]) if rng.random() < m.get("L", 1.0) else m["glass_dark"])
                 B.box((gx, yf + 0.05, 0.6), (gw - 0.2, 0.2, 0.2), m["frame_dark"])
                 B.box((gx, yf + 0.05, 3.45), (gw - 0.2, 0.2, 0.2), m["frame_dark"])
             B.box((gx - gw / 2, yf + 0.05, 1.9), (0.2, 0.22, 3.8), m["frame_dark"])
@@ -1245,6 +1245,8 @@ def facade_building(B, m, rng, x, y_front, w, floors, depth=14.0, kind=None, sho
         B.box((x, yf + 1.0, 3.95), (w - 1.0, 2.0, 0.12), aw)                        # awning (sloped look via 2 slabs)
         B.box((x, yf + 1.95, 3.7), (w - 1.0, 0.1, 0.5), aw)
         sg = m["sign"][rng.randrange(len(m["sign"]))]
+        if m.get("L", 1.0) < 0.5:
+            sg = m["frame_dark"]
         B.box((x, yf + 0.12, 4.55), (min(w - 2, 7.0), 0.18, 0.8), sg)               # glowing shop sign
         B.box((x, yf + 0.05, 4.55), (min(w - 2, 7.0) + 0.3, 0.12, 1.0), m["frame_dark"])
     B.box((x, yf + 0.15, gh), (w + 0.2, 0.5, 0.35), m["frame"])                     # ground-floor ledge
@@ -1256,8 +1258,8 @@ def facade_building(B, m, rng, x, y_front, w, floors, depth=14.0, kind=None, sho
         z0 = gh + f * fh
         for i in range(nwin):
             wx = x - w / 2 + pitch * (i + 0.5)
-            lit = rng.random() < (0.55 if mood_of({}) else 0.5)
-            g = m["glass_lit"] if lit else (m["glass_dark"] if rng.random() < 0.6 else m["glass_blue"])
+            lit = rng.random() < 0.55 * m.get("L", 1.0)
+            g = m["glass_lit"] if lit else (m["glass_dark"] if (rng.random() < 0.6 or m.get("L", 1.0) < 0.5) else m["glass_blue"])
             B.box((wx, yf, z0 + 1.75), (1.2, 0.1, 1.7), g)
             B.box((wx, yf + 0.08, z0 + 2.68), (1.5, 0.18, 0.16), m["frame"])         # lintel
             B.box((wx, yf + 0.14, z0 + 0.85), (1.55, 0.3, 0.14), m["frame"])         # sill
@@ -1304,11 +1306,12 @@ def facade_building(B, m, rng, x, y_front, w, floors, depth=14.0, kind=None, sho
 
 
 def street_lamp(B, m, x, y, face=1):
+    on = ((int(x * 7 + y * 13) % 100) / 100.0) < m.get("L", 1.0)
     _cyl(B, x, y, 0, 0.18, 6.5, m["frame_dark"], 8)
     _cyl(B, x, y, 0, 0.3, 0.6, m["frame_dark"], 8)
     B.box((x, y + face * 0.8, 6.4), (0.12, 1.7, 0.12), m["frame_dark"])
     B.box((x, y + face * 1.6, 6.15), (0.6, 0.9, 0.35), m["frame_dark"])
-    B.box((x, y + face * 1.6, 5.92), (0.5, 0.75, 0.1), m["lamp"])
+    B.box((x, y + face * 1.6, 5.92), (0.5, 0.75, 0.1), m["lamp"] if on else m["glass_dark"])
 
 
 def street_tree(B, m, rng, x, y):
@@ -1354,13 +1357,14 @@ def traffic_light(B, m, x, y):
     B.box((x, y + 0.27, 4.75), (0.38, 0.05, 0.38), m["tl_g"])
 
 
-def magiccity(rng, lk, hq=False):
+def magiccity(rng, lk, hq=False, lights=1.0):
     """MAGIC CITY downtown street (owner 2026-12-14): actors on the near sidewalk/road around the origin, camera
     from +y. Road along x (y -12..-2) with lane lines, crosswalk, curbs; sidewalks both sides with lamps, trees,
     benches, hydrants, bins, a bus stop; a continuous row of detailed buildings behind (fronts at y -17) and side
     blocks; parked cars (and Magic Police cars if hq); floating lanterns and a floating crystal spire overhead.
     hq=True puts the MAGIC POLICE headquarters in the middle of the row (columns, blue sign, flags, police cars)."""
     m = city_mats(lk)
+    m["L"] = lights
     plane("ct_floor", -900, -900, 900, 900, -0.05, m["walk"])
     G = Batch("mc_ground")
     G.box((0, -7, 0.02), (240, 10, 0.04), m["road"])
@@ -1443,7 +1447,7 @@ def magiccity(rng, lk, hq=False):
         car(B, m, cx_, -10.3, 0, cols[i % len(cols)])
     # magic layer: floating lanterns, rune billboards, floating crystal spire on the skyline
     lan = emit_mat("mc_float_lan", "#ffb060", 3.5)
-    for i in range(36):
+    for i in range(int(36 * lights)):
         lx, ly, lz = rng.uniform(-80, 80), rng.uniform(-30, 10), rng.uniform(10, 26)
         B.box((lx, ly, lz), (0.6, 0.6, 0.8), lan)
     for bx in (-52, 48):
@@ -1460,5 +1464,8 @@ def magiccity(rng, lk, hq=False):
     B.box((0, -180, 60.5), (26, 26, 1.0), mat("mc_isl_top", "#4a8a52", 0.8))
     for cr in range(6):
         B.cone((rng.uniform(-6, 6), -180 + rng.uniform(-6, 6), 61), 1.0, 0.1, rng.uniform(4, 9), m["crystal"][cr % 4], sides=6)
+    if lights <= 0.01:                                                      # the one window still lit: Mia's
+        B.box((5.0, -16.88, 11.0), (2.6, 0.15, 2.4), emit_mat("mc_last_window", "#ffd9a0", 6.0))
+        B.box((5.0, -16.8, 11.0), (0.12, 0.2, 2.4), m["frame"])
     clouds(B, rng, -260, 260, -320, -120, 85, n=30, m=m)
     B.build()
