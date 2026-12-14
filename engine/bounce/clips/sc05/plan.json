@@ -266,6 +266,21 @@
      "at": "w12"
     }
    ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": [
+      0,
+      -40
+     ],
+     "z": 30,
+     "color": "#9ad8ff",
+     "dur": 3.0,
+     "size": 3.2,
+     "sfx": "whoosh"
+    }
+   ],
    "life": [
     0,
     0
@@ -301,13 +316,13 @@
      "on": "me"
     },
     {
-     "on": "prop:soul",
-     "size": "medium",
+     "on": "prop:mount",
+     "size": "wide",
      "height": "ground",
      "at": "w10",
      "az": 0,
      "world_az": true,
-     "crash": true
+     "tilt": -14
     },
     {
      "size": "close",
@@ -396,14 +411,6 @@
      "world_az": true,
      "handheld": true,
      "on": "ren"
-    },
-    {
-     "on": "prop:soul",
-     "size": "medium",
-     "height": "ground",
-     "at": "w3",
-     "az": 0,
-     "world_az": true
     }
    ]
   },
@@ -1202,12 +1209,14 @@
      ]
     },
     {
-     "on": "prop:ghead",
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
      "height": "chest",
      "at": "w34",
-     "az": 0,
-     "world_az": true
+     "az": 0
     }
    ]
   },
@@ -1301,12 +1310,14 @@
    ],
    "shots": [
     {
-     "on": "prop:ghead",
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
      "height": "chest",
      "at": 0,
-     "az": 0,
-     "world_az": true
+     "az": 0
     },
     {
      "size": "close",
@@ -1483,21 +1494,28 @@
    ],
    "shots": [
     {
-     "on": "prop:gchest",
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
      "height": "chest",
      "at": 0,
      "az": 0,
-     "world_az": true,
-     "crash": true
+     "shake": [
+      0.2,
+      0.9
+     ]
     },
     {
-     "on": "prop:gchest",
-     "size": "medium",
-     "height": "chest",
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "ground",
      "at": "w9",
-     "az": 15,
-     "world_az": true,
+     "az": 0,
      "orbit": -12
     },
     {
@@ -1509,12 +1527,14 @@
      "on": "me"
     },
     {
+     "on": {
+      "x": 0.4,
+      "y": 3
+     },
      "size": "medium",
      "height": "chest",
-     "az": 180,
      "at": "w18",
-     "world_az": true,
-     "on": "ren"
+     "az": 0
     }
    ]
   },

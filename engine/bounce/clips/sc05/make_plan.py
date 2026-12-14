@@ -41,13 +41,14 @@ b("Ren touched the door with his name on it. And it opened by itself. Behind it 
 b("A mountain of crystals, each one glowing like a memory. And above it stood Soul himself. The real statue.",
   set=TOMB, look="ct_dark", place=dict(PL), turkeys=[WINGS(flap=0.8, flap_amp=8)], frames=[MOUNT, SOUL],
   do=[F("ren", "shock", 0), F("me", "shock", 0), dict(who="ren", do="look", nod=-35, at="w11"), dict(who="me", do="look", nod=-30, at="w12")],
+  fx=[dict(kind="aura", at="w10", **{"from": [0, -40]}, z=30, color=ICE, dur=3.0, size=3.2, sfx="whoosh")],
   life=[0, 0], sfx=[["sparkle", 0, 0.7], ["rise", "w11", 0.8]],
-  shots=[prop("mount", "wide", 0, az=0, h="chest", orbit=22), sh("me", "close", "chest", 180, "w6"), prop("soul", "medium", "w10", az=0, h="ground", crash=True),
+  shots=[prop("mount", "wide", 0, az=0, h="chest", orbit=22), sh("me", "close", "chest", 180, "w6"), prop("mount", "wide", "w10", az=0, h="ground", tilt=-14),
          sh("ren", "close", "chest", 180, "w16")])
 # 1 Ren: he looks like me
 b("He looks... like me.", set=TOMB, look="ct_dark", place=dict(PL), turkeys=[WINGS(flap=0.8, flap_amp=8)], frames=[SOUL],
   do=[F("ren", "teary", 0), dict(who="ren", do="look", nod=-30, at=0.1), F("me", "shock", "w2")], life=[0, 0],
-  shots=[sh("ren", "xclose", "chest", 180, 0, handheld=True), prop("soul", "medium", "w3", az=0, h="ground")])
+  shots=[sh("ren", "xclose", "chest", 180, 0, handheld=True)])
 # 2 the floor shook: a giant of bones rises from the crystals
 b("Then the floor shook. Something huge had been sleeping under the crystals. A giant made of bones. The tomb guardian.", set=TOMB, look="ct_dark",
   place=dict(PL), turkeys=[WINGS(flap=2.0, flap_amp=16), GUARD(show="w5", z_keys=[["w5", -26], ["w12", 0]])], frames=[GHEAD, GCHEST, MOUNT],
@@ -84,12 +85,12 @@ b("His wings opened wider than ever. Red light poured out of every feather. The 
       dict(kind="aura", at="w26", **{"from": [0, GY]}, z=8, color=ICE, dur=1.2, size=2.0)],
   life=[0, 0], sfx=[["rise", "w2", 0.8], ["thud", "w19", 1.0], ["thud", "w27", 0.7], ["thud", "w36", 1.0]],
   shots=[sh("ren", "medium", "chest", 180, 0), spot(0, 4, "wide", "ground", at="w7", az=0, orbit=-20), prop("gchest", "medium", "w14", az=0, h="ground", shake=["w19", "w22"]),
-         sh("ren", "close", "chest", 180, "w20"), spot(0, 2, "wide", "ground", at="w26", az=0, shake=["w26", "w30"]), prop("ghead", "medium", "w34", az=0, h="chest")])
+         sh("ren", "close", "chest", 180, "w20"), spot(0, 2, "wide", "ground", at="w26", az=0, shake=["w26", "w30"]), spot(0, 3, "wide", "chest", at="w34", az=0)])
 # 7 the guardian: welcome home, heir of Soul
 b("Welcome home... heir of Soul.", set=TOMB, look="ct_dark", place={"me": [-2.4, 6, 180], "ren": [0, 3.2, 180]}, frames=[GHEAD],
   turkeys=[WINGS(flap=1.0, flap_amp=12), GUARD(pitch_keys=[[0, -30]], z=-6)],
   do=[F("ren", "teary", 0), P("ren", "rest", 0, face="teary"), F("me", "shock", 0)], life=[0, 0],
-  shots=[prop("ghead", "medium", 0, az=0, h="chest"), sh("ren", "close", "chest", 180, "w3")])
+  shots=[spot(0, 1, "wide", "chest", az=0), sh("ren", "close", "chest", 180, "w3")])
 # 8a the ribs open: Soul's treasure, gold, crowns, a glowing letter with Ren's name
 b("Its ribs opened like a door. Inside was Soul's treasure. A mountain of gold, crowns, and one glowing letter with Ren's name on it.",
   set=TOMB, look="ct_dark", place={"me": [-2.4, 5, 180], "ren": [0.4, 2, 180]}, frames=[GCHEST],
@@ -99,8 +100,8 @@ b("Its ribs opened like a door. Inside was Soul's treasure. A mountain of gold, 
       dict(kind="aura", at="w20", **{"from": "ren"}, color=GOLD, dur=1.0, size=0.8)],
   signs=[SIGN("$$$", pos=[0, GY + 3, 13], show="w9", hide="w20", color="#4ade80", size=1.2)],
   life=[0, 0], sfx=[["rise", "w2", 0.8], ["sparkle", "w9", 0.8], ["ding", "w20", 0.6]],
-  shots=[prop("gchest", "medium", 0, az=0, h="chest", crash=True), prop("gchest", "medium", "w9", az=15, h="chest", orbit=-12), sh("me", "close", "chest", 180, "w13"),
-         sh("ren", "medium", "chest", 180, "w18")])
+  shots=[spot(0, 0, "wide", "chest", az=0, shake=[0.2, 0.9]), spot(0, -2, "wide", "ground", at="w9", az=0, orbit=-12), sh("me", "close", "chest", 180, "w13"),
+         spot(0.4, 3, "medium", "chest", at="w18", az=0)])
 # 8b the letter: "Your father is still alive"
 b("The letter said only five words. Your father is still alive. Who is Ren's father? Comment below.",
   set=TOMB, look="ct_dark", place={"me": [-2.4, 5, 180], "ren": [0.4, 2, 180]}, turkeys=[GUARD(True, pitch_keys=[[0, -30]], z=-6)],
