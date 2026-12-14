@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("shadowking", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "heli", "bubbles")
+STYLES = ("shadowking", "sandgolem", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "heli", "bubbles")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -553,13 +553,15 @@ def boneguardian(k, open_=False):
         k.box((0.46, 0.25, 0.5), (x, 1.98, 13.85), "#ffffff", rough=0.3, bevel=0.04)
 
 
-def shadowking(k):
+def shadowking(k, sand=False):
     """THE LAST HERO villain: a 20-stud shadow titan over the city - smoky black armour with glowing red cracks,
     a horned crown, burning red eyes, a torn cape and huge clawed arms that swing (bugwing_arm pivots, axis x).
     +y = its front."""
     import bpy as _bpy
     import math as _m
     D, D2, R = "#2a2033", "#3d2c4a", "#ff2236"
+    if sand:   # 2026-12-14 RIFTWALKER ep6: the sand golem of the vault of stolen years (sandstone, glowing blue cracks)
+        D, D2, R = "#c9a265", "#a8844a", "#5ad0ff"
     for sx in (-1, 1):                                       # legs
         k.box((1.9, 2.0, 6.0), (sx * 1.7, 0, 3.0), D, rough=0.7, bevel=0.4)
         k.box((2.3, 2.9, 0.9), (sx * 1.7, 0.5, 0.45), D2, rough=0.6, bevel=0.3)           # boots
@@ -574,7 +576,7 @@ def shadowking(k):
     for sx in (-1, 1):                                       # cape (torn strips behind)
         for q in range(4):
             x = sx * (0.6 + q * 0.75)
-            k.box((0.7, 0.15, 7.5 - q * 0.9 - (q % 2) * 0.8), (x, -1.9, 9.3 - q * 0.3), "#2a0a12", rough=0.9, rot=(8, 0, 0))
+            k.box((0.7, 0.15, 7.5 - q * 0.9 - (q % 2) * 0.8), (x, -1.9, 9.3 - q * 0.3), "#8a6a38" if sand else "#2a0a12", rough=0.9, rot=(8, 0, 0))
     for sx in (-1, 1):                                       # shoulders + arms + claws on pivots
         before = set(_bpy.data.objects)
         k.sphere(1.5, (sx * 3.9, 0, 12.9), D2, rough=0.6)
@@ -616,6 +618,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         wings(k)
     elif style == "shadowking":
         shadowking(k)
+    elif style == "sandgolem":
+        shadowking(k, sand=True)
     elif style == "boneguardian":
         boneguardian(k)
     elif style == "boneguardian_open":

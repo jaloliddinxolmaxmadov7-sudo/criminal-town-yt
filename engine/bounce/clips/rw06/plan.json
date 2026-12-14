@@ -1,0 +1,1818 @@
+{
+ "cine": true,
+ "cast": {
+  "aren": "criminal",
+  "mira": "ivy",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "principal": "principal",
+  "doctor": "doctor",
+  "tess": "tess",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "Aren held the gold coin with his own old face on it. Then the coin started to pull. Right into a new rift.",
+   "set": "ct_hourglass",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w13"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w13",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "aren",
+     "do": "vanish",
+     "at": "w19"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w12",
+     "from": "aren",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w16",
+     "from": "aren",
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 2.2,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w12",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "still": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "at": "w5",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w12",
+     "world_az": true,
+     "shake": [
+      "w13",
+      "w19"
+     ],
+     "dutch": true,
+     "on": "aren"
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w17",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "He landed in a city where everyone was old. Grandmas. Grandpas. Not one single child.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     0,
+     0,
+     0
+    ],
+    "grandma": [
+     -6,
+     2,
+     20
+    ],
+    "mayor": [
+     6,
+     3,
+     -20
+    ],
+    "principal": [
+     -11,
+     5,
+     40
+    ],
+    "doctor": [
+     11,
+     6,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "drop",
+     "height": 12,
+     "at": 0.1,
+     "face": "dizzy"
+    },
+    {
+     "who": "aren",
+     "do": "get_up",
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "nod": 10,
+     "at": "w8"
+    },
+    {
+     "who": "principal",
+     "do": "nod",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      0,
+      0
+     ],
+     "z": 12,
+     "color": "#9a5bff",
+     "dur": 0.8,
+     "size": 0.9,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.8,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 22
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w8",
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w10",
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w13",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Why is everybody so old?",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     -1.8,
+     2,
+     -90
+    ],
+    "grandma": [
+     1.8,
+     2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "talk",
+     "to": "grandma",
+     "at": 0,
+     "face": "sus",
+     "listen_face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -50,
+     "at": "w3",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "An old woman pointed at a girl. The only young person in the whole city. Mira.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     -3,
+     3,
+     0
+    ],
+    "grandma": [
+     0,
+     3,
+     90
+    ],
+    "mira": [
+     5,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "sad"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "look",
+     "nod": -10,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 90,
+     "at": 0,
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "mira"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w12",
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "Someone steals our years. Every night. Down in the vault.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "mira": [
+     1.8,
+     1,
+     90
+    ],
+    "aren": [
+     -1.8,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "worried"
+    },
+    {
+     "who": "mira",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w5",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 130,
+     "at": 0,
+     "world_az": true,
+     "on": "mira"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The vault was under the clock tower. A mountain of hourglasses. Millions of them. Every one, someone's stolen years. And on top sat a golem made of sand. Every grain, a stolen minute.",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -2,
+     6,
+     180
+    ],
+    "mira": [
+     2.4,
+     6.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    },
+    {
+     "name": "ghead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w22",
+       -8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -25,
+     "at": "w6"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w23"
+    },
+    {
+     "who": "mira",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w23",
+     "face": "terror"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w24",
+     "from": [
+      0,
+      -22
+     ],
+     "z": 20,
+     "color": "#5ad0ff",
+     "dur": 1.4,
+     "size": 2.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ],
+    [
+     "rise",
+     "w22",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true,
+     "orbit": 22
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "mira"
+    },
+    {
+     "on": "prop:mount",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true,
+     "orbit": -14
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w21",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w27",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Every year here has an owner. Find yours, little thief, and you may leave.",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -2,
+     6,
+     180
+    ],
+    "mira": [
+     2.4,
+     6.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "ghead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w4",
+       -10
+      ],
+      [
+       "w10",
+       5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -30,
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "dutch": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w10",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Aren looked closer. One hourglass had his name on it. And it was almost empty.",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0.5,
+     -6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "hourglass",
+     "name": "mine",
+     "pos": [
+      0.5,
+      -9.5,
+      1.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": 20,
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "worried",
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "AREN",
+     "show": "w6",
+     "size": 0.6,
+     "color": "#facc15",
+     "pos": [
+      0.5,
+      -9.5,
+      3.6
+     ]
+    },
+    {
+     "text": "3 MIN",
+     "show": "w11",
+     "size": 0.6,
+     "color": "#ef4444",
+     "pos": [
+      0.5,
+      -9.5,
+      4.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.5
+    ],
+    [
+     "rise",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:mine",
+     "size": "close",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "That's... my life?",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0.5,
+     -6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "The golem reached for it. Aren didn't run. He threw the gold coin straight into the golem's chest.",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0.5,
+     -2,
+     180
+    ],
+    "mira": [
+     4,
+     3,
+     160
+    ]
+   },
+   "frames": [
+    {
+     "name": "ghead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w2",
+       -24
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w6"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w10",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w10",
+     "from": "aren",
+     "to": [
+      0,
+      -20
+     ],
+     "z_to": 20,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.8,
+     "power": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w10",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w4",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w10+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The coin exploded into light. The golem fell apart into sand, and every hourglass flew home. Up the stairs, through the windows, into every old hand.",
+   "set": "ct_yearvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0.5,
+     -2,
+     180
+    ],
+    "mira": [
+     4,
+     3,
+     160
+    ]
+   },
+   "frames": [
+    {
+     "name": "ghead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.5,
+     "hide": "w8",
+     "pitch_keys": [
+      [
+       0,
+       -24
+      ],
+      [
+       "w1",
+       6
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w3",
+       1.0
+      ],
+      [
+       "w8",
+       0.1
+      ]
+     ],
+     "z_keys": [
+      [
+       "w3",
+       2.0
+      ],
+      [
+       "w8",
+       8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "joy",
+     "at": "w14"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "joy",
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.1,
+     "from": [
+      0,
+      -22
+     ],
+     "z": 20,
+     "color": "#ffcf6a",
+     "dur": 1.4,
+     "size": 3.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": [
+      0,
+      -22
+     ],
+     "z": 10,
+     "color": "#d9b56a",
+     "dur": 2.0,
+     "size": 3.0
+    },
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": [
+      -8,
+      -22
+     ],
+     "z": 8,
+     "to": [
+      -14,
+      30
+     ],
+     "z_to": 24,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      -3,
+      -22
+     ],
+     "z": 8,
+     "to": [
+      -5,
+      30
+     ],
+     "z_to": 24,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w13",
+     "from": [
+      2,
+      -22
+     ],
+     "z": 8,
+     "to": [
+      4,
+      30
+     ],
+     "z_to": 24,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w14",
+     "from": [
+      7,
+      -22
+     ],
+     "z": 8,
+     "to": [
+      13,
+      30
+     ],
+     "z_to": 24,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w4",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w4",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "chest",
+     "at": "w10",
+     "az": 0,
+     "world_az": true,
+     "orbit": -20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 100,
+     "at": "w18",
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "The whole city got younger in one second. Grandmas turned into girls. Grandpas into boys. And Mira laughed for the first time.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "grandma": [
+     -6,
+     2,
+     20
+    ],
+    "mayor": [
+     6,
+     3,
+     -20
+    ],
+    "tess": [
+     -6,
+     2,
+     20
+    ],
+    "kai": [
+     6,
+     3,
+     -20
+    ],
+    "mira": [
+     0,
+     4,
+     0
+    ],
+    "aren": [
+     -2.5,
+     6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hide",
+     "at": "w6"
+    },
+    {
+     "who": "tess",
+     "do": "show",
+     "at": "w6"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "hide",
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w10"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "mira",
+     "do": "face",
+     "face": "joy",
+     "at": "w14"
+    },
+    {
+     "who": "mira",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w16",
+     "face": "joy"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "happy",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": [
+      -6,
+      2
+     ],
+     "z": 2,
+     "color": "#d9b56a",
+     "dur": 1.0,
+     "size": 1.6,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": [
+      6,
+      3
+     ],
+     "z": 2,
+     "color": "#d9b56a",
+     "dur": 1.0,
+     "size": 1.6,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "boing",
+     "w16",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": -18
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5",
+     "world_az": true,
+     "on": "tess"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w8",
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w14",
+     "world_az": true,
+     "on": "mira"
+    }
+   ]
+  },
+  {
+   "text": "You gave everybody their years back!",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "mira": [
+     1.8,
+     3,
+     90
+    ],
+    "aren": [
+     -1.8,
+     3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mira",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "happy"
+    },
+    {
+     "who": "mira",
+     "do": "jump",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "mira"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But Aren's hourglass stayed. Still almost empty. And on the bottom, in tiny letters: Paid in full. By the Ticking King. What did the Ticking King buy with Aren's years? Comment below.",
+   "set": "ct_desert",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "hourglass",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sad",
+     "at": "w6"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w14"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": "w22"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PAID IN FULL",
+     "show": "w12",
+     "size": 0.7,
+     "color": "#ef4444",
+     "over": "aren"
+    },
+    {
+     "text": "- THE TICKING KING",
+     "show": "w15",
+     "size": 0.6,
+     "color": "#facc15",
+     "pos": [
+      0,
+      3,
+      6.0
+     ]
+    },
+    {
+     "text": "?",
+     "pos": [
+      0,
+      3,
+      8.2
+     ],
+     "show": "w26",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w12",
+     0.7
+    ],
+    [
+     "thud",
+     "w16",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "at": "w5",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w12",
+     "world_az": true,
+     "crash": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "at": "w17",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w22",
+     "world_az": true,
+     "orbit": 14,
+     "on": "aren"
+    }
+   ]
+  }
+ ]
+}

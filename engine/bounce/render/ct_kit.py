@@ -1534,7 +1534,7 @@ def gold_statue(B, m, x, y, yaw=0.0, s=1.0, pose=0):
             B.box((ax, ay, 2.8 * s), (0.32 * s, 0.32 * s, 1.3 * s), g, yaw=yaw)
 
 
-def goldvault(rng, lk, statues=True):
+def goldvault(rng, lk, statues=True, hourglasses=False):
     m = materials(lk)
     m["gold_e"] = emit_mat("ct_gold_e", "#e6a62a", 0.42)
     m["coin"] = emit_mat("ct_coin", "#ffd257", 0.9)
@@ -1544,7 +1544,14 @@ def goldvault(rng, lk, statues=True):
     plane("ct_vfloor", -900, -900, 900, 900, 0.0, tmat("ct_vfl", "concrete2", 10, "#4a3a2c", 0.8))
     B = Batch("ct_goldvault")
     # the gold mountain at the back (dragon lies on top: ~ (0, -24, 12)) + small heaps all around the floor
-    coin_heap(B, m, rng, 0, -26, 17, 12, n=900)
+    if hourglasses:   # RIFTWALKER ep6: the vault of stolen years - a mountain of hourglasses instead of coins
+        B.cone((0, -26, 0), 17, 2.0, 12, tmat("ct_vsand", "concrete2", 6, "#d9b56a", 0.7), sides=18)
+        for _ in range(140):
+            a = rng.uniform(0, 2 * math.pi); d = math.sqrt(rng.uniform(0, 1)) * 16
+            z = 12 * (1 - d / 17) * 0.95
+            hourglass(B, m, math.cos(a) * d, -26 + math.sin(a) * d, z, h=rng.uniform(1.2, 2.6), sand=rng.uniform(0.05, 0.95))
+    else:
+        coin_heap(B, m, rng, 0, -26, 17, 12, n=900)
     for (x, y, r, h) in ((-17, -12, 5, 3), (16, -13, 6, 3.5), (-26, -2, 4, 2.2), (25, -3, 4.5, 2.5), (-12, 9, 2.6, 1.2),
                          (13, 10, 3, 1.4), (-30, 12, 4, 2), (30, 13, 4, 2), (8, -8, 2.4, 1.0), (-8, -9, 2.2, 1.0)):
         coin_heap(B, m, rng, x, y, r, h, n=int(r * r * 9))
