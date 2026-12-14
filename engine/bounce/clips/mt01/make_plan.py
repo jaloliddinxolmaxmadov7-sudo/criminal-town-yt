@@ -55,7 +55,7 @@ b("Nobody knows who built it. And nobody who reached the top ever came back down
 # 3 I needed money; I walked in
 b("I needed money. So I walked in.", set=MT, look="ct_dark", place={"me": [-3, 4, 150]},
   do=[F("me", "angry", 0), W("me", [0, -14.5], "w3")], signs=[TOWERSIGN], life=[2, 1], sfx=[["thud", "w6", 0.5]],
-  shots=[sh("me", "close", "chest", 150, 0), sh("me", "wide", "chest", 165, "w3", follow=True)])
+  shots=[sh("me", "close", "chest", 150, 0), spot(0, -8, "wide", "chest", at="w3", az=0)])
 # 4 floor one: a room of gold, a slime sleeping on top
 b("Floor one. A whole room full of gold coins. And on top of the gold, a slime. A big, hungry, sleeping slime.", set=F1, look="ct_dark",
   place={"me": [0, 14, 180]}, turkeys=[SLIME()], frames=[PILE],
@@ -68,15 +68,15 @@ b("Floor one. Take one coin... without waking the guardian.", set=F1, look="ct_d
   do=[F("me", "shock", 0), dict(who="me", do="look", nod=-20, at=0.2), F("skye", "sus", 0), dict(who="skye", do="look", nod=-20, at=0.3),
       F("skye", "smug", "w6")],
   signs=[SIGN("TAKE 1 COIN", pos=[0, -28.6, 18], show="w2", color="#ffd257", size=1.0), SIGN("DON'T WAKE IT", pos=[0, -28.6, 16.2], show="w5", color="#ef4444", size=0.9)],
-  life=[0, 0], sfx=[["thud", 0, 0.5]],
-  shots=[spot(0, -26, "medium", "chest", az=0), sh("me", "close", "chest", 180, "w3"), sh("skye", "close", "chest", 200, "w6")])
+  life=[0, 0], sfx=[["thud", 0, 0.5]], frames=[dict(name="qsign", pos=[0, -28.6, 17], size=[10, 1, 5])],
+  shots=[prop("qsign", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w3"), sh("skye", "close", "chest", 200, "w6")])
 # 6 Skye tries first; slips on the coins
 b("Easy, right? A girl named Skye tried first. Her foot slipped on the coins.", set=F1, look="ct_dark",
   place={"me": [-3, 6, 170], "skye": [1.5, 6, 180]}, turkeys=[SLIME()],
   do=[F("skye", "smug", 0), W("skye", [1.5, -0.5], "w4", gait="sneak"), dict(who="skye", do="fall", at="w11"), F("skye", "shock", "w11"),
       F("me", "worried", "w11")],
   life=[0, 0], sfx=[["boing", "w11", 0.6]],
-  shots=[sh("skye", "medium", "chest", 180, 0), sh("skye", "wide", "chest", 150, "w4", follow=True), sh("skye", "close", "ground", 90, "w11")])
+  shots=[sh("skye", "medium", "chest", 180, 0), spot(1.5, 2, "wide", "chest", at="w4", az=-30), sh("skye", "close", "ground", 90, "w11")])
 # 7 Skye: oops
 b("Oops.", set=F1, look="ct_dark", place={"skye": [1.5, -0.5, 20]}, turkeys=[SLIME()],
   do=[dict(who="skye", do="get_up", at=0), F("skye", "terror", 0)], life=[0, 0],
@@ -107,8 +107,8 @@ b("My turn. I used my magic. Red fire in my hand. Not to fight. To melt one coin
       dict(kind="fire", at="w8", **{"from": "me"}, to=[3, -5], z_to=2.0, color=RED, dur=1.2, size=1.4, power=1.4, cast_pose="hold_forward"),
       dict(kind="bolt", at="w19", **{"from": [3, -5]}, z=2.0, to="me", color=GOLD, dur=1.6, size=0.5, impact=False)],
   life=[0, 0], sfx=[["rise", "w4", 0.7], ["whoosh", "w8", 0.8], ["sparkle", "w19", 0.7]],
-  shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "chest", 150, "w6"), dict(on="fx:1", size="wide", height="chest", at="w8+0.05", az=-25, follow=True, world_az=True),
-         dict(on="fx:2", size="medium", height="chest", at="w19+0.05", az=20, follow=True, world_az=True)])
+  shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "chest", 150, "w6"), spot(0, 1, "wide", "chest", at="w8", az=-20),
+         prop("pile", "medium", "w19", az=10, h="chest")])
 # 11 the slime opens one eye; I froze
 b("The slime opened one eye. It stared right at me. I froze.", set=F1, look="ct_dark", place={"me": [-2, 5, 180]},
   turkeys=[SLIME(hide="w2"), SLIME("eye", show="w2", scale_keys=[[0, 1.0], ["w4", 1.1]])], frames=[PILE],
@@ -127,13 +127,13 @@ b("It yawned, and went back to sleep. The coin landed in my hand. Then the wall 
   fx=[dict(kind="aura", at="w6", **{"from": "me"}, color=GOLD, dur=0.7, size=0.8)],
   signs=[SIGN("FLOOR 1 COMPLETE", pos=[30, 2, 8.6], show="w15", color="#4ade80", size=0.8), SIGN("+$100", pos=[30, 2, 7.2], show="w20", color="#facc15", size=1.0)],
   life=[0, 0], sfx=[["boing", 0.2, 0.4], ["ding", "w6", 0.6], ["ding", "w14", 0.5], ["sparkle", "w20", 0.7]],
-  shots=[prop("pile", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w5"), sh("me", "wide", "chest", -60, "w10", follow=True),
-         prop("printer", "medium", "w15", az=-80, h="chest"), sh("me", "close", "chest", -90, "w21")])
+  shots=[prop("pile", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 180, "w5"), spot(14, 2, "wide", "chest", at="w10", az=0),
+         prop("printer", "medium", "w15", az=90, h="chest"), sh("me", "close", "chest", -110, "w21")])
 # 14 me: a hundred dollars for one coin
-b("A hundred dollars! For one coin!", set=F1, look="ct_dusk", place={"me": [26, 2, -90]}, turkeys=[SLIME()],
+b("A hundred dollars! For one coin!", set=F1, look="ct_dusk", place={"me": [26, 2, 90]}, turkeys=[SLIME()],
   do=[F("me", "joy", 0), dict(who="me", do="hold", item="ticket", at=0), dict(who="me", do="jump", at="w2"), dict(who="me", do="jump", at="w5")],
   signs=[SIGN("$100", over="me", show="w1", color="#4ade80", size=1.1)], life=[0, 0], sfx=[["sparkle", "w1", 0.6]],
-  shots=[sh("me", "close", "chest", -90, 0), sh("me", "medium", "ground", -70, "w3")])
+  shots=[sh("me", "close", "chest", 90, 0), sh("me", "medium", "ground", 70, "w3")])
 # 15 the door to floor two opens; someone calls my name
 b("Then the door to floor two opened by itself. And from upstairs, someone was calling my name. Who is waiting on floor two? Comment below.",
   set=F1O, look="ct_dark", place={"me": [0, -1, 180]}, turkeys=[SLIME()], frames=[DOOR2],

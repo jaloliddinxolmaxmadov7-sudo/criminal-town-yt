@@ -436,13 +436,14 @@
      "on": "me"
     },
     {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
      "size": "wide",
      "height": "chest",
-     "az": 165,
      "at": "w3",
-     "world_az": true,
-     "follow": true,
-     "on": "me"
+     "az": 0
     }
    ]
   },
@@ -754,16 +755,29 @@
      0.5
     ]
    ],
+   "frames": [
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      17
+     ],
+     "size": [
+      10,
+      1,
+      5
+     ]
+    }
+   ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": -26
-     },
+     "on": "prop:qsign",
      "size": "medium",
      "height": "chest",
      "at": 0,
-     "az": 0
+     "az": 0,
+     "world_az": true
     },
     {
      "size": "close",
@@ -906,13 +920,14 @@
      "on": "skye"
     },
     {
+     "on": {
+      "x": 1.5,
+      "y": 2
+     },
      "size": "wide",
      "height": "chest",
-     "az": 150,
      "at": "w4",
-     "world_az": true,
-     "follow": true,
-     "on": "skye"
+     "az": -30
     },
     {
      "size": "close",
@@ -1566,21 +1581,21 @@
      "on": "me"
     },
     {
-     "on": "fx:1",
+     "on": {
+      "x": 0,
+      "y": 1
+     },
      "size": "wide",
      "height": "chest",
-     "at": "w8+0.05",
-     "az": -25,
-     "follow": true,
-     "world_az": true
+     "at": "w8",
+     "az": -20
     },
     {
-     "on": "fx:2",
+     "on": "prop:pile",
      "size": "medium",
      "height": "chest",
-     "at": "w19+0.05",
-     "az": 20,
-     "follow": true,
+     "at": "w19",
+     "az": 10,
      "world_az": true
     }
    ]
@@ -2101,26 +2116,27 @@
      "on": "me"
     },
     {
+     "on": {
+      "x": 14,
+      "y": 2
+     },
      "size": "wide",
      "height": "chest",
-     "az": -60,
      "at": "w10",
-     "world_az": true,
-     "follow": true,
-     "on": "me"
+     "az": 0
     },
     {
      "on": "prop:printer",
      "size": "medium",
      "height": "chest",
      "at": "w15",
-     "az": -80,
+     "az": 90,
      "world_az": true
     },
     {
      "size": "close",
      "height": "chest",
-     "az": -90,
+     "az": -110,
      "at": "w21",
      "world_az": true,
      "on": "me"
@@ -2135,7 +2151,7 @@
     "me": [
      26,
      2,
-     -90
+     90
     ]
    },
    "turkeys": [
@@ -2237,7 +2253,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": -90,
+     "az": 90,
      "at": 0,
      "world_az": true,
      "on": "me"
@@ -2245,7 +2261,7 @@
     {
      "size": "medium",
      "height": "ground",
-     "az": -70,
+     "az": 70,
      "at": "w3",
      "world_az": true,
      "on": "me"
