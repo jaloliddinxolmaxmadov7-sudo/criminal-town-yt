@@ -1,0 +1,2113 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "skye": "skye"
+ },
+ "beats": [
+  {
+   "text": "Floor three looked like a bank. Stacks of cash up to the ceiling. And in the middle, a giant safe. Breathing. Skye was locked inside it. I could hear her knocking.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     12,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w14"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w22"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 3",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "KNOCK",
+     "show": "w26",
+     "size": 0.6,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -7.5,
+      9
+     ],
+     "hide": "w29"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ],
+    [
+     "boing",
+     "w14",
+     0.4
+    ],
+    [
+     "thud",
+     "w26",
+     0.6
+    ],
+    [
+     "thud",
+     "w27",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 20
+    },
+    {
+     "on": {
+      "x": -20,
+      "y": -2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w12",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w18",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w24",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w26",
+      "w29"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Get me out! It eats money! And anyone who touches it!",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HELP!",
+     "show": 0,
+     "size": 0.8,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -7.5,
+      9.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.6
+    ],
+    [
+     "thud",
+     0.5,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "handheld": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Floor three. Feed the vault, and it opens. One thousand dollars.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      15.5
+     ],
+     "size": [
+      16,
+      1,
+      7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -20,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 3",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "FEED THE VAULT",
+     "show": "w2",
+     "size": 0.9,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -28.6,
+      17.6
+     ]
+    },
+    {
+     "text": "$1000",
+     "show": "w8",
+     "size": 1.1,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -28.6,
+      19.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ],
+    [
+     "ding",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:qsign",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I had exactly six hundred dollars. Everything I won on floors one and two. The safe opened its door like a mouth. Teeth made of coins.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "hide": "w15"
+    },
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "show": "w15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w16"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$600",
+     "show": "w3",
+     "size": 1.0,
+     "color": "#4ade80",
+     "over": "me",
+     "hide": "w14"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "rise",
+     "w15",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w22",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Six hundred. That's all I've got.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     1,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "It ate it in one bite. And it wanted more. The dial on its face spun like an angry eye.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     1,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "hide": "w2"
+    },
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "show": "w2",
+     "hide": "w9",
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       -14
+      ],
+      [
+       "w3",
+       4
+      ]
+     ]
+    },
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "show": "w9"
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0,
+     "until": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2,
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": "me",
+     "to": [
+      0,
+      -9
+     ],
+     "z_to": 5,
+     "color": "#5fb36a",
+     "dur": 0.5,
+     "size": 0.7,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "MORE",
+     "show": "w8",
+     "size": 1.0,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -7.5,
+      12
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ],
+    [
+     "boing",
+     "w3",
+     0.4
+    ],
+    [
+     "rise",
+     "w12",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0.3,
+      0.8
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "close",
+     "height": "chest",
+     "at": "w12",
+     "az": 0,
+     "world_az": true,
+     "dutch": true
+    }
+   ]
+  },
+  {
+   "text": "So I gave it something better than money. A mirror shard from floor two. The safe saw its own face. And for the first time in a hundred years, it saw how hungry it was.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "hide": "w18"
+    },
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ],
+     "show": "w18"
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w7",
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w18"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w7",
+     "from": "me",
+     "color": "#9ad8ff",
+     "dur": 2.4,
+     "size": 0.8
+    },
+    {
+     "kind": "aura",
+     "at": "w15",
+     "from": [
+      0,
+      -9
+     ],
+     "z": 7,
+     "color": "#9ad8ff",
+     "dur": 1.4,
+     "size": 1.6,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ],
+    [
+     "rise",
+     "w15",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w15",
+     "az": 0,
+     "world_az": true,
+     "orbit": -12
+    },
+    {
+     "on": "prop:safef",
+     "size": "close",
+     "height": "chest",
+     "at": "w26",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "It cried. Coins poured out of its mouth like tears. And Skye tumbled out with them.",
+   "set": "ct_tower_f3",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     3,
+     180
+    ],
+    "skye": [
+     1.5,
+     -5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_cry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:cry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.5,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -9,
+      5.0
+     ],
+     "size": [
+      12,
+      4,
+      13
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "skye",
+     "do": "fall",
+     "at": "w10"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w3",
+     "from": [
+      0,
+      -8
+     ],
+     "z": 4,
+     "to": [
+      -3,
+      -2
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.8,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": [
+      0,
+      -8
+     ],
+     "z": 4,
+     "to": [
+      3,
+      -2
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.8,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      0,
+      -8
+     ],
+     "z": 4,
+     "to": [
+      0,
+      -1
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.8,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": "skye",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ],
+    [
+     "boing",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -3
+     },
+     "size": "medium",
+     "height": "ground",
+     "at": "w3",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "at": "w11",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "You spent all your money... on me?",
+   "set": "ct_tower_f3",
+   "look": "ct_dusk",
+   "place": {
+    "skye": [
+     1.8,
+     0,
+     90
+    ],
+    "me": [
+     -1.8,
+     0,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_cry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:cry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Money comes back. Friends don't.",
+   "set": "ct_tower_f3",
+   "look": "ct_dusk",
+   "place": {
+    "skye": [
+     1.8,
+     0,
+     90
+    ],
+    "me": [
+     -1.8,
+     0,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "safe_cry",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "safemonster:cry",
+     "scale": 2.2,
+     "z": 2.5,
+     "hover": 0.2,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.0,
+       1.04
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       3.0,
+       1.04
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       5.0,
+       1.04
+      ],
+      [
+       6.0,
+       1.0
+      ],
+      [
+       7.0,
+       1.04
+      ],
+      [
+       8.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": "skye",
+     "at": 0,
+     "face": "smug",
+     "listen_face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The wall printed a paper. Floor three complete. One thousand dollars. For both of us.",
+   "set": "ct_tower_f3_open",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.8,
+     2,
+     180
+    ],
+    "skye": [
+     2.8,
+     2.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      15.5
+     ],
+     "size": [
+      16,
+      1,
+      7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "ticket",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w10",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 3 COMPLETE",
+     "show": "w4",
+     "size": 1.0,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -28.6,
+      18
+     ]
+    },
+    {
+     "text": "$1000",
+     "show": "w8",
+     "size": 1.0,
+     "color": "#facc15",
+     "over": "me"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:qsign",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w7",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w11",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "But under the numbers, someone had written: Floor four is mine. Come alone. Signed with a little red crown. Who is waiting on floor four? Comment below.",
+   "set": "ct_tower_f3_open",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.2,
+     2,
+     180
+    ],
+    "skye": [
+     2.2,
+     2.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w17"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 4 IS MINE",
+     "show": "w7",
+     "size": 0.6,
+     "color": "#ef4444",
+     "over": "me"
+    },
+    {
+     "text": "COME ALONE",
+     "show": "w12",
+     "size": 0.55,
+     "color": "#ef4444",
+     "pos": [
+      -1.2,
+      2,
+      6.6
+     ]
+    },
+    {
+     "text": "RED CROWN",
+     "show": "w14",
+     "size": 0.5,
+     "color": "#ef4444",
+     "pos": [
+      -1.2,
+      2,
+      7.6
+     ]
+    },
+    {
+     "text": "?",
+     "pos": [
+      2.2,
+      2.5,
+      7
+     ],
+     "show": "w19",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w14",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w14",
+     "world_az": true,
+     "az": 0,
+     "orbit": 14
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w20",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  }
+ ]
+}

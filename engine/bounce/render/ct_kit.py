@@ -1650,7 +1650,27 @@ def tower_floor(rng, lk, door_open=False, guard_pile=True, floor=1):
         for y in (-20, 10):
             _cyl(B, x, y, 0, 1.0, 22, gold, 14)
             B.box((x, y + 3, 18), (1.2, 1.2, 1.6), emit_mat("mt_lamp", "#fff0c0", 4.0))
-    if floor == 2:                                        # FLOOR 2: hall of mirrors + a mountain of crystals
+    if floor == 3:                                        # FLOOR 3: a living bank vault - cash stacks, steel walls
+        steel = tmat("mt_steel", "concrete2", 4, "#7a828c", 0.5)
+        cash = mat("mt_cash", "#5fb36a", 0.7)
+        band = emit_mat("mt_band", "#ffd257", 0.6)
+        for x in (-31.0, 31.0):
+            B.box((x, -4, 11), (0.4, 54, 22), steel)
+        B.box((0, -29.6, 11), (64, 0.4, 22), steel)
+        for (cx, cy, w, d, h) in ((-22, -20, 6, 5, 9), (22, -20, 6, 5, 11), (-24, -4, 5, 6, 7), (24, -4, 5, 6, 8),
+                                  (-20, 10, 4, 5, 5), (20, 10, 4, 5, 6), (-12, -24, 5, 4, 13), (12, -24, 5, 4, 12)):
+            for z in range(int(h)):                                       # stacks of cash bricks
+                for i in range(int(w // 1.2)):
+                    for j in range(int(d // 1.6)):
+                        if rng.random() < 0.92:
+                            x0 = cx - w / 2 + 0.6 + i * 1.2
+                            y0 = cy - d / 2 + 0.8 + j * 1.6
+                            B.box((x0, y0, z * 0.62 + 0.31), (1.1, 1.5, 0.58), cash)
+                            B.box((x0, y0, z * 0.62 + 0.31), (0.25, 1.52, 0.6), band)
+        coin_heap(B, m, rng, 0, -12, 7, 2.5, n=200)                      # the vault sits on a heap of coins
+        for _ in range(80):
+            B.box((rng.uniform(-16, 16), rng.uniform(-6, 14), 0.05), (1.1, 1.5, 0.08), cash, yaw=rng.uniform(0, 180))
+    elif floor == 2:                                        # FLOOR 2: hall of mirrors + a mountain of crystals
         mirror = emit_mat("mt_mirror", "#bfe6ff", 0.6)
         frame = emit_mat("mt_mframe", "#c0c8ff", 1.2)
         for x in (-28, -20, 20, 28):
@@ -1675,9 +1695,9 @@ def tower_floor(rng, lk, door_open=False, guard_pile=True, floor=1):
         coin_heap(B, m, rng, 0, -12, 9, 5.5, n=420)
     else:
         coin_heap(B, m, rng, 0, -12, 9, 5.0, n=380)
-    for (x, y, r, h) in (() if floor == 2 else ((-18, -18, 3, 1.4), (17, -17, 3.4, 1.6), (-20, 6, 2.2, 1.0), (20, 7, 2.4, 1.1))):
+    for (x, y, r, h) in (() if floor in (2, 3) else ((-18, -18, 3, 1.4), (17, -17, 3.4, 1.6), (-20, 6, 2.2, 1.0), (20, 7, 2.4, 1.1))):
         coin_heap(B, m, rng, x, y, r, h, n=int(r * r * 8))
-    for _ in range(0 if floor == 2 else 90):
+    for _ in range(0 if floor in (2, 3) else 90):
         B.cone((rng.uniform(-16, 16), rng.uniform(-4, 14), 0.02), 0.26, 0.26, 0.06, m["coin"], sides=10)
     # red carpet from the entrance to the pile
     B.box((0, 8, 0.03), (4, 26, 0.06), mat("mt_carpet", "#8a1a24", 0.8))

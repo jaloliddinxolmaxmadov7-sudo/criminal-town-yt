@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("shadowking", "sandgolem", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "heli", "bubbles")
+STYLES = ("shadowking", "sandgolem", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "safemonster", "heli", "bubbles")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -292,6 +292,49 @@ def bigslime(k, mood="sleep"):
         k.box((0.6, 0.08, 0.08), (0, ey, 1.08), "#0e3a22", bevel=0.03)
         if mood == "sleep":
             k.sphere(0.22, (0.45, ey + 0.1, 1.05), "#bfffe0", rough=0.05, emit=0.6)              # drool bubble
+
+
+def safemonster(k, mood="angry"):
+    """THE MONEY TOWER floor-3 guardian (2026-12-14): a living bank vault - a huge steel safe on stubby legs with
+    a combination dial for a nose, two glowing eyes, rivets, gold trim and a mouth of coin teeth. ~4.4 wide, 5 tall
+    at scale 1. mood: "angry" (red eyes, jaw shut), "open" (jaw dropped, dark mouth full of coin teeth),
+    "cry" (blue eyes, big tears, coins pouring out of the open mouth). Faces +y."""
+    steel, dark, trim, coin = "#5e6670", "#2c3138", "#d9a62a", "#ffd257"
+    for sx in (-1, 1):                                                       # stubby legs
+        k.box((1.0, 1.2, 0.9), (sx * 1.4, 0, 0.45), dark, bevel=0.2)
+    k.box((4.4, 3.6, 4.0), (0, 0, 2.9), steel, rough=0.3, bevel=0.35)        # body
+    k.box((4.5, 3.7, 0.25), (0, 0, 4.85), trim, rough=0.25, emit=0.3, bevel=0.08)
+    k.box((4.5, 3.7, 0.25), (0, 0, 0.95), trim, rough=0.25, emit=0.3, bevel=0.08)
+    for x in (-1.9, 1.9):
+        for z in (1.4, 2.4, 3.4, 4.4):
+            k.sphere(0.1, (x, 1.82, z), trim, emit=0.4)                       # rivets
+    eye_col = {"angry": "#ff3344", "open": "#ff3344", "cry": "#7dd3fc"}[mood]
+    for sx in (-1, 1):
+        k.cyl(0.42, 0.12, (sx * 1.0, 1.82, 4.1), dark, rot=(90, 0, 0))
+        k.sphere(0.3, (sx * 1.0, 1.9, 4.1), eye_col, scale=(1, 0.4, 1), emit=6.0)
+        if mood in ("angry", "open"):
+            k.box((0.9, 0.12, 0.2), (sx * 1.0, 1.9, 4.6), dark, rot=(0, sx * 20, 0), bevel=0.03)
+        else:
+            k.box((0.9, 0.12, 0.2), (sx * 1.0, 1.9, 4.6), dark, rot=(0, sx * -18, 0), bevel=0.03)
+            for j, (dz, r) in enumerate(((-0.55, 0.18), (-1.2, 0.24), (-2.1, 0.3))):
+                k.sphere(r, (sx * 1.05, 1.95, 4.1 + dz), "#60d5ff", scale=(0.8, 0.8, 1.3), rough=0.1, emit=2.2)
+    k.torus(0.55, 0.08, (0, 1.86, 3.1), trim, rot=(90, 0, 0), emit=0.6)       # the dial (nose)
+    k.cyl(0.45, 0.15, (0, 1.85, 3.1), "#c0c6cc", rot=(90, 0, 0), rough=0.2)
+    for a in range(8):
+        k.box((0.05, 0.05, 0.22), (0.3 * math.cos(a * 0.785), 1.95, 3.1 + 0.3 * math.sin(a * 0.785)), dark, rot=(0, -a * 45, 0), bevel=0.0)
+    if mood == "angry":
+        k.box((3.0, 0.15, 0.6), (0, 1.85, 1.9), dark, bevel=0.05)             # shut jaw seam
+        for x in (-1.2, -0.6, 0.0, 0.6, 1.2):
+            k.cone(0.16, 0.4, (x, 1.95, 2.05), coin, rot=(180, 0, 0), emit=0.8)
+    else:
+        k.box((3.2, 1.0, 1.4), (0, 1.5, 1.75), "#0a0a10", bevel=0.1)          # open mouth
+        for x in (-1.3, -0.65, 0.0, 0.65, 1.3):
+            k.cone(0.2, 0.5, (x, 1.98, 2.4), coin, rot=(180, 0, 0), emit=0.9)  # upper coin teeth
+            k.cone(0.2, 0.45, (x + 0.3, 1.98, 1.1), coin, emit=0.9)             # lower coin teeth
+        k.box((3.4, 1.6, 0.3), (0, 2.3, 1.0), steel, rot=(-25, 0, 0), bevel=0.1)   # dropped jaw plate
+        if mood == "cry":
+            for j in range(10):                                                # coins pouring out
+                k.cyl(0.22, 0.06, (-0.9 + 0.2 * j, 2.6 + 0.25 * (j % 3), 1.4 - 0.12 * j), coin, rot=(70, j * 20, 0), emit=1.0)
 
 
 def heli(k, tank=False):
@@ -649,6 +692,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         dragon(k, mood=arg or "angry")
     elif style == "bigslime":
         bigslime(k, mood=arg or "sleep")
+    elif style == "safemonster":
+        safemonster(k, mood=arg or "angry")
     elif style == "golddragon":
         dragon(k, mood=arg or "angry", gold=True)
     elif style == "heli":
