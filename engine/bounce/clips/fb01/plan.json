@@ -1,0 +1,3273 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "banker": "mayor",
+  "kai": "kai",
+  "mia": "mia",
+  "theo": "theo",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In this town, the bank pays you to feed its monster. One hundred dollars a bag.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "kai": [
+     -4,
+     2,
+     180
+    ],
+    "mia": [
+     4,
+     3,
+     180
+    ],
+    "theo": [
+     -9,
+     6,
+     120
+    ],
+    "me": [
+     1,
+     8,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      -8,
+      1.5
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANK OF NIGHT",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    },
+    {
+     "text": "FEED THE MONSTER",
+     "show": "w4",
+     "size": 0.8,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -16.4,
+      8.8
+     ]
+    },
+    {
+     "text": "$100 / BAG",
+     "show": "w9",
+     "size": 0.9,
+     "color": "#facc15",
+     "pos": [
+      0,
+      -16.4,
+      7.3
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ],
+    [
+     "ding",
+     "w9",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -6
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w11",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I was broke. So I signed up.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     6,
+     180
+    ],
+    "banker": [
+     2,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      0
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANK OF NIGHT",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w3",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Feed it gold. Only gold. And never... look it in the eye.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "banker": [
+     1.8,
+     0,
+     90
+    ],
+    "me": [
+     -1.8,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "banker",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "smug",
+     "listen_face": "worried"
+    },
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "angry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANK OF NIGHT",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      -1.2,
+      0.6,
+      0.75
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "banker"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -50,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 25,
+     "at": "w6",
+     "world_az": true,
+     "on": "banker"
+    }
+   ]
+  },
+  {
+   "text": "The vault was under the bank. A mountain of coins up to the ceiling. And in front of it, sleeping, a slime as big as a house.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     9,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    },
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      2.2,
+      5.5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      3.1,
+      5.5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      4.0,
+      5.5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      2.2,
+      6.4,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      3.1,
+      6.4,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      4.0,
+      6.4,
+      0.75
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      6
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w16"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.6
+    ],
+    [
+     "boing",
+     "w16",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -6
+    },
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 0,
+     "world_az": true,
+     "orbit": 12
+    },
+    {
+     "on": "prop:sl",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w20",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I fed it one bag. Then two. Then ten. Every bag came back empty, and the slime got bigger.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      2.2,
+      5.5,
+      0.75
+     ],
+     "hide": "w0+0.4"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      3.1,
+      5.5,
+      0.75
+     ],
+     "hide": "w3"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      4.0,
+      5.5,
+      0.75
+     ],
+     "hide": "w5"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      2.2,
+      6.4,
+      0.75
+     ],
+     "hide": "w5+0.4"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      3.1,
+      6.4,
+      0.75
+     ],
+     "hide": "w6"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      4.0,
+      6.4,
+      0.75
+     ],
+     "hide": "w6+0.4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w3",
+       1.06
+      ],
+      [
+       "w6",
+       1.12
+      ],
+      [
+       "w10",
+       1.2
+      ],
+      [
+       "w14",
+       1.3
+      ],
+      [
+       "w16",
+       1.3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w0+0.3",
+     "from": "me",
+     "to": [
+      0,
+      -7
+     ],
+     "z_to": 4,
+     "color": "#ffcf6a",
+     "dur": 0.45,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w3",
+     "from": "me",
+     "to": [
+      0,
+      -7
+     ],
+     "z_to": 4,
+     "color": "#ffcf6a",
+     "dur": 0.45,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": "me",
+     "to": [
+      0,
+      -7
+     ],
+     "z_to": 4,
+     "color": "#ffcf6a",
+     "dur": 0.45,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": "me",
+     "to": [
+      0,
+      -7
+     ],
+     "z_to": 4,
+     "color": "#ffcf6a",
+     "dur": 0.45,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "$100",
+     "show": "w1",
+     "size": 0.8,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      5,
+      8.6
+     ],
+     "hide": "w3"
+    },
+    {
+     "text": "$1000",
+     "show": "w6",
+     "size": 0.9,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      5,
+      8.6
+     ],
+     "hide": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w0+0.4",
+     0.5
+    ],
+    [
+     "thud",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w5",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.5
+    ],
+    [
+     "rise",
+     "w12",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:sl",
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then I did the one thing I shouldn't. I looked it in the eye.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_sleep",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:sleep",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "hide": "w8"
+    },
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "show": "w8"
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -15,
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.6
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:sl",
+     "size": "close",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "It wasn't a monster's eye. It was crying.",
+   "set": "ct_goldvault",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": "w5"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      -1.5,
+      -5
+     ],
+     "z": 7.5,
+     "to": [
+      -1.8,
+      -4
+     ],
+     "z_to": 0.4,
+     "color": "#9ad8ff",
+     "dur": 0.9,
+     "size": 0.35,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": [
+      1.5,
+      -5
+     ],
+     "z": 7.5,
+     "to": [
+      1.8,
+      -4
+     ],
+     "z_to": 0.4,
+     "color": "#9ad8ff",
+     "dur": 0.9,
+     "size": 0.35,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:sl",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "And inside its body, I saw the coins. Every one had a name on it. Grandma Rosa. Theo. Mia. My mom.",
+   "set": "ct_goldvault",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w14"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": "w19"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ROSA",
+     "show": "w14",
+     "size": 0.6,
+     "color": "#ffcf6a",
+     "pos": [
+      -2.5,
+      -4,
+      6
+     ]
+    },
+    {
+     "text": "THEO",
+     "show": "w16",
+     "size": 0.6,
+     "color": "#ffcf6a",
+     "pos": [
+      2.5,
+      -4,
+      7
+     ]
+    },
+    {
+     "text": "MIA",
+     "show": "w17",
+     "size": 0.6,
+     "color": "#ffcf6a",
+     "pos": [
+      -1,
+      -4,
+      8.5
+     ]
+    },
+    {
+     "text": "MOM",
+     "show": "w19",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      1.2,
+      -4,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w14",
+     0.4
+    ],
+    [
+     "sparkle",
+     "w16",
+     0.4
+    ],
+    [
+     "sparkle",
+     "w17",
+     0.4
+    ],
+    [
+     "thud",
+     "w19",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:sl",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "orbit": 10
+    },
+    {
+     "on": "prop:sl",
+     "size": "close",
+     "height": "chest",
+     "at": "w4",
+     "az": -25,
+     "world_az": true
+    },
+    {
+     "on": "prop:sl",
+     "size": "close",
+     "height": "chest",
+     "at": "w9",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "on": "prop:sl",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w19",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "This isn't the bank's gold. It's ours.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w4",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Behind me, the vault door slammed. The banker laughed. Feed it, or be the food.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ],
+    "banker": [
+     0,
+     12,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "banker",
+     "do": "hide",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FEED IT OR BE THE FOOD",
+     "show": "w10",
+     "size": 0.7,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      9,
+      9
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     1.0
+    ],
+    [
+     "boing",
+     "w6",
+     0.4
+    ],
+    [
+     "thud",
+     "w9",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "shake": [
+      0.2,
+      0.7
+     ],
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w5",
+     "world_az": true,
+     "on": "banker"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The slime woke up angry. It rolled toward me like a wave.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "hide": "w2"
+    },
+    {
+     "id": "slime_angry",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:angry",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "show": "w2",
+     "y_keys": [
+      [
+       0,
+       -7
+      ],
+      [
+       "w6",
+       -7
+      ],
+      [
+       "w11",
+       -3.5
+      ]
+     ],
+     "hover": 0.4
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2.5,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.8
+    ],
+    [
+     "thud",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:sl",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "world_az": true,
+     "az": 0,
+     "shake": [
+      "w6",
+      "w11"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I'm not feeding you. I'm getting you out!",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_angry",
+     "at": [
+      0,
+      -3.5,
+      0
+     ],
+     "style": "bigslime:angry",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "me",
+     "color": "#ff3b2f",
+     "dur": 1.4,
+     "size": 1.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I put my hand on the vault wall, and the magic burned out of my palm. The wall cracked open, all the way to the sky.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     3,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "sl",
+     "pos": [
+      0,
+      -7,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "slime_angry",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:angry",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "hide": "w14"
+    },
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 4.0,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ],
+     "show": "w14"
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w16"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "me",
+     "color": "#ff3b2f",
+     "dur": 2.0,
+     "size": 1.2
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": "me",
+     "to": [
+      6,
+      -24
+     ],
+     "z_to": 16,
+     "color": "#ff3b2f",
+     "dur": 0.8,
+     "size": 1.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      6,
+      -24
+     ],
+     "z": 16,
+     "to": [
+      4,
+      -28
+     ],
+     "z_to": 45,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 1.8
+    },
+    {
+     "kind": "aura",
+     "at": "w14",
+     "from": [
+      5,
+      -26
+     ],
+     "z": 22,
+     "color": "#ffffff",
+     "dur": 1.2,
+     "size": 3.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.8
+    ],
+    [
+     "thud",
+     "w12",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w16",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w6",
+     "world_az": true,
+     "fx": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w11",
+     "world_az": true,
+     "az": 0,
+     "tilt": -8,
+     "shake": [
+      "w12",
+      "w15"
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w16",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The slime bounced out into the street. And it sneezed.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -3,
+     5,
+     160
+    ],
+    "kai": [
+     5,
+     4,
+     -150
+    ],
+    "mia": [
+     9.5,
+     7,
+     -140
+    ],
+    "grandma": [
+     -8,
+     6,
+     150
+    ],
+    "theo": [
+     2,
+     8,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w6",
+       1.0
+      ],
+      [
+       "w7",
+       1.25
+      ],
+      [
+       "w8",
+       0.95
+      ],
+      [
+       "w10",
+       1.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       9
+      ],
+      [
+       "w2",
+       4.6
+      ],
+      [
+       "w3",
+       7
+      ],
+      [
+       "w4",
+       4.6
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "sl2",
+     "pos": [
+      0,
+      -8,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANK OF NIGHT",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.7
+    ],
+    [
+     "boing",
+     "w4",
+     0.6
+    ],
+    [
+     "thud",
+     "w7",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:sl2",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -8
+    },
+    {
+     "on": "prop:sl2",
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": 10,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Every stolen coin rained down on the town. Right into the hands of its owners.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -3,
+     5,
+     160
+    ],
+    "kai": [
+     5,
+     4,
+     -150
+    ],
+    "mia": [
+     9.5,
+     7,
+     -140
+    ],
+    "grandma": [
+     -8,
+     6,
+     150
+    ],
+    "theo": [
+     2,
+     8,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "sl2",
+     "pos": [
+      0,
+      -8,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -5,
+      3,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -1,
+      7,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      3,
+      2,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6,
+      8,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      9,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      1,
+      4,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      9,
+      3,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -3,
+      1,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      10,
+      0.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w10"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      -8,
+      6
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.6,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      5,
+      4
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.0,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      8,
+      6
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.4,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      2,
+      8
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.8,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      -3,
+      5
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 2.2,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      -5,
+      3
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 2.6,
+     "from": [
+      0,
+      -8
+     ],
+     "z": 9,
+     "to": [
+      6,
+      8
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "+$$$",
+     "show": "w3",
+     "size": 0.8,
+     "color": "#4ade80",
+     "over": "grandma"
+    },
+    {
+     "text": "+$$$",
+     "show": "w9",
+     "size": 0.8,
+     "color": "#4ade80",
+     "over": "mia"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.9
+    ],
+    [
+     "ding",
+     "w3",
+     0.6
+    ],
+    [
+     "ding",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": "w3",
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -140,
+     "at": "w9",
+     "world_az": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "The bank still paid me one hundred dollars. I spent it on a bag of candy. For the slime.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     0,
+     -1,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "slime_eye",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "style": "bigslime:eye",
+     "scale": 3.2,
+     "z": 4.6,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       1.2,
+       1.05
+      ],
+      [
+       2.4,
+       1.0
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       4.8,
+       1.0
+      ],
+      [
+       6.0,
+       1.05
+      ],
+      [
+       7.2,
+       1.0
+      ],
+      [
+       8.4,
+       1.05
+      ],
+      [
+       9.6,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "sl2",
+     "pos": [
+      0,
+      -8,
+      5
+     ],
+     "size": [
+      14,
+      12,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0,
+     "until": "w12"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w12",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w13",
+     "from": "me",
+     "to": [
+      0,
+      -8
+     ],
+     "z_to": 5,
+     "color": "#ff7ad9",
+     "dur": 0.6,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "sparkle",
+     "at": "w14",
+     "from": [
+      0,
+      -8
+     ],
+     "z": 7,
+     "color": "#ff7ad9",
+     "dur": 1.2,
+     "size": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "$100",
+     "show": "w2",
+     "size": 0.8,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -1,
+      8.6
+     ],
+     "hide": "w7"
+    },
+    {
+     "text": "CANDY",
+     "show": "w9",
+     "size": 0.8,
+     "color": "#ff7ad9",
+     "pos": [
+      0,
+      -1,
+      8.6
+     ],
+     "hide": "w13"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w14",
+     0.8
+    ],
+    [
+     "boing",
+     "w15",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 150,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:sl2",
+     "size": "medium",
+     "height": "chest",
+     "at": "w13",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But that night, the bank put up a new sign. Feeders wanted. Bigger bags. Who is the bank feeding now? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     4,
+     180
+    ],
+    "banker": [
+     3,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w11",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANK OF NIGHT",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    },
+    {
+     "text": "FEEDERS WANTED",
+     "show": "w8",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      -16.4,
+      8.8
+     ]
+    },
+    {
+     "text": "BIGGER BAGS",
+     "show": "w10",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      -16.4,
+      7.3
+     ]
+    },
+    {
+     "text": "?",
+     "pos": [
+      0,
+      4,
+      8
+     ],
+     "show": "w16",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.6
+    ],
+    [
+     "rise",
+     "w10",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w11",
+     "world_az": true,
+     "on": "banker"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w14",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  }
+ ]
+}
