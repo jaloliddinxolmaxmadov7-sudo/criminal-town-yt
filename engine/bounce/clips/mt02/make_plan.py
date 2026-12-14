@@ -19,7 +19,7 @@ SIGN = lambda text, over=None, pos=None, show=0, hide=None, color="#facc15", siz
 F2, F2O = "ct_tower_f2", "ct_tower_f2_open"
 RED, PURPLE, ICE = "#ff3b2f", "#9a5bff", "#9ad8ff"
 PILE = dict(name="pile", pos=[0, -12, 4], size=[16, 14, 8])
-QSIGN = dict(name="qsign", pos=[0, -28.6, 17], size=[10, 1, 5])
+QSIGN = dict(name="qsign", pos=[0, -28.6, 17], size=[18, 1, 8])
 DOOR3 = dict(name="door3", pos=[0, -28.5, 6], size=[9, 2, 12])
 FLOOR2 = SIGN("FLOOR 2", pos=[0, -28.6, 15], color="#ffd257", size=1.1)
 
@@ -42,7 +42,7 @@ b("My reflection stepped out of the mirror. Same hoodie. Same red shoes. Same fi
   fx=[dict(kind="aura", at=0, **{"from": "me2"}, color=PURPLE, dur=1.2, size=1.6, sfx="whoosh"),
       dict(kind="aura", at="w11", **{"from": "me2"}, color=RED, dur=1.4, size=1.3)],
   life=[0, 0], sfx=[["rise", 0, 0.6], ["whoosh", "w11", 0.6]],
-  shots=[sh("me2", "medium", "chest", -90, 0, follow=True), spot(-12, 6, "medium", "chest", at="w6", az=0), sh("me", "close", "chest", 90, "w9"), sh("me2", "close", "chest", -90, "w11")])
+  shots=[spot(-14, 6, "wide", "chest", az=0), spot(-12, 6, "medium", "chest", at="w6", az=0), sh("me", "close", "chest", 90, "w9"), sh("me2", "close", "chest", -90, "w11")])
 # 3 the reflection: I'm you, but I never stop, and I never lose
 b("I'm you. But I never stop. And I never lose.", set=F2, look="ct_dark", place={"me": [3, 6, 90], "me2": [-3, 6, -90]},
   do=[T("me2", "me", "redeyes", "terror"), P("me2", "hold_forward", 0, face="redeyes", keep=True)],
@@ -59,7 +59,7 @@ b("Every time I threw fire, it threw fire back. Every punch, the same punch. We 
       dict(kind="aura", at="w9", **{"from": [0, 6]}, z=2.5, color="#ffffff", dur=0.5, size=1.0),
       dict(kind="aura", at="w11", **{"from": [0, 6]}, z=2.5, color="#ffffff", dur=0.5, size=1.0)],
   life=[0, 0], sfx=[["whoosh", "w3", 0.8], ["whoosh", "w6", 0.8], ["thud", "w9", 0.8], ["thud", "w11", 0.8]],
-  shots=[sh("me", "close", "chest", 90, 0), dict(on="fx:0", size="wide", height="chest", at="w3+0.05", az=20, follow=True, world_az=True),
+  shots=[sh("me", "close", "chest", 90, 0), spot(0, 6, "wide", "chest", at="w3", az=0),
          dict(on="fx:1", size="wide", height="chest", at="w6+0.05", az=-20, follow=True, world_az=True), spot(0, 6, "medium", "chest", at="w9", az=0, shake=["w9", "w12"]),
          sh("me2", "close", "chest", -90, "w14"), sh("me", "close", "chest", 90, "w18"), sh("me2", "close", "chest", -90, "w23"), sh("me", "xclose", "chest", 90, "w27")])
 # 5 me: I'm scared

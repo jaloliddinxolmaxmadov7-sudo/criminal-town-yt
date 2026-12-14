@@ -175,9 +175,9 @@
       17
      ],
      "size": [
-      10,
+      18,
       1,
-      5
+      8
      ]
     }
    ],
@@ -363,13 +363,14 @@
    ],
    "shots": [
     {
-     "size": "medium",
+     "on": {
+      "x": -14,
+      "y": 6
+     },
+     "size": "wide",
      "height": "chest",
-     "az": -90,
      "at": 0,
-     "world_az": true,
-     "follow": true,
-     "on": "me2"
+     "az": 0
     },
     {
      "on": {
@@ -630,13 +631,14 @@
      "on": "me"
     },
     {
-     "on": "fx:0",
+     "on": {
+      "x": 0,
+      "y": 6
+     },
      "size": "wide",
      "height": "chest",
-     "at": "w3+0.05",
-     "az": 20,
-     "follow": true,
-     "world_az": true
+     "at": "w3",
+     "az": 0
     },
     {
      "on": "fx:1",
@@ -785,9 +787,9 @@
       17
      ],
      "size": [
-      10,
+      18,
       1,
-      5
+      8
      ]
     }
    ],
