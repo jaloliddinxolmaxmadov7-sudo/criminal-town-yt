@@ -115,7 +115,7 @@ b("Ren... we can buy the whole academy!", set=GV, look="ct_dusk", place={"me": [
   shots=[sh("me", "close", "chest", -130, 0), spot(0, 5, "medium", "chest", at="w4", az=0)])
 # 10 under the gold: a stone door with two names, Soul and Ren
 b("But under the gold, Ren found a stone door. Two names were carved on it, side by side. Soul. And Ren. Why is Ren's name on Soul's door? Comment below.",
-  set=GV, look="ct_dark", place={"ren": [4.2, -4, 30], "me": [-4.2, -3.5, -20]}, turkeys=[WINGS(flap=0.8, flap_amp=8)], frames=[DOOR],
+  set=GV, look="ct_dark", place={"ren": [3.2, -4, 30], "me": [-3.2, -3.5, -20]}, frames=[DOOR],
   props=[dict(prop="door_leaf", pos=[0, -9, 0], yaw=0)],
   do=[F("ren", "sus", 0), dict(who="ren", do="look", nod=25, at=0.2), F("ren", "shock", "w13"), F("me", "shock", "w15"), F("ren", "teary", "w22")],
   fx=[dict(kind="aura", at="w6", **{"from": [0, -8.6]}, z=2, color="#9ad0ff", dur=1.4, size=1.2)],

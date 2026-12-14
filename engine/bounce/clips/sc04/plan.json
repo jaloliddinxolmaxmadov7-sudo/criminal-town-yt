@@ -1747,29 +1747,16 @@
    "look": "ct_dark",
    "place": {
     "ren": [
-     4.2,
+     3.2,
      -4,
      30
     ],
     "me": [
-     -4.2,
+     -3.2,
      -3.5,
      -20
     ]
    },
-   "turkeys": [
-    {
-     "id": "wings",
-     "at": "ren",
-     "trail": "ren",
-     "style": "wings",
-     "scale": 1.0,
-     "show": "w0",
-     "flap": 0.8,
-     "flap_amp": 8,
-     "flap_base": 26
-    }
-   ],
    "frames": [
     {
      "name": "door",
