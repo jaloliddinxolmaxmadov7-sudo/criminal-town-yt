@@ -50,7 +50,7 @@ b("The footprints climbed the biggest pile, and stopped. Then the pile stood up.
       dict(who="me", do="look", nod=-35, at="w12")],
   fx=[dict(kind="aura", at="w8", **{"from": [0, -26]}, z=12, color=GOLD, dur=1.2, size=1.6, sfx="whoosh")],
   life=[0, 0], sfx=[["rise", "w8", 0.9], ["thud", "w12", 1.0]],
-  shots=[prop("mount", "medium", 0, az=0, h="chest", still=True), prop("kfr", "wide", "w8", az=0, h="ground", shake=["w8", "w13"]),
+  shots=[prop("mount", "medium", 0, az=0, h="chest", still=True), spot(0, 4, "wide", "ground", at="w8", az=0, shake=["w8", "w13"]),
          sh("ren", "close", "chest", 180, "w13"), prop("khead", "medium", "w19", az=0, h="ground", crash=True)])
 # 4 the Shadow King speaks
 b("Soul sealed me here for a thousand years. Now his heirs come to feed me.", set=GV, look="ct_dark",
@@ -58,7 +58,7 @@ b("Soul sealed me here for a thousand years. Now his heirs come to feed me.", se
   turkeys=[WINGS(flap=1.6, flap_amp=18), KING(pitch_keys=[[0, 0], ["w6", -8], ["w12", 6]])],
   do=[F("me", "terror", 0), F("ren", "terror", 0), dict(who="ren", do="look", nod=-35, at=0.2), F("ren", "teary", "w10")],
   life=[0, 0], sfx=[["thud", 0, 0.6]],
-  shots=[prop("khead", "medium", 0, az=0, h="ground", dutch=True), sh("me", "close", "chest", 180, "w5"), sh("ren", "close", "chest", 180, "w8"), prop("khead", "close", "w11", az=-10, h="ground")])
+  shots=[prop("khead", "medium", 0, az=0, h="ground", dutch=True), sh("me", "close", "chest", 180, "w5"), sh("ren", "close", "chest", 180, "w8"), prop("khead", "medium", "w11", az=-10, h="ground")])
 # 5 Ren's wings shake; heirs? did he mean Ren?
 b("Ren's wings started shaking. Heirs? Did he mean Ren?", set=GV, look="ct_dark", place={"me": [-2, 6, 160], "ren": [2, 6.5, 180]},
   turkeys=[WINGS(flap=4.0, flap_amp=10), KING()], frames=[KHEAD],
@@ -70,29 +70,43 @@ b("I'm not scared of you.", set=GV, look="ct_dark", place={"me": [-2, 6, 180], "
   turkeys=[WINGS(flap=3.0, flap_amp=14), KING()], frames=[KHEAD],
   do=[F("ren", "angry", 0), P("ren", "point", 0.2, face="angry"), F("me", "worried", 0)], life=[0, 0],
   shots=[sh("ren", "close", "chest", 180, 0)])
-# 7 I stood in front of him; fist; fire wall; Ren flies and strikes; together; the armor cracks; black smoke
-b("He was. I could see it. So I stood in front of him. The Shadow King swung his giant fist. I blocked it with a wall of fire. Ren flew up and hit him with red light from both hands. Together, again. Red and orange. The gold armor cracked, and the Shadow King melted into black smoke.",
-  set=GV, look="ct_dark", place={"me": [-2, 6, 180], "ren": [2, 6.5, 180]}, frames=[KHEAD, KFR, MOUNT],
-  turkeys=[WINGS(flap=2.2, flap_amp=22),
-           KING(hide="w54", pitch_keys=[[0, 0], ["w17", -22], ["w20", 4]], scale_keys=[["w48", 1.0], ["w53", 0.15]], z_keys=[["w48", KZ], ["w53", 10]])],
-  do=[F("me", "sus", 0), W("me", [0.5, 4], "w8"), F("me", "angry", "w12"), P("me", "hold_forward", "w21", face="furious", keep=True),
-      dict(who="ren", do="fly", to=[3, 0], height=7, at="w28", until="end", land=False), P("ren", "both_arms_up", "w33", face="redeyes", keep=True)],
-  fx=[dict(kind="aura", at="w21", **{"from": "me"}, color=ORANGE, dur=2.4, size=2.4, sfx="whoosh"),
-      dict(kind="fire", at="w22", **{"from": "me"}, to=[0, -8], z_to=8, color=ORANGE, dur=1.4, size=2.0, power=1.6, cast_pose="hold_forward"),
-      dict(kind="bolt", at="w33", **{"from": "ren"}, to=[0, KY + 3], z_to=24, color=RED, dur=1.6, size=1.0, power=1.6),
-      dict(kind="bolt", at="w40", **{"from": "me"}, to=[0, KY + 3], z_to=18, color=ORANGE, dur=1.6, size=1.0, power=1.6),
-      dict(kind="aura", at="w48", **{"from": [0, KY]}, z=18, color="#1a1020", dur=2.5, size=3.0, sfx="whoosh")],
-  life=[0, 0], sfx=[["thud", "w17", 1.0], ["whoosh", "w22", 0.8], ["rise", "w33", 0.8], ["thud", "w48", 1.0]],
-  shots=[sh("me", "close", "chest", 180, 0), spot(-0.5, 5, "medium", "chest", at="w8", az=0), prop("kfr", "wide", "w15", az=0, h="ground", shake=["w17", "w20"]),
-         dict(on="fx:1", size="wide", height="chest", at="w22+0.05", az=20, follow=True, world_az=True), spot(2, 3, "wide", "chest", at="w28", az=0),
-         dict(on="fx:2", size="wide", height="chest", at="w33+0.05", az=-20, follow=True, world_az=True), spot(0, 2, "wide", "chest", at="w40", az=0, orbit=-22),
-         prop("kfr", "wide", "w47", az=0, h="ground", shake=["w48", "w52"]), prop("mount", "medium", "w54", az=0, h="chest")])
+# 7a I stood in front of him; the fist; a wall of fire
+b("He was. I could see it. So I stood in front of him. The Shadow King swung his giant fist. I blocked it with a wall of fire.",
+  set=GV, look="ct_dark", place={"me": [-2, 6, 180], "ren": [2.4, 6.5, 180]}, frames=[KHEAD, KFR],
+  turkeys=[WINGS(flap=3.0, flap_amp=14), KING(pitch_keys=[[0, 0], ["w17", -22], ["w20", 4]])],
+  do=[F("me", "sus", 0), W("me", [0.3, 4], "w8"), F("me", "angry", "w12"), P("me", "hold_forward", "w21", face="furious", keep=True), F("ren", "terror", "w14")],
+  fx=[dict(kind="aura", at="w21", **{"from": "me"}, color=ORANGE, dur=1.6, size=2.2, sfx="whoosh"),
+      dict(kind="fire", at="w22", **{"from": "me"}, to=[0, -6], z_to=8, color=ORANGE, dur=1.4, size=2.0, power=1.6, cast_pose="hold_forward")],
+  life=[0, 0], sfx=[["thud", "w17", 1.0], ["whoosh", "w22", 0.8]],
+  shots=[sh("me", "close", "chest", 180, 0), spot(0, 5, "medium", "chest", at="w8", az=0), spot(0, 4, "wide", "ground", at="w13", az=0, shake=["w17", "w20"]),
+         dict(on="fx:1", size="wide", height="chest", at="w22+0.05", az=20, follow=True, world_az=True)])
+# 7b Ren flies up and hits him with red light; together, red and orange
+b("Ren flew up and hit him with red light from both hands. Together, again. Red and orange.",
+  set=GV, look="ct_dark", place={"me": [0.3, 4, 180], "ren": [2.4, 6.5, 180]}, frames=[KHEAD, KFR],
+  turkeys=[WINGS(flap=2.2, flap_amp=22), KING(pitch_keys=[[0, 0], ["w9", 10], ["w15", -6]])],
+  do=[P("me", "hold_forward", 0, face="furious", keep=True), dict(who="ren", do="fly", to=[3.5, 1], height=7, at=0.1, until="end", land=False),
+      P("ren", "both_arms_up", "w5", face="redeyes", keep=True)],
+  fx=[dict(kind="bolt", at="w5", **{"from": "ren"}, to=[0, KY + 3], z_to=24, color=RED, dur=1.6, size=1.0, power=1.6),
+      dict(kind="bolt", at="w12", **{"from": "me"}, to=[0, KY + 3], z_to=18, color=ORANGE, dur=1.6, size=1.0, power=1.6),
+      dict(kind="aura", at="w12", **{"from": "me"}, color=ORANGE, dur=1.6, size=1.6)],
+  life=[0, 0], sfx=[["rise", "w5", 0.8], ["whoosh", "w12", 0.8]],
+  shots=[spot(2, 3, "wide", "chest", az=0), dict(on="fx:0", size="wide", height="chest", at="w5+0.05", az=-20, follow=True, world_az=True),
+         spot(1, 2, "wide", "ground", at="w12", az=0, orbit=-22)])
+# 7c the armor cracks; the Shadow King melts into black smoke
+b("The gold armor cracked, and the Shadow King melted into black smoke.",
+  set=GV, look="ct_dark", place={"me": [0.3, 4, 180], "ren": [3.5, 3, 180]}, frames=[KHEAD, KFR, MOUNT],
+  turkeys=[WINGS(flap=1.6, flap_amp=16), KING(hide="w10", scale_keys=[["w5", 1.0], ["w10", 0.15]], z_keys=[["w5", KZ], ["w10", 10]])],
+  do=[P("me", "hold_forward", 0, face="furious", keep=True), F("me", "shock", "w8"), F("ren", "shock", "w8")],
+  fx=[dict(kind="aura", at="w2", **{"from": [0, KY]}, z=20, color=GOLD, dur=1.0, size=2.4),
+      dict(kind="aura", at="w6", **{"from": [0, KY]}, z=18, color="#1a1020", dur=2.0, size=3.0, sfx="whoosh")],
+  life=[0, 0], sfx=[["thud", "w2", 1.0], ["thud", "w6", 1.0]],
+  shots=[prop("khead", "medium", 0, az=0, h="ground", shake=[0.1, 0.8]), spot(0, 4, "wide", "ground", at="w5", az=0), sh("me", "close", "chest", 180, "w10")])
 # 8 coins rain down; we were rich
 b("The coins rained down on us like a storm. Thousands of them. We were rich.", set=GV, look="ct_dusk",
   place={"me": [-2.6, 5, 0], "ren": [2.8, 5.4, 0]}, turkeys=[WINGS(flap=1.0, flap_amp=10)],
   do=[P("me", "both_arms_up", 0.2, face="joy"), P("ren", "both_arms_up", 0.4, face="joy"), dict(who="me", do="jump", at="w11"), dict(who="ren", do="jump", at="w12")],
   fx=[dict(kind="bolt", at=0.1 * i, **{"from": [(-6 + 3 * i) % 9 - 4, -4 + (i % 3)]}, z=22, to=[(-5 + 2 * i) % 7 - 3, 4 + (i % 4)], z_to=0.3,
-           color=GOLD, dur=0.9, size=0.5, impact=False) for i in range(10)],
+           color=GOLD, dur=0.9, size=0.5, impact=False) for i in range(6)],
   signs=[SIGN("$$$", over="me", show="w12", color="#4ade80", size=1.0)], life=[0, 0], sfx=[["sparkle", 0, 0.8], ["sparkle", "w6", 0.8]],
   shots=[spot(0, 4, "wide", "chest", az=0, orbit=18), sh("me", "close", "chest", 0, "w6"), sh("ren", "close", "chest", 10, "w11")])
 # 9 me: we can buy the whole academy
@@ -101,7 +115,7 @@ b("Ren... we can buy the whole academy!", set=GV, look="ct_dusk", place={"me": [
   shots=[sh("me", "close", "chest", -130, 0), spot(0, 5, "medium", "chest", at="w4", az=0)])
 # 10 under the gold: a stone door with two names, Soul and Ren
 b("But under the gold, Ren found a stone door. Two names were carved on it, side by side. Soul. And Ren. Why is Ren's name on Soul's door? Comment below.",
-  set=GV, look="ct_dark", place={"ren": [2.4, -4.5, 30], "me": [-2.6, -3.5, 200]}, turkeys=[WINGS(flap=0.8, flap_amp=8)], frames=[DOOR],
+  set=GV, look="ct_dark", place={"ren": [4.2, -4, 30], "me": [-4.2, -3.5, -20]}, turkeys=[WINGS(flap=0.8, flap_amp=8)], frames=[DOOR],
   props=[dict(prop="door_leaf", pos=[0, -9, 0], yaw=0)],
   do=[F("ren", "sus", 0), dict(who="ren", do="look", nod=25, at=0.2), F("ren", "shock", "w13"), F("me", "shock", "w15"), F("ren", "teary", "w22")],
   fx=[dict(kind="aura", at="w6", **{"from": [0, -8.6]}, z=2, color="#9ad0ff", dur=1.4, size=1.2)],

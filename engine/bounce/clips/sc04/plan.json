@@ -450,12 +450,14 @@
      "still": true
     },
     {
-     "on": "prop:kfr",
+     "on": {
+      "x": 0,
+      "y": 4
+     },
      "size": "wide",
      "height": "ground",
      "at": "w8",
      "az": 0,
-     "world_az": true,
      "shake": [
       "w8",
       "w13"
@@ -629,7 +631,7 @@
     },
     {
      "on": "prop:khead",
-     "size": "close",
+     "size": "medium",
      "height": "ground",
      "at": "w11",
      "az": -10,
@@ -839,7 +841,7 @@
    ]
   },
   {
-   "text": "He was. I could see it. So I stood in front of him. The Shadow King swung his giant fist. I blocked it with a wall of fire. Ren flew up and hit him with red light from both hands. Together, again. Red and orange. The gold armor cracked, and the Shadow King melted into black smoke.",
+   "text": "He was. I could see it. So I stood in front of him. The Shadow King swung his giant fist. I blocked it with a wall of fire.",
    "set": "ct_goldvault_free",
    "look": "ct_dark",
    "place": {
@@ -849,8 +851,416 @@
      180
     ],
     "ren": [
-     2,
+     2.4,
      6.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    },
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -22,
+      18
+     ],
+     "size": [
+      20,
+      10,
+      36
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 3.0,
+     "flap_amp": 14,
+     "flap_base": 26
+    },
+    {
+     "id": "king",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w17",
+       -22
+      ],
+      [
+       "w20",
+       4
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0.3,
+      4
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w12"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w21",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w21",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 1.6,
+     "size": 2.2,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "fire",
+     "at": "w22",
+     "from": "me",
+     "to": [
+      0,
+      -6
+     ],
+     "z_to": 8,
+     "color": "#ff7a1a",
+     "dur": 1.4,
+     "size": 2.0,
+     "power": 1.6,
+     "cast_pose": "hold_forward"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w17",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w22",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w13",
+     "az": 0,
+     "shake": [
+      "w17",
+      "w20"
+     ]
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w22+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Ren flew up and hit him with red light from both hands. Together, again. Red and orange.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0.3,
+     4,
+     180
+    ],
+    "ren": [
+     2.4,
+     6.5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -22,
+      33
+     ],
+     "size": [
+      10,
+      8,
+      10
+     ]
+    },
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -22,
+      18
+     ],
+     "size": [
+      20,
+      10,
+      36
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.2,
+     "flap_amp": 22,
+     "flap_base": 26
+    },
+    {
+     "id": "king",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 2.0,
+     "z": 2.0,
+     "hover": 0.25,
+     "flap": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w9",
+       10
+      ],
+      [
+       "w15",
+       -6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "ren",
+     "do": "fly",
+     "to": [
+      3.5,
+      1
+     ],
+     "height": 7,
+     "at": 0.1,
+     "until": "end",
+     "land": false
+    },
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "redeyes",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": "ren",
+     "to": [
+      0,
+      -19
+     ],
+     "z_to": 24,
+     "color": "#ff2a3a",
+     "dur": 1.6,
+     "size": 1.0,
+     "power": 1.6
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": "me",
+     "to": [
+      0,
+      -19
+     ],
+     "z_to": 18,
+     "color": "#ff7a1a",
+     "dur": 1.6,
+     "size": 1.0,
+     "power": 1.6
+    },
+    {
+     "kind": "aura",
+     "at": "w12",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 1.6,
+     "size": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w12",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w5+0.05",
+     "az": -20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w12",
+     "az": 0,
+     "orbit": -22
+    }
+   ]
+  },
+  {
+   "text": "The gold armor cracked, and the Shadow King melted into black smoke.",
+   "set": "ct_goldvault_free",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0.3,
+     4,
+     180
+    ],
+    "ren": [
+     3.5,
+     3,
      180
     ]
    },
@@ -903,8 +1313,8 @@
      "style": "wings",
      "scale": 1.0,
      "show": "w0",
-     "flap": 2.2,
-     "flap_amp": 22,
+     "flap": 1.6,
+     "flap_amp": 16,
      "flap_base": 26
     },
     {
@@ -919,38 +1329,24 @@
      "z": 2.0,
      "hover": 0.25,
      "flap": 0.6,
-     "hide": "w54",
-     "pitch_keys": [
-      [
-       0,
-       0
-      ],
-      [
-       "w17",
-       -22
-      ],
-      [
-       "w20",
-       4
-      ]
-     ],
+     "hide": "w10",
      "scale_keys": [
       [
-       "w48",
+       "w5",
        1.0
       ],
       [
-       "w53",
+       "w10",
        0.15
       ]
      ],
      "z_keys": [
       [
-       "w48",
+       "w5",
        2.0
       ],
       [
-       "w53",
+       "w10",
        10
       ]
      ]
@@ -959,117 +1355,48 @@
    "do": [
     {
      "who": "me",
-     "do": "face",
-     "face": "sus",
-     "at": 0
-    },
-    {
-     "who": "me",
-     "do": "walk",
-     "to": [
-      0.5,
-      4
-     ],
-     "at": "w8"
-    },
-    {
-     "who": "me",
-     "do": "face",
-     "face": "angry",
-     "at": "w12"
-    },
-    {
-     "who": "me",
      "do": "pose",
      "pose": "hold_forward",
-     "at": "w21",
+     "at": 0,
      "face": "furious",
      "keep": true
     },
     {
-     "who": "ren",
-     "do": "fly",
-     "to": [
-      3,
-      0
-     ],
-     "height": 7,
-     "at": "w28",
-     "until": "end",
-     "land": false
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
     },
     {
      "who": "ren",
-     "do": "pose",
-     "pose": "both_arms_up",
-     "at": "w33",
-     "face": "redeyes",
-     "keep": true
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
     }
    ],
    "fx": [
     {
      "kind": "aura",
-     "at": "w21",
-     "from": "me",
-     "color": "#ff7a1a",
-     "dur": 2.4,
-     "size": 2.4,
-     "sfx": "whoosh"
-    },
-    {
-     "kind": "fire",
-     "at": "w22",
-     "from": "me",
-     "to": [
+     "at": "w2",
+     "from": [
       0,
-      -8
+      -22
      ],
-     "z_to": 8,
-     "color": "#ff7a1a",
-     "dur": 1.4,
-     "size": 2.0,
-     "power": 1.6,
-     "cast_pose": "hold_forward"
-    },
-    {
-     "kind": "bolt",
-     "at": "w33",
-     "from": "ren",
-     "to": [
-      0,
-      -19
-     ],
-     "z_to": 24,
-     "color": "#ff2a3a",
-     "dur": 1.6,
-     "size": 1.0,
-     "power": 1.6
-    },
-    {
-     "kind": "bolt",
-     "at": "w40",
-     "from": "me",
-     "to": [
-      0,
-      -19
-     ],
-     "z_to": 18,
-     "color": "#ff7a1a",
-     "dur": 1.6,
-     "size": 1.0,
-     "power": 1.6
+     "z": 20,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 2.4
     },
     {
      "kind": "aura",
-     "at": "w48",
+     "at": "w6",
      "from": [
       0,
       -22
      ],
      "z": 18,
      "color": "#1a1020",
-     "dur": 2.5,
+     "dur": 2.0,
      "size": 3.0,
      "sfx": "whoosh"
     }
@@ -1081,114 +1408,45 @@
    "sfx": [
     [
      "thud",
-     "w17",
+     "w2",
      1.0
     ],
     [
-     "whoosh",
-     "w22",
-     0.8
-    ],
-    [
-     "rise",
-     "w33",
-     0.8
-    ],
-    [
      "thud",
-     "w48",
+     "w6",
      1.0
     ]
    ],
    "shots": [
     {
-     "size": "close",
-     "height": "chest",
-     "az": 180,
-     "at": 0,
-     "world_az": true,
-     "on": "me"
-    },
-    {
-     "on": {
-      "x": -0.5,
-      "y": 5
-     },
+     "on": "prop:khead",
      "size": "medium",
-     "height": "chest",
-     "at": "w8",
-     "az": 0
-    },
-    {
-     "on": "prop:kfr",
-     "size": "wide",
      "height": "ground",
-     "at": "w15",
+     "at": 0,
      "az": 0,
      "world_az": true,
      "shake": [
-      "w17",
-      "w20"
+      0.1,
+      0.8
      ]
-    },
-    {
-     "on": "fx:1",
-     "size": "wide",
-     "height": "chest",
-     "at": "w22+0.05",
-     "az": 20,
-     "follow": true,
-     "world_az": true
-    },
-    {
-     "on": {
-      "x": 2,
-      "y": 3
-     },
-     "size": "wide",
-     "height": "chest",
-     "at": "w28",
-     "az": 0
-    },
-    {
-     "on": "fx:2",
-     "size": "wide",
-     "height": "chest",
-     "at": "w33+0.05",
-     "az": -20,
-     "follow": true,
-     "world_az": true
     },
     {
      "on": {
       "x": 0,
-      "y": 2
+      "y": 4
      },
      "size": "wide",
-     "height": "chest",
-     "at": "w40",
-     "az": 0,
-     "orbit": -22
-    },
-    {
-     "on": "prop:kfr",
-     "size": "wide",
      "height": "ground",
-     "at": "w47",
-     "az": 0,
-     "world_az": true,
-     "shake": [
-      "w48",
-      "w52"
-     ]
+     "at": "w5",
+     "az": 0
     },
     {
-     "on": "prop:mount",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
-     "at": "w54",
-     "az": 0,
-     "world_az": true
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
     }
    ]
   },
@@ -1355,78 +1613,6 @@
      "dur": 0.9,
      "size": 0.5,
      "impact": false
-    },
-    {
-     "kind": "bolt",
-     "at": 0.6000000000000001,
-     "from": [
-      -1,
-      -4
-     ],
-     "z": 22,
-     "to": [
-      -3,
-      6
-     ],
-     "z_to": 0.3,
-     "color": "#ffd23a",
-     "dur": 0.9,
-     "size": 0.5,
-     "impact": false
-    },
-    {
-     "kind": "bolt",
-     "at": 0.7000000000000001,
-     "from": [
-      2,
-      -3
-     ],
-     "z": 22,
-     "to": [
-      -1,
-      7
-     ],
-     "z_to": 0.3,
-     "color": "#ffd23a",
-     "dur": 0.9,
-     "size": 0.5,
-     "impact": false
-    },
-    {
-     "kind": "bolt",
-     "at": 0.8,
-     "from": [
-      -4,
-      -2
-     ],
-     "z": 22,
-     "to": [
-      1,
-      4
-     ],
-     "z_to": 0.3,
-     "color": "#ffd23a",
-     "dur": 0.9,
-     "size": 0.5,
-     "impact": false
-    },
-    {
-     "kind": "bolt",
-     "at": 0.9,
-     "from": [
-      -1,
-      -4
-     ],
-     "z": 22,
-     "to": [
-      3,
-      5
-     ],
-     "z_to": 0.3,
-     "color": "#ffd23a",
-     "dur": 0.9,
-     "size": 0.5,
-     "impact": false
     }
    ],
    "signs": [
@@ -1561,14 +1747,14 @@
    "look": "ct_dark",
    "place": {
     "ren": [
-     2.4,
-     -4.5,
+     4.2,
+     -4,
      30
     ],
     "me": [
-     -2.6,
+     -4.2,
      -3.5,
-     200
+     -20
     ]
    },
    "turkeys": [
