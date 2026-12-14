@@ -1616,7 +1616,7 @@ def money_tower(B, m, rng):
         B.cone((rng.uniform(-9, 9), rng.uniform(-15, -8), 0.03), 0.26, 0.26, 0.06, gold, sides=10)
 
 
-def tower_floor(rng, lk, door_open=False, guard_pile=True):
+def tower_floor(rng, lk, door_open=False, guard_pile=True, floor=1):
     """Floor 1 of the Money Tower: a square marble-and-brick hall, gold pillars, a mountain of coins in the middle
     (the slime guardian sleeps on it at (0,-12)), a reward printer in the right wall, the stairs door at the back
     (dark, or glowing open with stairs up)."""
@@ -1635,13 +1635,34 @@ def tower_floor(rng, lk, door_open=False, guard_pile=True):
         for y in (-20, 10):
             _cyl(B, x, y, 0, 1.0, 22, gold, 14)
             B.box((x, y + 3, 18), (1.2, 1.2, 1.6), emit_mat("mt_lamp", "#fff0c0", 4.0))
-    if guard_pile:
+    if floor == 2:                                        # FLOOR 2: hall of mirrors + a mountain of crystals
+        mirror = emit_mat("mt_mirror", "#bfe6ff", 0.6)
+        frame = emit_mat("mt_mframe", "#c0c8ff", 1.2)
+        for x in (-28, -20, 20, 28):
+            B.box((x, -29.2, 8), (5, 0.2, 12), mirror)
+            B.box((x, -29.1, 14.3), (5.6, 0.2, 0.6), frame)
+        for y in (-22, -12, -2, 8, 16):
+            for sx in (-1, 1):
+                B.box((sx * 31.2, y, 8), (0.2, 6, 12), mirror)
+                B.box((sx * 31.1, y, 14.3), (0.2, 6.6, 0.6), frame)
+        crys = m["crystal"]
+        B.cone((0, -12, 0), 9, 1.0, 6, emit_mat("mt_cbase", "#3a4a8a", 0.5), sides=16)
+        for _ in range(170):
+            a = rng.uniform(0, 2 * math.pi); d = math.sqrt(rng.uniform(0, 1)) * 9
+            z = 6 * (1 - d / 9) * 0.95
+            h = rng.uniform(0.8, 2.6) * (1.6 - d / 9)
+            B.cone((math.cos(a) * d, -12 + math.sin(a) * d, z - 0.2), rng.uniform(0.3, 0.7), 0.0, h, crys[rng.randrange(4)], sides=5)
+        for (x, y) in ((-18, -18), (17, -17), (-20, 6), (20, 7)):
+            crystals(B, m, rng, x, y, 1.1)
+        for _ in range(60):
+            B.cone((rng.uniform(-16, 16), rng.uniform(-4, 14), 0.02), 0.25, 0.0, 0.6, crys[rng.randrange(4)], sides=5)
+    elif guard_pile:
         coin_heap(B, m, rng, 0, -12, 9, 5.5, n=420)
     else:
         coin_heap(B, m, rng, 0, -12, 9, 5.0, n=380)
-    for (x, y, r, h) in ((-18, -18, 3, 1.4), (17, -17, 3.4, 1.6), (-20, 6, 2.2, 1.0), (20, 7, 2.4, 1.1)):
+    for (x, y, r, h) in (() if floor == 2 else ((-18, -18, 3, 1.4), (17, -17, 3.4, 1.6), (-20, 6, 2.2, 1.0), (20, 7, 2.4, 1.1))):
         coin_heap(B, m, rng, x, y, r, h, n=int(r * r * 8))
-    for _ in range(90):
+    for _ in range(0 if floor == 2 else 90):
         B.cone((rng.uniform(-16, 16), rng.uniform(-4, 14), 0.02), 0.26, 0.26, 0.06, m["coin"], sides=10)
     # red carpet from the entrance to the pile
     B.box((0, 8, 0.03), (4, 26, 0.06), mat("mt_carpet", "#8a1a24", 0.8))
@@ -1658,7 +1679,7 @@ def tower_floor(rng, lk, door_open=False, guard_pile=True):
     else:
         B.box((0, -29.0, 5.5), (6, 0.2, 11), mat("mt_dshut", "#1a1418", 0.5))
         B.box((0, -28.8, 6), (1.4, 0.1, 1.4), emit_mat("mt_lock", "#ff3344", 3.0))
-    B.box((0, -28.8, 13.0), (5, 0.1, 1.2), emit_mat("mt_two", "#ffd257", 2.5))   # "2" plaque light
+    B.box((0, -28.8, 13.0), (5, 0.1, 1.2), emit_mat("mt_two", "#ffd257", 2.5))   # plaque light
     crystals(B, m, rng, -28, -26, 1.2)
     crystals(B, m, rng, 28, -26, 1.2)
     B.build()

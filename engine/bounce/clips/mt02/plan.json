@@ -1,0 +1,1248 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "me2": "criminal",
+  "skye": "skye"
+ },
+ "beats": [
+  {
+   "text": "Floor two. The voice upstairs was still calling my name. But floor two was full of mirrors. And in the middle stood a pile of crystals, glowing like a million phones.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     12,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      6
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -20,
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w20"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 2",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "...!",
+     "show": "w5",
+     "size": 0.8,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -30,
+      18
+     ],
+     "hide": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w20",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "orbit": 20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": "w19",
+     "az": 0,
+     "world_az": true,
+     "orbit": -16
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w25",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Floor two. Take one crystal. But first... beat yourself.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     6,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      17
+     ],
+     "size": [
+      10,
+      1,
+      5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -20,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 2",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "TAKE 1 CRYSTAL",
+     "show": 0,
+     "size": 0.9,
+     "color": "#9ad8ff",
+     "pos": [
+      0,
+      -28.6,
+      18.6
+     ]
+    },
+    {
+     "text": "BEAT YOURSELF",
+     "show": "w6",
+     "size": 0.9,
+     "color": "#ef4444",
+     "pos": [
+      0,
+      -28.6,
+      16.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:qsign",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:qsign",
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My reflection stepped out of the mirror. Same hoodie. Same red shoes. Same fire.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     4,
+     6,
+     90
+    ],
+    "me2": [
+     -26,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me2",
+     "do": "walk",
+     "to": [
+      -4,
+      6
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w11",
+     "face": "redeyes",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me2",
+     "color": "#9a5bff",
+     "dur": 1.2,
+     "size": 1.6,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": "me2",
+     "color": "#ff3b2f",
+     "dur": 1.4,
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ],
+    [
+     "whoosh",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me2"
+    },
+    {
+     "on": {
+      "x": -12,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w11",
+     "world_az": true,
+     "on": "me2"
+    }
+   ]
+  },
+  {
+   "text": "I'm you. But I never stop. And I never lose.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     3,
+     6,
+     90
+    ],
+    "me2": [
+     -3,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me2",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "redeyes",
+     "listen_face": "terror"
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "redeyes",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "me2",
+     "color": "#ff3b2f",
+     "dur": 2.4,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w4",
+     "world_az": true,
+     "on": "me2"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "orbit": 15
+    }
+   ]
+  },
+  {
+   "text": "Every time I threw fire, it threw fire back. Every punch, the same punch. We were perfectly even. So I stopped. I lowered my hands. And I said the one thing it would never say.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     3,
+     6,
+     90
+    ],
+    "me2": [
+     -3,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w9",
+     "face": "angry"
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w9",
+     "face": "redeyes"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w15"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "rest",
+     "at": "w21",
+     "face": "sad"
+    },
+    {
+     "who": "me2",
+     "do": "face",
+     "face": "redeyes",
+     "at": "w21"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": "w3",
+     "from": "me",
+     "to": "me2",
+     "color": "#ff3b2f",
+     "dur": 0.9,
+     "size": 1.4,
+     "power": 1.4,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "fire",
+     "at": "w6",
+     "from": "me2",
+     "to": "me",
+     "color": "#ff3b2f",
+     "dur": 0.9,
+     "size": 1.4,
+     "power": 1.4,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      6
+     ],
+     "z": 2.5,
+     "color": "#ffffff",
+     "dur": 0.5,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": [
+      0,
+      6
+     ],
+     "z": 2.5,
+     "color": "#ffffff",
+     "dur": 0.5,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w6",
+     0.8
+    ],
+    [
+     "thud",
+     "w9",
+     0.8
+    ],
+    [
+     "thud",
+     "w11",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": "w3+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": "fx:1",
+     "size": "wide",
+     "height": "chest",
+     "at": "w6+0.05",
+     "az": -20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w9",
+     "az": 0,
+     "shake": [
+      "w9",
+      "w12"
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w14",
+     "world_az": true,
+     "on": "me2"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": "w18",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w23",
+     "world_az": true,
+     "on": "me2"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 90,
+     "at": "w27",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I'm scared.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     3,
+     6,
+     90
+    ],
+    "me2": [
+     -3,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "rest",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 90,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The reflection froze. It couldn't copy that. It cracked into a thousand pieces, like glass. I picked one crystal from the pile. The wall printed a paper. Floor two complete. Five hundred dollars.",
+   "set": "ct_tower_f2",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     3,
+     6,
+     90
+    ],
+    "me2": [
+     -3,
+     6,
+     -90
+    ]
+   },
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    },
+    {
+     "name": "qsign",
+     "pos": [
+      0,
+      -28.6,
+      17
+     ],
+     "size": [
+      10,
+      1,
+      5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me2",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "me2",
+     "do": "vanish",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      1.5,
+      -1.5
+     ],
+     "at": "w15"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w27"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": "me2",
+     "color": "#9ad8ff",
+     "dur": 1.4,
+     "size": 2.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w19",
+     "from": "me",
+     "color": "#9ad8ff",
+     "dur": 1.0,
+     "size": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 2",
+     "show": 0,
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "FLOOR 2 COMPLETE",
+     "show": "w24",
+     "size": 1.0,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -28.6,
+      18
+     ]
+    },
+    {
+     "text": "+$500",
+     "show": "w29",
+     "size": 1.0,
+     "color": "#facc15",
+     "over": "me"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.5
+    ],
+    [
+     "rise",
+     "w9",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.9
+    ],
+    [
+     "ding",
+     "w19",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w29",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "on": "me2"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": "w8",
+     "world_az": true,
+     "on": "me2"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": 1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w16",
+     "az": 0
+    },
+    {
+     "on": "prop:qsign",
+     "size": "medium",
+     "height": "chest",
+     "at": "w23",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w28",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Five hundred! This tower is the best job ever!",
+   "set": "ct_tower_f2",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     1.5,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$500",
+     "show": 0,
+     "size": 1.1,
+     "color": "#4ade80",
+     "over": "me"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then every crystal on the pile turned, and showed the same face. Not mine. Skye's. She was crying. On floor three. Why is Skye trapped on floor three? Comment below.",
+   "set": "ct_tower_f2_open",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -3,
+     4,
+     160
+    ],
+    "skye": [
+     3,
+     -1,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -12,
+      4
+     ],
+     "size": [
+      16,
+      14,
+      8
+     ]
+    },
+    {
+     "name": "door3",
+     "pos": [
+      0,
+      -28.5,
+      6
+     ],
+     "size": [
+      9,
+      2,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "skye",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "flicker",
+     "at": "w11",
+     "until": "end",
+     "end": "show"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "teary",
+     "at": "w11"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w13",
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -12
+     ],
+     "z": 6,
+     "color": "#9ad8ff",
+     "dur": 1.4,
+     "size": 2.4,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": "skye",
+     "color": "#9ad8ff",
+     "dur": 3.0,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLOOR 3",
+     "show": "w15",
+     "size": 1.1,
+     "color": "#ffd257",
+     "pos": [
+      0,
+      -28.6,
+      15
+     ]
+    },
+    {
+     "text": "?",
+     "pos": [
+      -3,
+      4,
+      7
+     ],
+     "show": "w20",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.7
+    ],
+    [
+     "rise",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w10",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "on": "prop:door3",
+     "size": "medium",
+     "height": "chest",
+     "at": "w15",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w19",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w23",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  }
+ ]
+}
