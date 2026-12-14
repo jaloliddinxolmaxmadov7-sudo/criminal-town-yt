@@ -603,10 +603,18 @@ def rune_circle(B, m, x, y, r=7.0):
         B.box((x + math.cos(a) * r * 0.5, y + math.sin(a) * r * 0.5, 0.12), (r, 0.18, 0.04), rune, yaw=math.degrees(a))
 
 
-def statue(B, m, x, y, s=1.0):
-    """A huge stone statue of a hero with an arm raised (Soul, who shared his magic)."""
+def statue(B, m, x, y, s=1.0, empty=False):
+    """A huge stone statue of a hero with an arm raised (Soul, who shared his magic). empty=True: only the
+    pedestal is left, with two cracked stone feet and glowing footprints leading away (Soul walked off)."""
     st = m["sand"]
     B.box((x, y, 1.5 * s), (6 * s, 6 * s, 3 * s), m["cream"])
+    if empty:
+        for sx in (-1, 1):
+            B.box((x + sx * 0.9 * s, y, 3.4 * s), (1.5 * s, 1.5 * s, 0.8 * s), st)
+        glow = emit_mat("ct_soulstep", "#ffe14a", 3.0)
+        for k in range(6):
+            B.box((x + (0.9 if k % 2 else -0.9) * s, y + 4 * s + k * 2.6, 0.04), (1.0, 1.6, 0.06), glow)
+        return
     for sx in (-1, 1):
         B.box((x + sx * 0.9 * s, y, 5.5 * s), (1.5 * s, 1.5 * s, 5 * s), st)
     B.box((x, y, 10.5 * s), (4.2 * s, 2.2 * s, 5 * s), st)
@@ -616,7 +624,7 @@ def statue(B, m, x, y, s=1.0):
     B.box((x + 2.8 * s, y, 18.3 * s), (1.6 * s, 1.6 * s, 1.6 * s), m["crystal"][0])     # glowing orb in hand
 
 
-def arcane(rng, lk):
+def arcane(rng, lk, empty_statue=False):
     """AURELIS: a magic city floating on clouds. Rune plaza, arcane spires with floating rings, a statue of Soul,
     potion stalls, flying lanterns, a portal arch, stacked houses, cloud banks below the edge, islands in the sky."""
     m = materials(lk)
@@ -626,7 +634,7 @@ def arcane(rng, lk):
     G.build()
     B = Batch("ct_arcane")
     rune_circle(B, m, 0, -2, 8)
-    statue(B, m, 0, -34, 1.4)
+    statue(B, m, 0, -34, 1.4, empty=empty_statue)
     for sx in (-1, 1):
         spire(B, m, rng, sx * 26, -40, h=rng.uniform(40, 60))
         spire(B, m, rng, sx * 50, -20, h=rng.uniform(30, 45))

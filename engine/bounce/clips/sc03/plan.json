@@ -1,0 +1,2200 @@
+{
+ "cast": {
+  "me": "criminal",
+  "ren": "milo",
+  "t1": "teacher",
+  "t2": "principal",
+  "t3": "mayor",
+  "t4": "doctor_suit",
+  "t5": "lunchlady",
+  "jax": "jax",
+  "skye": "skye",
+  "remy": "remy",
+  "tess": "tess",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "The next morning, the whole academy was hunting Ren.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "t1": [
+     -20,
+     -6,
+     -90
+    ],
+    "t3": [
+     18,
+     -4,
+     90
+    ],
+    "jax": [
+     -4,
+     3,
+     20
+    ],
+    "skye": [
+     3,
+     4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "t1",
+     "do": "fly",
+     "to": [
+      -2,
+      -6
+     ],
+     "height": 10,
+     "take_off": false,
+     "land": false,
+     "at": 0,
+     "until": "end"
+    },
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t1",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.3,
+     "face": "angry"
+    },
+    {
+     "who": "t3",
+     "do": "fly",
+     "to": [
+      6,
+      -5
+     ],
+     "height": 12,
+     "take_off": false,
+     "land": false,
+     "at": 0.2,
+     "until": "end"
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 0,
+     "nod": -25,
+     "at": 0.3
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "turn": -20,
+     "nod": -20,
+     "at": 0.5
+    }
+   ],
+   "life": [
+    5,
+    2
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": -70,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "t1"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Wanted posters on every wall. Reward: a free pass on every exam.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "jax": [
+     -2,
+     2,
+     180
+    ],
+    "skye": [
+     2,
+     2.5,
+     180
+    ],
+    "remy": [
+     7.5,
+     3.5,
+     160
+    ]
+   },
+   "signs": [
+    {
+     "text": "WANTED: REN",
+     "pos": [
+      -14,
+      -16.6,
+      8.5
+     ],
+     "size": 0.9,
+     "color": "#ef4444"
+    },
+    {
+     "text": "WANTED: REN",
+     "pos": [
+      16,
+      -16.6,
+      8.5
+     ],
+     "size": 0.9,
+     "color": "#ef4444"
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "point",
+     "at": 0.4,
+     "face": "shock"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": "w7"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w8",
+     "world_az": true,
+     "on": "remy"
+    }
+   ]
+  },
+  {
+   "text": "And guess who knew where he was hiding? Me.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -6,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      1,
+      4
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 15,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I hid him on the roof of the old clock tower.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     2,
+     -3,
+     0
+    ],
+    "me": [
+     -9,
+     2,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.1,
+     "flap_amp": 12,
+     "flap_base": 26,
+     "hide": "w0"
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "sit",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -1.5,
+      -1.5
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Why are you helping me?",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     1.6,
+     -1.2,
+     90
+    ],
+    "me": [
+     -1.6,
+     -2.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ren",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 50,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Because nobody ever helped me.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     1.6,
+     -2.4,
+     90
+    ],
+    "me": [
+     -1.6,
+     -2.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": "ren",
+     "at": 0,
+     "face": "sad",
+     "listen_face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2.3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then the door burst open.",
+   "set": "ct_towerstairs",
+   "look": "ct_dark",
+   "place": {
+    "t2": [
+     7,
+     4,
+     -60
+    ],
+    "t1": [
+     10,
+     6,
+     -60
+    ],
+    "t3": [
+     12,
+     3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "t2",
+     "do": "run",
+     "to": [
+      -2,
+      -1
+     ],
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "t1",
+     "do": "run",
+     "to": [
+      2,
+      2
+     ],
+     "at": 0.15
+    },
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "run",
+     "to": [
+      5.5,
+      -2.5
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 110,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "t2"
+    }
+   ]
+  },
+  {
+   "text": "The principal. And ten teachers behind him.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "t2": [
+     -12,
+     1,
+     -90
+    ],
+    "t1": [
+     -14,
+     4,
+     -90
+    ],
+    "t3": [
+     -14,
+     -2,
+     -90
+    ],
+    "t4": [
+     -16,
+     2,
+     -90
+    ],
+    "t5": [
+     -16,
+     -4,
+     -90
+    ],
+    "me": [
+     1,
+     -2,
+     90
+    ],
+    "ren": [
+     4,
+     -3,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "t2",
+     "do": "walk",
+     "to": [
+      -5,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "t1",
+     "do": "walk",
+     "to": [
+      -7,
+      3
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "t3",
+     "do": "walk",
+     "to": [
+      -7,
+      -3
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "t4",
+     "do": "walk",
+     "to": [
+      -9,
+      1.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "t5",
+     "do": "walk",
+     "to": [
+      -9,
+      -4
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "t2"
+    },
+    {
+     "on": {
+      "x": -5,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w2",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "Step away from him, boy. Or you go down with him.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "t2": [
+     -4,
+     -0.5,
+     -90
+    ],
+    "me": [
+     1,
+     -1.5,
+     90
+    ],
+    "ren": [
+     4,
+     -3,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "t2",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "furious",
+     "listen_face": "worried"
+    },
+    {
+     "who": "t2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "furious"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -50,
+     "at": 0,
+     "world_az": true,
+     "on": "t2"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 25,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "He gave me a choice. Hand Ren over, and become the hero of the academy.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "t2": [
+     -4,
+     -0.5,
+     -90
+    ],
+    "me": [
+     1,
+     -1.8,
+     90
+    ],
+    "ren": [
+     4.2,
+     -1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "t2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -60,
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 0,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 25,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -50,
+     "at": "w4",
+     "world_az": true,
+     "on": "t2"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w8",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "For one second... I wanted it. Everyone would finally know my name.",
+   "set": "ct_magiccity",
+   "look": "ct_weird",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ],
+    "jax": [
+     -4.5,
+     -2,
+     20
+    ],
+    "skye": [
+     4.5,
+     -2.5,
+     -20
+    ],
+    "remy": [
+     -9,
+     -4.5,
+     30
+    ],
+    "tess": [
+     10.5,
+     -5,
+     -30
+    ],
+    "kai": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.0,
+     "face": "happy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.1,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.30000000000000004,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.4,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": 0.8
+    },
+    {
+     "who": "skye",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": 1.0
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": 1.2000000000000002
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ren didn't fight. He just nodded.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     4.2,
+     -1.0,
+     90
+    ],
+    "me": [
+     1,
+     -1.8,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 50,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "It's okay. Go.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     3.4,
+     -1.0,
+     90
+    ],
+    "me": [
+     0.4,
+     -2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ren",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "cry",
+     "listen_face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 35,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 30,
+     "at": "w2",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "That's when I lit my hands. I'm not handing anyone over.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0.5,
+     -1.8,
+     -90
+    ],
+    "ren": [
+     3.4,
+     -2.8,
+     -90
+    ],
+    "t2": [
+     -5,
+     -0.5,
+     -90
+    ],
+    "t1": [
+     -7,
+     3,
+     -90
+    ],
+    "t3": [
+     -7,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 2.4,
+     "size": 1.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -60,
+     "at": "w6",
+     "world_az": true,
+     "on": "t2"
+    }
+   ]
+  },
+  {
+   "text": "Blue chains flew at us. I blocked them with a wall of fire.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0.5,
+     -1.8,
+     90
+    ],
+    "ren": [
+     3.4,
+     -2.8,
+     90
+    ],
+    "t2": [
+     -4.5,
+     0,
+     -90
+    ],
+    "t1": [
+     -7,
+     3.8,
+     -90
+    ],
+    "t3": [
+     -7,
+     -4.8,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.1,
+     "from": "t1",
+     "to": "me",
+     "color": "#7ad7ff",
+     "dur": 1.0,
+     "size": 0.8,
+     "power": 1.4,
+     "cast_pose": "hold_forward",
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.25,
+     "from": "t3",
+     "to": "me",
+     "color": "#7ad7ff",
+     "dur": 1.0,
+     "size": 0.8,
+     "power": 1.4,
+     "cast_pose": "hold_forward",
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.4,
+     "from": "t2",
+     "to": "me",
+     "color": "#7ad7ff",
+     "dur": 1.0,
+     "size": 0.8,
+     "power": 1.4,
+     "cast_pose": "point",
+     "impact": false
+    },
+    {
+     "kind": "fire",
+     "at": "w7",
+     "from": "me",
+     "to": [
+      -2.5,
+      -1.2
+     ],
+     "z_to": 2,
+     "color": "#ff7a1a",
+     "dur": 1.4,
+     "size": 2.0,
+     "power": 1.8,
+     "cast_pose": "hold_forward"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w7",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -80,
+     "at": 0,
+     "world_az": true,
+     "on": "t1"
+    },
+    {
+     "on": "fx:0",
+     "size": "wide",
+     "height": "chest",
+     "at": 0.15,
+     "az": -20,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "fx:3",
+     "size": "wide",
+     "height": "chest",
+     "at": "w7+0.05",
+     "az": 20,
+     "follow": true,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Ren's wings opened. Red light and orange fire, together.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     3.0,
+     -0.6,
+     90
+    ],
+    "me": [
+     0.3,
+     -2.2,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w1",
+     "flap": 2.2,
+     "flap_amp": 22,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w1",
+     "from": "ren",
+     "color": "#ff2a3a",
+     "dur": 2.6,
+     "size": 1.6
+    },
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 2.0,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.9
+    ],
+    [
+     "rise",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "ground",
+     "az": 60,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "on": {
+      "x": 1.4,
+      "y": -2.2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w4",
+     "az": 40
+    }
+   ]
+  },
+  {
+   "text": "The whole tower shook.",
+   "set": "ct_towertop",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     2.6,
+     -2.8,
+     90
+    ],
+    "me": [
+     0.3,
+     -1.6,
+     90
+    ],
+    "t1": [
+     -7,
+     3,
+     -90
+    ],
+    "t3": [
+     -7,
+     -3,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.2,
+     "flap_amp": 22,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "ren",
+     "color": "#ff2a3a",
+     "dur": 1.8,
+     "size": 2.0
+    },
+    {
+     "kind": "bolt",
+     "at": 0.3,
+     "from": [
+      0,
+      -14
+     ],
+     "z": 40,
+     "to": [
+      0,
+      -2
+     ],
+     "z_to": 1,
+     "color": "#ff2a3a",
+     "dur": 0.5,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     1.0
+    ],
+    [
+     "thud",
+     0.6,
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The chains shattered, and the teachers flew back down the stairs.",
+   "set": "ct_towerstairs",
+   "look": "ct_dark",
+   "place": {
+    "t1": [
+     -2,
+     -1,
+     -120
+    ],
+    "t3": [
+     -0.5,
+     3.5,
+     -120
+    ],
+    "t2": [
+     6.5,
+     -0.5,
+     -120
+    ]
+   },
+   "do": [
+    {
+     "who": "t1",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "t1",
+     "do": "fall_back",
+     "at": "w4"
+    },
+    {
+     "who": "t3",
+     "do": "fall",
+     "at": "w5",
+     "face": "pain"
+    },
+    {
+     "who": "t2",
+     "do": "fall_back",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": [
+      0,
+      -4
+     ],
+     "z": 12,
+     "to": [
+      0,
+      2
+     ],
+     "z_to": 2,
+     "color": "#7ad7ff",
+     "dur": 0.4,
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.8
+    ],
+    [
+     "thud",
+     "w6",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "When the smoke cleared, the principal was on his knees.",
+   "set": "ct_towertop",
+   "look": "ct_dusk",
+   "place": {
+    "t2": [
+     -3,
+     -0.5,
+     -90
+    ],
+    "me": [
+     1.4,
+     -1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "t2",
+     "do": "struggle_up",
+     "stage": "slip",
+     "at": 0,
+     "dur": 2.6
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": -1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": -20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -50,
+     "at": "w6",
+     "world_az": true,
+     "on": "t2"
+    }
+   ]
+  },
+  {
+   "text": "What... are you two?",
+   "set": "ct_towertop",
+   "look": "ct_dusk",
+   "place": {
+    "t2": [
+     -3,
+     -0.5,
+     -90
+    ],
+    "me": [
+     1.4,
+     -1.6,
+     90
+    ],
+    "ren": [
+     3.6,
+     -2.6,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "t2",
+     "do": "struggle_up",
+     "stage": "kneel",
+     "at": 0,
+     "dur": 0.1
+    },
+    {
+     "who": "t2",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "shock",
+     "listen_face": "smug"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "high",
+     "az": -50,
+     "at": 0,
+     "world_az": true,
+     "on": "t2"
+    },
+    {
+     "on": {
+      "x": 2.5,
+      "y": -2.1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w2",
+     "az": 40
+    }
+   ]
+  },
+  {
+   "text": "Friends, I said.",
+   "set": "ct_towertop",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -1.5,
+     -1.5,
+     20
+    ],
+    "ren": [
+     2.1,
+     -1.8,
+     -20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.0,
+     "flap_amp": 12,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -25,
+     "at": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.4,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.3,
+      "y": -1.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And the sun came up over the academy.",
+   "set": "ct_towertop",
+   "look": "ct_weird",
+   "place": {
+    "me": [
+     -1.5,
+     -1.5,
+     0
+    ],
+    "ren": [
+     2.1,
+     -1.8,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.0,
+     "flap_amp": 12,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "look",
+     "turn": 20,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.3,
+      "y": -1.6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But in the plaza, the statue of Soul... was gone.",
+   "set": "ct_arcane_empty",
+   "look": "ct_dark",
+   "place": {
+    "jax": [
+     -5,
+     2,
+     180
+    ],
+    "skye": [
+     4,
+     2.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ped",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      9,
+      9,
+      8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "prop:ped",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Only glowing footprints, leading out of the city.",
+   "set": "ct_arcane_empty",
+   "look": "ct_dark",
+   "place": {},
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "steps",
+     "pos": [
+      0,
+      -24,
+      0
+     ],
+     "size": [
+      4,
+      14,
+      2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "prop:steps",
+     "size": "medium",
+     "height": "high",
+     "at": 0,
+     "az": 0
+    },
+    {
+     "on": "prop:steps",
+     "size": "wide",
+     "height": "chest",
+     "at": "w3",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Where did Soul go? Comment below.",
+   "set": "ct_arcane_empty",
+   "look": "ct_dark",
+   "place": {},
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0,
+      -34,
+      9
+     ],
+     "show": "w2",
+     "size": 1.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "ped",
+     "pos": [
+      0,
+      -34,
+      0
+     ],
+     "size": [
+      9,
+      9,
+      8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "prop:ped",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0
+    }
+   ]
+  }
+ ]
+}
