@@ -21,6 +21,7 @@ MC, GV, GVF = "ct_magiccity", "ct_goldvault", "ct_goldvault_free"
 RED, GOLD, GOO, ICE = "#ff3b2f", "#ffcf6a", "#5ef2a0", "#9ad8ff"
 BANKSIGN = SIGN("BANK OF NIGHT", pos=[0, -16.4, 10.5], color="#ffd257", size=1.1)
 SY = -7
+BSF = dict(name="bsign", pos=[0, -16.4, 8], size=[14, 1, 6])
 
 
 def SLIME(mood="sleep", y=SY, **k):
@@ -36,12 +37,12 @@ BAGS = lambda hides: [dict(prop="money_bag", pos=[2.2 + 0.9 * (i % 3), 5.5 + 0.9
 
 # 0 hook: the bank pays you to feed its monster
 b("In this town, the bank pays you to feed its monster. One hundred dollars a bag.", set=MC, look="ct_dark",
-  place={"kai": [-4, 2, 180], "mia": [4, 3, 180], "theo": [-9, 6, 120], "me": [1, 8, 180]},
+  place={"kai": [-4, 2, 180], "mia": [4, 3, 180], "theo": [-9, 6, 120], "me": [0.5, 6.5, 180]},
   do=[W("theo", [-8, 1.5], 0.2), dict(who="kai", do="hold", item="money_bag", at=0), P("mia", "point", "w3", face="shock"), F("me", "sus", "w6")],
   signs=[BANKSIGN, SIGN("FEED THE MONSTER", pos=[0, -16.4, 8.8], show="w4", color="#4ade80", size=0.8),
          SIGN("$100 / BAG", pos=[0, -16.4, 7.3], show="w9", color="#facc15", size=0.9)],
-  life=[3, 1], sfx=[["rise", 0, 0.6], ["ding", "w9", 0.7]],
-  shots=[spot(0, -6, "wide", "chest", az=0, tilt=-6), spot(0, -14, "medium", "chest", at="w4", az=0), sh("me", "close", "chest", 180, "w11")])
+  life=[3, 1], sfx=[["rise", 0, 0.6], ["ding", "w9", 0.7]], frames=[BSF],
+  shots=[spot(0, -6, "wide", "chest", az=0, tilt=-6), prop("bsign", "wide", "w4", az=0, h="chest"), sh("me", "close", "chest", 180, "w11")])
 # 1 I was broke, so I signed up
 b("I was broke. So I signed up.", set=MC, look="ct_dark", place={"me": [0, 6, 180], "banker": [2, -2, 0]},
   do=[F("me", "worried", 0), W("me", [0, 0], "w2"), F("banker", "smug", 0)], signs=[BANKSIGN], life=[2, 1],
@@ -56,7 +57,7 @@ b("The vault was under the bank. A mountain of coins up to the ceiling. And in f
   set=GV, look="ct_dark", place={"me": [0, 9, 180]}, turkeys=[SLIME()], frames=[MOUNT, SL], props=BAGS([None] * 6),
   do=[W("me", [0, 6], 0.2), F("me", "shock", "w7"), F("me", "terror", "w16")],
   life=[0, 0], sfx=[["rise", "w5", 0.6], ["boing", "w16", 0.4]],
-  shots=[spot(0, 2, "wide", "chest", az=0, tilt=-6), prop("mount", "wide", "w5", az=0, h="ground", orbit=12), prop("sl", "medium", "w14", az=0, crash=True),
+  shots=[spot(0, 2, "wide", "chest", az=0, tilt=-6), spot(0, 3, "wide", "high", at="w5", az=0), prop("sl", "medium", "w14", az=0, crash=True),
          sh("me", "close", "chest", 180, "w20")])
 # 4 one bag, two, ten; bags come back empty, slime bigger
 b("I fed it one bag. Then two. Then ten. Every bag came back empty, and the slime got bigger.", set=GV, look="ct_dark",
@@ -72,7 +73,7 @@ b("Then I did the one thing I shouldn't. I looked it in the eye.", set=GV, look=
   turkeys=[SLIME(hide="w8", scale=4.0), SLIME("eye", show="w8", scale=4.0)],
   do=[F("me", "sus", 0), W("me", [0, 0.5], "w3"), dict(who="me", do="look", nod=-15, at="w7"), F("me", "shock", "w9")],
   life=[0, 0], sfx=[["rise", "w7", 0.6], ["boing", "w9", 0.5]],
-  shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "chest", 160, "w4"), prop("sl", "close", "w8", az=0, h="chest", crash=True)])
+  shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "chest", 160, "w4"), prop("sl", "medium", "w8", az=0, h="chest", crash=True)])
 # 6a it was crying
 b("It wasn't a monster's eye. It was crying.", set=GV, look="ct_dusk", place={"me": [0, 0.5, 180]}, frames=[SL],
   turkeys=[SLIME("eye", scale=4.0)], do=[F("me", "worried", 0), F("me", "teary", "w5")],
@@ -144,21 +145,20 @@ b("Every stolen coin rained down on the town. Right into the hands of its owners
   shots=[spot(0, 2, "wide", "high", az=0, orbit=12), sh("grandma", "close", "chest", 150, "w3"), sh("mia", "close", "chest", -140, "w9")])
 # 13 the bank still paid me $100; candy for the slime
 b("The bank still paid me one hundred dollars. I spent it on a bag of candy. For the slime.", set=MC, look="ct_dusk",
-  place={"me": [0, -1, 180]}, turkeys=[SLIME("eye", y=-8)], frames=[dict(name="sl2", pos=[0, -8, 5], size=[14, 12, 10])],
+  place={"me": [0, 6, 180]}, turkeys=[SLIME("eye", y=-8)], frames=[dict(name="sl2", pos=[0, -8, 5], size=[14, 12, 10])],
   do=[dict(who="me", do="hold", item="money_bag", at=0, until="w12"), F("me", "smug", 0), F("me", "joy", "w9"), P("me", "hold_forward", "w12", face="joy")],
   fx=[dict(kind="bolt", at="w13", **{"from": "me"}, to=[0, -8], z_to=5, color="#ff7ad9", dur=0.6, size=0.5, impact=False),
       dict(kind="sparkle", at="w14", **{"from": [0, -8]}, z=7, color="#ff7ad9", dur=1.2, size=1.4)],
-  signs=[SIGN("$100", pos=[0, -1, 8.6], show="w2", hide="w7", color="#4ade80", size=0.8), SIGN("CANDY", pos=[0, -1, 8.6], show="w9", hide="w13", color="#ff7ad9", size=0.8)],
+  signs=[SIGN("$100", pos=[0, 6, 8.6], show="w2", hide="w7", color="#4ade80", size=0.8), SIGN("CANDY", pos=[0, 6, 8.6], show="w9", hide="w13", color="#ff7ad9", size=0.8)],
   life=[1, 1], sfx=[["ding", "w2", 0.6], ["sparkle", "w14", 0.8], ["boing", "w15", 0.5]],
   shots=[sh("me", "close", "chest", 180, 0), sh("me", "medium", "chest", 150, "w9"), prop("sl2", "medium", "w13", az=0, h="chest")])
 # 14 that night: feeders wanted, bigger bags
 b("But that night, the bank put up a new sign. Feeders wanted. Bigger bags. Who is the bank feeding now? Comment below.", set=MC, look="ct_dark",
-  place={"me": [0, 4, 180], "banker": [3, -12, 0]},
+  place={"me": [0, 6, 180], "banker": [3, -12, 0]},
   do=[F("me", "sus", 0), F("me", "shock", "w9"), F("banker", "smug", 0), P("banker", "arms_crossed", "w11", face="smug"), F("me", "angry", "w14")],
-  signs=[BANKSIGN, SIGN("FEEDERS WANTED", pos=[0, -16.4, 8.8], show="w8", color=RED, size=0.8), SIGN("BIGGER BAGS", pos=[0, -16.4, 7.3], show="w10", color=RED, size=0.8),
-         dict(text="?", pos=[0, 4, 8], show="w16", size=1.2)],
-  life=[1, 1], sfx=[["thud", "w8", 0.6], ["rise", "w10", 0.8]],
-  shots=[sh("me", "close", "chest", 180, 0), spot(0, -12, "medium", "chest", at="w7", az=0), sh("banker", "close", "chest", 0, "w11"), sh("me", "close", "chest", 180, "w14")])
+  signs=[BANKSIGN, SIGN("FEEDERS WANTED", pos=[0, -16.4, 8.8], show="w8", color=RED, size=0.8), SIGN("BIGGER BAGS", pos=[0, -16.4, 7.3], show="w10", color=RED, size=0.8)],
+  life=[1, 1], sfx=[["thud", "w8", 0.6], ["rise", "w10", 0.8]], frames=[BSF],
+  shots=[sh("me", "close", "chest", 180, 0), prop("bsign", "wide", "w7", az=0, h="chest"), sh("banker", "close", "chest", 0, "w11"), sh("me", "close", "chest", 180, "w14")])
 
 json.dump(dict(cine=True, cast={"me": "criminal", "banker": "mayor", "kai": "kai", "mia": "mia", "theo": "theo", "grandma": "grandma"}, beats=B),
           open("plan.json", "w"), indent=1)
