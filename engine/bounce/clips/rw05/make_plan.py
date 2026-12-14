@@ -28,7 +28,7 @@ def DRAG(mood="angry", **k):
     return d
 
 
-DHEAD = dict(name="dhead", pos=[0, DY + 1.2, DZ + 11.0], size=[6, 6, 6])
+DHEAD = dict(name="dhead", pos=[0, DY + 1.5, DZ + 13.2], size=[8, 8, 8])
 MOUNT = dict(name="mount", pos=[0, -26, 6], size=[30, 20, 12])
 PIPAT = [6.5, 3.5]
 PIPGOLD = lambda at=0, dur=6.0: dict(kind="aura", at=at, **{"from": "pip"}, color="#f2b632", dur=dur, size=1.0)
@@ -62,14 +62,14 @@ b("Then the mountain breathed. Two golden eyes opened. A dragon was sleeping on 
   turkeys=[DRAG("happy", hide="w5", z_keys=[[0, DZ - 0.6], [1.0, DZ], [2.0, DZ - 0.6]]), DRAG("angry", show="w5")], frames=[DHEAD, MOUNT],
   do=[F("aren", "sus", 0), F("aren", "shock", "w5"), P("aren", "hands_on_head", "w10", face="terror")],
   life=[0, 0], sfx=[["rise", 0.3, 0.6], ["thud", "w5", 0.8]],
-  shots=[prop("mount", "wide", 0, az=0, h="ground", still=True), prop("dhead", "medium", "w4", az=0, h="ground", crash=True),
+  shots=[prop("mount", "wide", 0, az=0, h="ground", still=True), prop("dhead", "medium", "w4", az=0, h="chest", crash=True),
          sh("aren", "close", "chest", 160, "w10")])
 # 4 the dragon's offer
 b("Every coin here pays for one right answer. Answer my riddle, little thief, and take what you can carry.", set=GV, look=LK,
   place={"aren": [0, 4, 180]}, turkeys=[DRAG("angry", pitch_keys=[[0, 0], ["w4", -10], ["w10", 4], ["w15", -12]])], frames=[DHEAD],
   do=[F("aren", "shock", 0), dict(who="aren", do="look", nod=-30, at=0.2), F("aren", "sus", "w9"), F("aren", "smug", "w16")],
   signs=[SIGN("1 ANSWER = 1 COIN", pos=[0, -14, 16], show="w2", color="#facc15", size=0.9)], life=[0, 0], sfx=[["thud", 0, 0.5]],
-  shots=[prop("dhead", "medium", 0, az=0, h="ground"), sh("aren", "close", "chest", 180, "w6"), prop("dhead", "close", "w10", az=10, h="ground"), spot(0, -6, "wide", "chest", at="w15", az=0, orbit=-20)])
+  shots=[prop("dhead", "medium", 0, az=0, h="chest"), sh("aren", "close", "chest", 180, "w6"), prop("dhead", "medium", "w10", az=10, h="chest"), spot(-3, -8, "wide", "chest", at="w15", az=-30, orbit=-20)])
 # 5 golden statues of people who answered wrong
 b("All around the cave stood golden statues. People who had answered wrong.", set=GV, look=LK, place={"aren": [0, 6, 160]},
   turkeys=[DRAG("angry")], do=[F("aren", "worried", 0), dict(who="aren", do="walk", to=[-3, 2], at=0.3), F("aren", "terror", "w9")],
@@ -90,14 +90,14 @@ b("What gets bigger, the more you take away from it?", set=GV, look=LK, place={"
   turkeys=[DRAG("angry", pitch_keys=[[0, 0], ["w3", -12], ["w8", 3]])], frames=[DHEAD],
   do=[F("aren", "sus", 0), dict(who="aren", do="look", nod=-30, at=0.2), F("pip", "terror", 0)], fx=[PIPGOLD(0, 4.0)],
   signs=[SIGN("?", pos=[0, -16, 18], show="w4", size=1.6)], life=[0, 0], sfx=[["rise", "w3", 0.6]],
-  shots=[prop("dhead", "close", 0, az=0, h="ground", dutch=True), sh("aren", "close", "chest", 180, "w5")])
+  shots=[prop("dhead", "medium", 0, az=0, h="chest", dutch=True), sh("aren", "close", "chest", 180, "w5")])
 # 9 Aren looks at the gold, at Pip, at his empty pocket
-b("Aren looked at the gold. Then at Pip. Then at his own empty pocket.", set=GV, look=LK, place={"aren": [2, 4.5, 180], "pip": PIPAT + [-120]},
+b("Aren looked at the gold. Then at Pip. Then at his own empty pocket.", set=GV, look=LK, place={"aren": [2, 4.5, 180], "pip": PIPAT + [140]},
   turkeys=[DRAG("angry")], frames=[MOUNT],
   do=[F("aren", "sus", 0), F("aren", "sad", "w6"), dict(who="aren", do="look", nod=30, at="w10"),
       F("aren", "worried", "w10"), F("aren", "smug", "w13")],
   fx=[PIPGOLD(0, 6.0)], life=[0, 0],
-  shots=[prop("mount", "wide", 0, az=0, h="chest"), sh("pip", "close", "chest", -120, "w4"), sh("aren", "close", "chest", 180, "w9")])
+  shots=[prop("mount", "wide", 0, az=0, h="chest"), sh("pip", "close", "chest", 140, "w4"), sh("aren", "close", "chest", 180, "w9")])
 # 10 Aren answers
 b("A hole. The more you take, the bigger it gets.", set=GV, look=LK, place={"aren": [0, 4, 180], "pip": PIPAT + [-130]}, turkeys=[DRAG("angry")],
   do=[F("aren", "smug", 0), P("aren", "point", "w1", face="smug"), F("pip", "shock", "w3")], fx=[PIPGOLD(0, 4.0)], life=[0, 0],
@@ -110,15 +110,15 @@ b("The dragon roared so hard the whole mountain shook. Then it laughed.", set=GV
       F("pip", "terror", "w2"), F("aren", "shock", "w9"), F("pip", "joy", "w10")],
   fx=[PIPGOLD(0, 5.0), dict(kind="aura", at="w2", **{"from": [0, DY + 3]}, z=DZ + 13, color="#ff9a3a", dur=1.6, size=3.0)],
   life=[0, 0], sfx=[["thud", "w2", 1.0], ["rise", "w3", 0.8], ["boing", "w10", 0.5]],
-  shots=[prop("dhead", "close", 0, az=0, h="ground", crash=True, shake=["w2", "w8"]), prop("mount", "wide", "w5", az=0, h="ground", shake=["w5", "w8"]),
-         prop("dhead", "medium", "w9", az=10, h="ground")])
+  shots=[prop("dhead", "medium", 0, az=0, h="chest", crash=True, shake=["w2", "w8"]), prop("mount", "wide", "w5", az=0, h="ground", shake=["w5", "w8"]),
+         prop("dhead", "medium", "w9", az=10, h="chest")])
 # 12 choose: the gold or the boy
 b("Correct. Now choose. Take all the gold you can carry, or save the boy.", set=GV, look=LK, place={"aren": [0, 4, 180], "pip": PIPAT + [-130]},
   turkeys=[DRAG("angry", pitch_keys=[[0, 0], ["w3", -10]])], frames=[DHEAD, MOUNT],
   do=[F("aren", "shock", 0), dict(who="aren", do="look", nod=-25, at=0.2), F("aren", "worried", "w8"), F("pip", "teary", "w12")],
   fx=[PIPGOLD(0, 5.0)], signs=[SIGN("GOLD", pos=[-6, -18, 14], show="w6", color="#facc15", size=1.1), SIGN("PIP", over="pip", show="w11", color="#7ad0ff", size=0.8)],
   life=[0, 0], sfx=[["ding", "w6", 0.4]],
-  shots=[prop("dhead", "medium", 0, az=0, h="ground"), prop("mount", "wide", "w4", az=0, h="chest", orbit=18), sh("pip", "close", "chest", -130, "w11")])
+  shots=[prop("dhead", "medium", 0, az=0, h="chest"), prop("mount", "wide", "w4", az=0, h="chest", orbit=18), sh("pip", "close", "chest", -130, "w11")])
 # 13 Aren chooses Pip: rift magic from his hand, the gold cracks off
 b("Aren didn't even look at the gold. He raised his hand, and purple rift magic exploded over Pip. The gold cracked like an eggshell and fell away.",
   set=GV, look=LK, place={"aren": [1.5, 5, -90], "pip": PIPAT + [90]}, turkeys=[DRAG("angry")],
@@ -150,7 +150,7 @@ b("I'm... I'm real again!", set=GVF, look="ct_dusk", place={"pip": [3.2, 4, 90],
 b("A thousand years, and no one ever chose a person over gold. Take this.", set=GVF, look="ct_dusk",
   place={"aren": [0, 4, 180], "pip": [4, 5.5, -160]}, turkeys=[DRAG("happy", pitch_keys=[[0, 0], ["w8", -6], ["w12", -16]])], frames=[DHEAD],
   do=[F("aren", "shock", 0), dict(who="aren", do="look", nod=-25, at=0.2), F("aren", "happy", "w9"), F("pip", "happy", 0)],
-  life=[0, 0], shots=[prop("dhead", "medium", 0, az=0, h="ground"), sh("aren", "close", "chest", 180, "w6"), prop("dhead", "close", "w10", az=0, h="ground")])
+  life=[0, 0], shots=[prop("dhead", "medium", 0, az=0, h="chest"), sh("aren", "close", "chest", 180, "w6"), prop("dhead", "medium", "w10", az=0, h="chest")])
 # 17 the coin with old Aren's face
 b("The dragon dropped one coin into Aren's hand. On the coin was a face. Aren's face. But old.", set=GVF, look=LK,
   place={"aren": [0, 4, 0], "pip": [3, 4.5, -60]}, turkeys=[DRAG("happy")],

@@ -582,13 +582,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     },
     {
@@ -655,7 +655,7 @@
     {
      "on": "prop:dhead",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "at": "w4",
      "az": 0,
      "world_az": true,
@@ -719,13 +719,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     }
    ],
@@ -783,7 +783,7 @@
     {
      "on": "prop:dhead",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "at": 0,
      "az": 0,
      "world_az": true
@@ -798,21 +798,21 @@
     },
     {
      "on": "prop:dhead",
-     "size": "close",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "at": "w10",
      "az": 10,
      "world_az": true
     },
     {
      "on": {
-      "x": 0,
-      "y": -6
+      "x": -3,
+      "y": -8
      },
      "size": "wide",
      "height": "chest",
      "at": "w15",
-     "az": 0,
+     "az": -30,
      "orbit": -20
     }
    ]
@@ -1252,13 +1252,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     }
    ],
@@ -1319,8 +1319,8 @@
    "shots": [
     {
      "on": "prop:dhead",
-     "size": "close",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "at": 0,
      "az": 0,
      "world_az": true,
@@ -1349,7 +1349,7 @@
     "pip": [
      6.5,
      3.5,
-     -120
+     140
     ]
    },
    "turkeys": [
@@ -1473,7 +1473,7 @@
     {
      "size": "close",
      "height": "chest",
-     "az": -120,
+     "az": 140,
      "at": "w4",
      "world_az": true,
      "on": "pip"
@@ -1707,13 +1707,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     },
     {
@@ -1813,8 +1813,8 @@
    "shots": [
     {
      "on": "prop:dhead",
-     "size": "close",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "at": 0,
      "az": 0,
      "world_az": true,
@@ -1839,7 +1839,7 @@
     {
      "on": "prop:dhead",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "at": "w9",
      "az": 10,
      "world_az": true
@@ -1891,13 +1891,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     },
     {
@@ -1985,7 +1985,7 @@
     {
      "on": "prop:dhead",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "at": 0,
      "az": 0,
      "world_az": true
@@ -2608,13 +2608,13 @@
      "name": "dhead",
      "pos": [
       0,
-      -22.8,
-      16.0
+      -22.5,
+      18.2
      ],
      "size": [
-      6,
-      6,
-      6
+      8,
+      8,
+      8
      ]
     }
    ],
@@ -2652,7 +2652,7 @@
     {
      "on": "prop:dhead",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "at": 0,
      "az": 0,
      "world_az": true
@@ -2667,8 +2667,8 @@
     },
     {
      "on": "prop:dhead",
-     "size": "close",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "at": "w10",
      "az": 0,
      "world_az": true
