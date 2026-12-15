@@ -30,30 +30,30 @@ RAIN = lambda ts: [dict(kind="bolt", at=t, **{"from": [x, y]}, z=40, to=[x, y], 
 
 # 0 hook: the gold river falls into one empty bag
 b("The river of gold fell out of the sky and landed in the middle of the city. Right into one empty bag.", set=MC, look="ct_dark",
-  place={"mayor": [0, -4, 0], "kai": [-6, 3, 30], "mia": [6, 4, -30]},
+  place={"mayor": [-3.5, -3, 0], "kai": [-6, 3, 30], "mia": [6, 4, -30]},
   do=[dict(who="mayor", do="hold", item="money_bag", at=0), P("mayor", "hold_forward", 0.1, face="smug", keep=True), F("kai", "shock", 0.3), F("mia", "shock", 0.4)],
-  fx=[dict(kind="bolt", at=0, **{"from": [0, -10]}, z=45, to=[0, -4], z_to=2, color=GOLD, dur=3.0, size=1.4, impact=False),
-      dict(kind="bolt", at="w10", **{"from": [2, -10]}, z=45, to=[0, -4], z_to=2, color=GOLD, dur=2.0, size=1.0, impact=False)],
+  fx=[dict(kind="bolt", at=0, **{"from": [0, -10]}, z=45, to=[-3.5, -3], z_to=2, color=GOLD, dur=3.0, size=1.4, impact=False),
+      dict(kind="bolt", at="w10", **{"from": [2, -10]}, z=45, to=[-3.5, -3], z_to=2, color=GOLD, dur=2.0, size=1.0, impact=False)],
   life=[2, 1], sfx=[["rise", 0, 0.9], ["thud", "w14", 0.6]],
-  shots=[spot(0, -4, "wide", "chest", az=0, tilt=-16), spot(0, -4, "wide", "high", at="w8", az=0), sh("mayor", "medium", "chest", 0, "w15")])
+  shots=[spot(-3.5, -3, "wide", "chest", az=0, tilt=-16), spot(-3.5, -3, "wide", "high", at="w8", az=0), sh("mayor", "medium", "chest", 0, "w15")])
 # 1 the mayor of Aurelis, smiling
-b("The man holding the bag was the mayor of Aurelis. And he was smiling.", set=MC, look="ct_dark", place={"mayor": [0, -4, 0], **PL},
+b("The man holding the bag was the mayor of Aurelis. And he was smiling.", set=MC, look="ct_dark", place={"mayor": [-3.5, -3, 0], **PL},
   turkeys=[WINGS(flap=0.8, flap_amp=8), DWINGS()],
   do=[dict(who="mayor", do="hold", item="money_bag", at=0), F("mayor", "smug", "w10"), F("me", "sus", 0), F("ren", "angry", "w9"), F("dad", "worried", "w9")],
   signs=[SIGN("MAYOR", over="mayor", show="w7", hide="w10", color=GOLD, size=0.7)], life=[2, 1],
   shots=[sh("mayor", "close", "chest", 0, 0), sh("me", "close", "chest", 180, "w6"), sh("mayor", "xclose", "chest", 10, "w10")])
 # 2 mayor: you just paid for my new body
-b("Thank you, children. You just paid for my new body.", set=MC, look="ct_dark", place={"mayor": [0, -4, 0], **PL}, turkeys=[WINGS(flap=0.8, flap_amp=8), DWINGS()],
+b("Thank you, children. You just paid for my new body.", set=MC, look="ct_dark", place={"mayor": [-3.5, -3, 0], **PL}, turkeys=[WINGS(flap=0.8, flap_amp=8), DWINGS()],
   do=[T("mayor", None, "smug"), dict(who="mayor", do="hold", item="money_bag", at=0), P("mayor", "both_arms_up", "w6", face="smug")],
   fx=[dict(kind="aura", at="w6", **{"from": "mayor"}, color=GOLD, dur=1.6, size=1.2, sfx="whoosh")], life=[2, 1],
   shots=[sh("mayor", "close", "chest", 0, 0), sh("mayor", "medium", "chest", 20, "w6")])
 # 3 coins crawl up his arms; skin to gold; he grows taller than the houses
 b("Every coin crawled up his arms. His skin turned to gold. And he grew. Taller than the houses.", set=MC, look="ct_dark",
-  place={"mayor": [0, -4, 0], **PL}, turkeys=[WINGS(flap=1.6, flap_amp=16), DWINGS(), GIANT(show="w10", scale_keys=[["w10", 0.15], ["w13", 0.6], ["w16", 1.0]])],
+  place={"mayor": [-3.5, -3, 0], **PL}, turkeys=[WINGS(flap=1.6, flap_amp=16), DWINGS(), GIANT(show="w10", scale_keys=[["w10", 0.45], ["w13", 0.75], ["w16", 1.0]])],
   frames=[GFR],
   do=[dict(who="mayor", do="hold", item="money_bag", at=0), P("mayor", "both_arms_up", 0, face="smug", keep=True), dict(who="mayor", do="hide", at="w10"),
       F("me", "shock", "w4"), F("ren", "terror", "w11"), F("dad", "terror", "w12"), dict(who="me", do="backwards", dist=2, at="w13")],
-  fx=[dict(kind="aura", at=0.2, **{"from": "mayor"}, color=GOLD, dur=2.4, size=1.0), dict(kind="aura", at="w9", **{"from": [0, -4]}, z=3, color=GOLD, dur=2.0, size=3.0, sfx="whoosh")],
+  fx=[dict(kind="aura", at=0.2, **{"from": "mayor"}, color=GOLD, dur=2.4, size=1.0), dict(kind="aura", at="w9", **{"from": [-3.5, -3]}, z=3, color=GOLD, dur=2.0, size=3.0, sfx="whoosh")],
   life=[2, 1], sfx=[["rise", 0.2, 0.8], ["thud", "w13", 0.9], ["thud", "w16", 1.0]],
   shots=[sh("mayor", "close", "chest", 0, 0), sh("me", "close", "chest", 180, "w4"), prop("gfr", "medium", "w10", az=0, h="ground", tilt=-12, shake=["w13", "w17"]), sh("me", "close", "chest", 150, "w14")])
 # 4 Ren: he's the one who paid my dad to stay away
@@ -107,7 +107,7 @@ b("The gold exploded into coins. And rained down on every family the mayor had e
   life=[3, 1], sfx=[["sparkle", 0.2, 0.9], ["ding", "w5", 0.5], ["ding", "w7", 0.5]],
   shots=[spot(0, 0, "wide", "high", az=0), sh("mia", "close", "chest", 0, "w6"), spot(0, 3, "wide", "chest", at="w9", az=0, orbit=12)])
 # 11 the mayor, small again, sitting in the street with an empty bag
-b("The mayor was small again. Sitting in the street. Holding an empty bag.", set=MC, look="ct_dusk", place={"mayor": [0, -2, 0], "me": [-2.5, 2.5, 160], "ren": [2, 3, -160]},
+b("The mayor was small again. Sitting in the street. Holding an empty bag.", set=MC, look="ct_dusk", place={"mayor": [-3.5, -1, 0], "me": [1.5, 3, 140], "ren": [4.5, 3.5, -170]},
   turkeys=[WINGS(flap=0.8, flap_amp=8)],
   do=[dict(who="mayor", do="fall_back", at=0.1), F("mayor", "teary", 0.4), dict(who="mayor", do="hold", item="money_bag", at="w8"), F("me", "smug", 0), F("ren", "angry", 0)],
   life=[2, 1], sfx=[["thud", 0.3, 0.6]],
