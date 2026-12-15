@@ -946,13 +946,22 @@ def cake_one(k):
     k.sphere(0.08, (0, 0, 1.12), "#ffd36a", scale=(1, 1, 1.6), emit=10.0)
 
 
+def red_crown(k):
+    """MONEY TOWER ep4: the little red crown (a band with five spikes and gems), glowing faintly red."""
+    k.cyl(0.42, 0.28, (0, 0, 0.14), "#c41a24", rough=0.3, emit=0.6)
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        k.box((0.16, 0.16, 0.34), (math.cos(a) * 0.36, math.sin(a) * 0.36, 0.42), "#d8222c", rough=0.3, emit=0.6)
+        k.sphere(0.07, (math.cos(a) * 0.36, math.sin(a) * 0.36, 0.62), "#ffd257", emit=2.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge gold_coin bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock red_crown").split()}
 
 
 def build(name, parent=None):
