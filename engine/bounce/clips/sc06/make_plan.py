@@ -21,18 +21,18 @@ WINGS = lambda show="w0", **k: {**dict(id="wings", at="ren", trail="ren", style=
 DWINGS = lambda **k: {**dict(id="dwings", at="dad", trail="dad", style="wings", scale=0.9, flap=0.3, flap_amp=4, flap_base=8), **k}
 TOMB, PAL, MC = "ct_soultomb", "ct_cloudpalace", "ct_magiccity"
 RED, ORANGE, GOLD, GREY = "#ff2a3a", "#ff7a1a", "#ffd23a", "#9aa0aa"
-DY, DZ, DS = -44, 6.0, 1.4
+DX, DY, DZ, DS = 4, -40, 6.0, 1.4
 
 
 def DRAG(mood="angry", **k):
-    d = {"id": "drag_" + mood, "at": [0, DY, 0], "style": "golddragon:" + mood, "scale": DS, "z": DZ, "hover": 0.6,
+    d = {"id": "drag_" + mood, "at": [DX, DY, 0], "style": "golddragon:" + mood, "scale": DS, "z": DZ, "hover": 0.6,
          "pitch_keys": [[0, 0], [1.5, -6], [3.0, 3], [4.5, -5], [6.0, 2], [8, -4], [10, 2], [12, -3]]}
     d.update(k)
     return d
 
 
 THRONE = dict(name="throne", pos=[0, -24, 6], size=[14, 8, 12])
-DHEAD = dict(name="dhead", pos=[0, DY + 2, DZ + 9.5], size=[10, 9, 10])
+DHEAD = dict(name="dhead", pos=[DX, DY + 2, DZ + 9.5], size=[10, 9, 10])
 DAD = [0, -16.5]
 RAIN = lambda ts: [dict(kind="bolt", at=t, **{"from": [x, y]}, z=28, to=[x, y], z_to=0.3, color=GOLD, dur=0.9, size=0.5, impact=False)
                    for t, (x, y) in ts]
@@ -93,13 +93,13 @@ b("Then the clouds roared. A golden dragon. The palace guard.", set=PAL, look="c
   turkeys=[DWINGS(), WINGS(flap=1.6, flap_amp=16), DRAG(z_keys=[[0, -20], ["w4", DZ]])], frames=[DHEAD], fx=CHAINS,
   do=[F("me", "terror", 0.3), F("ren", "terror", 0.4), F("dad", "terror", 0.5), dict(who="me", do="backwards", dist=2, at="w2")],
   life=[0, 0], sfx=[["rise", 0, 1.0], ["thud", "w4", 0.9]],
-  shots=[spot(0, -14, "wide", "chest", az=0, tilt=-14, shake=[0, 1.2]), prop("dhead", "medium", "w5", az=0, h="ground", crash=True)])
+  shots=[spot(0, -14, "wide", "chest", az=0, tilt=-14, shake=[0, 1.2]), prop("dhead", "medium", "w5", az=0, h="ground")])
 # 8 pay a million coins or he stays forever
 b("Pay one million coins, it roared, or he stays here forever.", set=PAL, look="ct_dark",
   place={"dad": DAD + [0], "ren": [0.5, -12.5, 180], "me": [-3.5, -10, 160]},
   turkeys=[DWINGS(), WINGS(flap=1.2, flap_amp=12), DRAG(pitch_keys=[[0, 0], ["w1", -12], ["w5", 4], ["w8", -10]])], frames=[DHEAD], fx=CHAINS,
   do=[F("me", "shock", 0), F("ren", "terror", 0)],
-  signs=[SIGN("1,000,000", pos=[0, DY + 1, DZ + 18], show="w1", color=GOLD, size=1.4)], life=[0, 0], sfx=[["thud", 0, 0.7], ["ding", "w1", 0.6]],
+  signs=[SIGN("1,000,000", pos=[DX, DY + 1, DZ + 18], show="w1", color=GOLD, size=1.4)], life=[0, 0], sfx=[["thud", 0, 0.7], ["ding", "w1", 0.6]],
   shots=[prop("dhead", "medium", 0, az=0, h="ground"), sh("me", "close", "chest", 160, "w6")])
 # 9 me: no million coins, but fire
 b("I don't have a million coins. But I have fire.", set=PAL, look="ct_dark", place={"dad": DAD + [0], "ren": [0.5, -12.5, 180], "me": [-3.5, -10, 160]},
@@ -121,14 +121,14 @@ b("The dragon dived at us. And Ren flew straight at it, with red light from both
   turkeys=[DWINGS(flap=0.6, flap_amp=8), WINGS(flap=2.4, flap_amp=24), DRAG(pitch_keys=[[0, 0], [0.5, 14], ["w5", 6], ["w10", -10]], z_keys=[[0, DZ], ["w4", DZ - 2]])],
   frames=[DHEAD],
   do=[F("me", "terror", 0), dict(who="ren", do="fly", to=[0.5, -20], height=12, at="w5", until="end", land=False), P("ren", "both_arms_up", "w9", face="redeyes", keep=True)],
-  fx=[dict(kind="bolt", at="w11", **{"from": "ren"}, to=[0, DY + 1], z_to=DZ + 12, color=RED, dur=1.4, size=2.2)],
+  fx=[dict(kind="bolt", at="w11", **{"from": "ren"}, to=[DX, DY + 1], z_to=DZ + 10, color=RED, dur=1.4, size=2.2)],
   life=[0, 0], sfx=[["rise", 0, 0.9], ["whoosh", "w5", 0.8], ["thud", "w12", 1.0]],
   shots=[prop("dhead", "medium", 0, az=0, h="ground", crash=True), spot(0, -8, "wide", "chest", at="w5", az=0, tilt=-10), sh("ren", "medium", "chest", 160, "w10", fx=True)])
 # 11 the dragon fell back into the clouds
 b("The dragon fell back into the clouds. And it didn't come back.", set=PAL, look="ct_mystery",
   place={"dad": DAD + [0], "me": [-3.5, -10, 160]}, turkeys=[DWINGS(), DRAG(z_keys=[[0, DZ], ["w5", -30]], pitch_keys=[[0, 0], ["w5", 25]])],
   do=[F("me", "shock", 0), F("me", "joy", "w8"), F("dad", "shock", 0)],
-  fx=[dict(kind="aura", at=0.2, **{"from": [0, DY]}, z=DZ + 10, color=RED, dur=1.4, size=3.0, sfx="whoosh")],
+  fx=[dict(kind="aura", at=0.2, **{"from": [DX, DY]}, z=DZ + 10, color=RED, dur=1.4, size=3.0, sfx="whoosh")],
   life=[0, 0], sfx=[["thud", "w5", 0.9]],
   shots=[spot(0, -14, "wide", "chest", az=0, tilt=-12), sh("me", "close", "chest", 160, "w8")])
 # 12 Dad: I'm sorry, son, they paid me to forget you

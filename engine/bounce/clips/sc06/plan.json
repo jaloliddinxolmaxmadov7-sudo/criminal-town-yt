@@ -1393,8 +1393,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -1451,8 +1451,8 @@
     {
      "name": "dhead",
      "pos": [
-      0,
-      -42,
+      4,
+      -38,
       15.5
      ],
      "size": [
@@ -1561,8 +1561,7 @@
      "height": "ground",
      "at": "w5",
      "az": 0,
-     "world_az": true,
-     "crash": true
+     "world_az": true
     }
    ]
   },
@@ -1612,8 +1611,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -1644,8 +1643,8 @@
     {
      "name": "dhead",
      "pos": [
-      0,
-      -42,
+      4,
+      -38,
       15.5
      ],
      "size": [
@@ -1710,8 +1709,8 @@
      "size": 1.4,
      "color": "#ffd23a",
      "pos": [
-      0,
-      -43,
+      4,
+      -39,
       24.0
      ]
     }
@@ -1797,8 +1796,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -1970,8 +1969,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -2200,8 +2199,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -2242,8 +2241,8 @@
     {
      "name": "dhead",
      "pos": [
-      0,
-      -42,
+      4,
+      -38,
       15.5
      ],
      "size": [
@@ -2287,10 +2286,10 @@
      "at": "w11",
      "from": "ren",
      "to": [
-      0,
-      -43
+      4,
+      -39
      ],
-     "z_to": 18.0,
+     "z_to": 16.0,
      "color": "#ff2a3a",
      "dur": 1.4,
      "size": 2.2
@@ -2380,8 +2379,8 @@
     {
      "id": "drag_angry",
      "at": [
-      0,
-      -44,
+      4,
+      -40,
       0
      ],
      "style": "golddragon:angry",
@@ -2435,8 +2434,8 @@
      "kind": "aura",
      "at": 0.2,
      "from": [
-      0,
-      -44
+      4,
+      -40
      ],
      "z": 16.0,
      "color": "#ff2a3a",
