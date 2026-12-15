@@ -1,0 +1,2020 @@
+{
+ "cine": true,
+ "cast": {
+  "aren": "criminal",
+  "mia": "mia",
+  "jax": "jax",
+  "tess": "tess",
+  "kai": "kai",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "Aren stepped through the little door with the number five. And fell into a world made of sand.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     -3,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "run",
+     "to": [
+      -3,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "turn": 40,
+     "at": "w12"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      -3,
+      3
+     ],
+     "z": 8,
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.6,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "sparkle",
+     "at": "w11",
+     "from": [
+      -3,
+      3
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "show": 0,
+     "size": 1.2,
+     "color": "#ffcf6a",
+     "pos": [
+      -3,
+      3,
+      10
+     ],
+     "hide": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w11",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": -3,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w10",
+     "world_az": true,
+     "az": 200
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w13",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Here, the sand was alive. It moved like water. And it swallowed anything that stood still.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     -3,
+     3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_bag",
+     "name": "bag",
+     "pos": [
+      2,
+      0,
+      0.75
+     ],
+     "hide": "w12"
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -25,
+     "at": "w3"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w12"
+    },
+    {
+     "who": "aren",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": "w3",
+     "from": [
+      0,
+      -2
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 1.4
+    },
+    {
+     "kind": "sparkle",
+     "at": "w6",
+     "from": [
+      3,
+      2
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.2,
+     "size": 1.4
+    },
+    {
+     "kind": "sparkle",
+     "at": "w12",
+     "from": [
+      2,
+      0
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.5,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w12",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "high",
+     "at": "w4",
+     "world_az": true,
+     "az": 200
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w10",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "So everyone in this world kept running. Forever.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     -3,
+     3,
+     0
+    ],
+    "mia": [
+     -14,
+     -2,
+     -90
+    ],
+    "jax": [
+     -17,
+     -6,
+     -90
+    ],
+    "tess": [
+     -16,
+     9,
+     -90
+    ],
+    "kai": [
+     -19,
+     12.5,
+     -90
+    ],
+    "theo": [
+     -13,
+     16,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      14,
+      -2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      12,
+      -6
+     ],
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      16,
+      9
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      11,
+      12.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      15,
+      16
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.5
+    ],
+    [
+     "thud",
+     1.2,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": "w5",
+     "world_az": true,
+     "follow": true,
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "text": "Then the ground rose up. A golem made of sand, as tall as a building.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ],
+    "mia": [
+     -14,
+     -2,
+     -90
+    ],
+    "jax": [
+     -17,
+     -6,
+     -90
+    ]
+   },
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      7
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "z_keys": [
+      [
+       0,
+       -14
+      ],
+      [
+       "w4",
+       0
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.5
+      ],
+      [
+       "w6",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      14,
+      -2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      12,
+      -6
+     ],
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    },
+    {
+     "who": "aren",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0.3,
+     "from": [
+      0,
+      -9
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 2.0,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     "w4",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0.2,
+      1.8
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w8",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "ground",
+     "at": "w11",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Stop running, little walker. Pay the toll.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      7
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w2",
+       -10
+      ],
+      [
+       "w5",
+       5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOLL",
+     "show": "w5",
+     "size": 1.0,
+     "color": "#ffcf6a",
+     "pos": [
+      0,
+      -9,
+      16
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w4",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "What toll?",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 0.1,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "One year of your life. Or a mountain of gold.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      7
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       12
+      ],
+      [
+       "w6",
+       -8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 YEAR",
+     "show": "w1",
+     "size": 0.8,
+     "color": "#9ad8ff",
+     "pos": [
+      -4,
+      -9,
+      14
+     ]
+    },
+    {
+     "text": "$$$",
+     "show": "w7",
+     "size": 0.9,
+     "color": "#4ade80",
+     "pos": [
+      4,
+      -9,
+      14
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.5
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Aren had no gold. And he had already lost too many years.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "sad"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "teary",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "aren",
+     "color": "#9ad8ff",
+     "dur": 1.0,
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 230,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "So he did the one thing nobody in this world dared to do. He stood still.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ],
+    "mia": [
+     -14,
+     -2,
+     -90
+    ],
+    "jax": [
+     -17,
+     -6,
+     -90
+    ],
+    "tess": [
+     -16,
+     9,
+     -90
+    ],
+    "kai": [
+     -19,
+     12.5,
+     -90
+    ],
+    "theo": [
+     -13,
+     16,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      14,
+      -2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      12,
+      -6
+     ],
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      16,
+      9
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      11,
+      12.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      15,
+      16
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w11",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": "w12",
+     "from": [
+      2,
+      6
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.6,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w12",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w8",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "high",
+     "at": "w12",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "The sand pulled him down. And under the desert was a hidden city of gold. Every runner's lost treasure, piled up for a hundred years.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     9,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      -5,
+      -4,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      4,
+      -5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -8,
+      0,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      7,
+      1,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -3,
+      -8,
+      0.75
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -9,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": 0.4
+    },
+    {
+     "who": "aren",
+     "do": "walk",
+     "to": [
+      0,
+      5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      0,
+      9
+     ],
+     "z": 0.2,
+     "color": "#d9b56a",
+     "dur": 1.4,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "rise",
+     "w5",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "orbit": 16
+    },
+    {
+     "on": "prop:mount",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w19",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Aren paid the golem's toll in one minute. Then he opened a rift for every runner in the desert.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ],
+    "mia": [
+     -14,
+     -2,
+     -90
+    ],
+    "jax": [
+     -17,
+     -6,
+     -90
+    ],
+    "tess": [
+     -16,
+     9,
+     -90
+    ],
+    "kai": [
+     -19,
+     12.5,
+     -90
+    ],
+    "theo": [
+     -13,
+     16,
+     -90
+    ]
+   },
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      7
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "golem",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w4",
+       10
+      ],
+      [
+       "w7",
+       0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_pile",
+     "name": "toll",
+     "pos": [
+      5,
+      -8,
+      0
+     ],
+     "show": 0.3
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      14,
+      -2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      12,
+      -6
+     ],
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      16,
+      9
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      11,
+      12.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      15,
+      16
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w8",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": "aren",
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.2,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w12",
+     "from": [
+      -6,
+      -2
+     ],
+     "z": 0.3,
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w13",
+     "from": [
+      6,
+      6
+     ],
+     "z": 0.3,
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w14",
+     "from": [
+      -4,
+      12
+     ],
+     "z": 0.3,
+     "color": "#9a5bff",
+     "dur": 1.6,
+     "size": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "PAID",
+     "show": "w4",
+     "size": 1.0,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -9,
+      15
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.7
+    ],
+    [
+     "rise",
+     "w8",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w8",
+     "world_az": true,
+     "fx": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w12",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "For the first time in a hundred years, they stopped running.",
+   "set": "ct_desert",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     2,
+     6,
+     180
+    ],
+    "mia": [
+     -6,
+     -1,
+     30
+    ],
+    "jax": [
+     5,
+     -2,
+     -30
+    ],
+    "tess": [
+     -7,
+     7,
+     60
+    ],
+    "kai": [
+     6,
+     8,
+     -60
+    ],
+    "theo": [
+     1,
+     10,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.4,
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0.3,
+     "face": "teary"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.5,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": 0.3
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.7
+    ],
+    [
+     "ding",
+     "w8",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 14
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 60,
+     "at": "w5",
+     "world_az": true,
+     "on": "tess"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "But in the gold, Aren found a coin. Number six. With his own face on it.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w5"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "show": "w8",
+     "size": 0.9,
+     "color": "#ffcf6a",
+     "pos": [
+      0,
+      3.5,
+      4.2
+     ]
+    },
+    {
+     "text": "AREN",
+     "show": "w12",
+     "size": 0.6,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      3.5,
+      5.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.6
+    ],
+    [
+     "thud",
+     "w12",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Who is making coins with Aren's face? Comment below.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     5,
+     180
+    ]
+   },
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "turn": 30,
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w7"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": "aren",
+     "color": "#9a5bff",
+     "dur": 1.2,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHO?",
+     "show": "w3",
+     "size": 1.2,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -20,
+      10
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:mount",
+     "size": "medium",
+     "height": "chest",
+     "at": 1.4,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 2.8,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 190,
+     "at": 4.2,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  }
+ ]
+}
