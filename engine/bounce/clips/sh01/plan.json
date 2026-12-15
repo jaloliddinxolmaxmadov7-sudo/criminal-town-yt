@@ -1,0 +1,2975 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "shadow": "criminal",
+  "s1": "criminal",
+  "s2": "criminal",
+  "s3": "criminal",
+  "s4": "criminal",
+  "kai": "kai",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, your shadow goes to work for you. And every night, it brings home your paycheck.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -3,
+     7,
+     180
+    ],
+    "shadow": [
+     3,
+     -6,
+     0
+    ],
+    "kai": [
+     6,
+     3,
+     -120
+    ],
+    "mia": [
+     -7,
+     2,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "walk",
+     "to": [
+      0.5,
+      6.8
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      8,
+      -2
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w14",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHADOW BANK",
+     "show": 0,
+     "size": 1.1,
+     "color": "#b48cff",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    },
+    {
+     "text": "PAYCHECK",
+     "show": "w14",
+     "size": 0.7,
+     "color": "#4ade80",
+     "over": "shadow"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.5
+    ],
+    [
+     "ding",
+     "w14",
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "bsign",
+     "pos": [
+      0,
+      -16.4,
+      8
+     ],
+     "size": [
+      14,
+      1,
+      6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -6
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 10
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w13",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Mine was the hardest worker in town. Three jobs. Never late. Never tired.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "shadow": [
+     -2,
+     -3,
+     -40
+    ],
+    "me": [
+     -9,
+     9,
+     135
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "walk",
+     "to": [
+      5,
+      5
+     ],
+     "at": 0.2,
+     "run": true
+    },
+    {
+     "who": "shadow",
+     "do": "hold",
+     "item": "homework",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w9",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 JOBS",
+     "show": "w7",
+     "size": 0.8,
+     "color": "#ffcf6a",
+     "over": "shadow",
+     "hide": "w9"
+    },
+    {
+     "text": "NEVER LATE",
+     "show": "w9",
+     "size": 0.7,
+     "color": "#4ade80",
+     "over": "shadow",
+     "hide": "w11"
+    },
+    {
+     "text": "NEVER TIRED",
+     "show": "w11",
+     "size": 0.7,
+     "color": "#4ade80",
+     "over": "shadow"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.5
+    ],
+    [
+     "ding",
+     "w9",
+     0.5
+    ],
+    [
+     "ding",
+     "w11",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "shadow"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": "w7",
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 135,
+     "at": "w11",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Every shadow in this town works for the same place. The Shadow Bank.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "s1": [
+     -6,
+     8,
+     180
+    ],
+    "s2": [
+     5,
+     9,
+     180
+    ],
+    "s3": [
+     -3,
+     12,
+     180
+    ],
+    "s4": [
+     7,
+     13,
+     180
+    ],
+    "me": [
+     -9,
+     5,
+     120
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s4",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s1",
+     "do": "walk",
+     "to": [
+      -3,
+      -8
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "s2",
+     "do": "walk",
+     "to": [
+      3,
+      -8
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "s3",
+     "do": "walk",
+     "to": [
+      -2,
+      -6
+     ],
+     "at": 0.5
+    },
+    {
+     "who": "s4",
+     "do": "walk",
+     "to": [
+      4,
+      -6
+     ],
+     "at": 0.7
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHADOW BANK",
+     "show": 0,
+     "size": 1.1,
+     "color": "#b48cff",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "bsign",
+     "pos": [
+      0,
+      -16.4,
+      8
+     ],
+     "size": [
+      14,
+      1,
+      6
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w9",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "orbit": 10
+    },
+    {
+     "on": "prop:bsign",
+     "size": "wide",
+     "height": "chest",
+     "at": "w9",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "But one night, my shadow didn't come home.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -3,
+     7,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 40,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00 AM",
+     "show": 0,
+     "size": 0.6,
+     "color": "#ffffff",
+     "pos": [
+      -3,
+      7,
+      8.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I followed its trail across the whole city, all the way down to the bank's vault.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -3,
+     10,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -3,
+      -9
+     ],
+     "at": 0.3,
+     "run": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.1,
+     "from": [
+      -3,
+      12
+     ],
+     "z": 0.1,
+     "to": [
+      -3,
+      -14
+     ],
+     "z_to": 0.1,
+     "color": "#9a5bff",
+     "dur": 4.0,
+     "size": 0.35,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHADOW BANK",
+     "show": 0,
+     "size": 1.1,
+     "color": "#b48cff",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "bsign",
+     "pos": [
+      0,
+      -16.4,
+      8
+     ],
+     "size": [
+      14,
+      1,
+      6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.5
+    ],
+    [
+     "rise",
+     "w12",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:bsign",
+     "size": "wide",
+     "height": "chest",
+     "at": "w12",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Inside was a mountain of paychecks. And hundreds of shadows, in chains.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     8,
+     180
+    ],
+    "s1": [
+     -7,
+     -9,
+     90
+    ],
+    "s2": [
+     7,
+     -9,
+     -90
+    ],
+    "s3": [
+     -7,
+     -4,
+     90
+    ],
+    "s4": [
+     7,
+     -4,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -2.5,
+      5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s4",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s1",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w8",
+     "face": "teary"
+    },
+    {
+     "who": "s2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "redeyes"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s1",
+     "to": [
+      -10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 4.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s2",
+     "to": [
+      10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 4.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s3",
+     "to": [
+      -10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 4.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s4",
+     "to": [
+      10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 4.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w3",
+     "size": 1.0,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      -20,
+      9
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -8
+    },
+    {
+     "on": "prop:mount",
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "az": 0,
+     "world_az": true,
+     "orbit": 10
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": "w8",
+     "world_az": true,
+     "on": "s1"
+    }
+   ]
+  },
+  {
+   "text": "And there was mine. Crying.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     4,
+     180
+    ],
+    "shadow": [
+     2,
+     -3,
+     30
+    ],
+    "s1": [
+     -7,
+     -9,
+     90
+    ],
+    "s2": [
+     7,
+     -9,
+     -90
+    ],
+    "s3": [
+     -7,
+     -4,
+     90
+    ],
+    "s4": [
+     7,
+     -4,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "teary"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s4",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "shadow",
+     "to": [
+      4.5,
+      -5
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s1",
+     "to": [
+      -10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s2",
+     "to": [
+      10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s3",
+     "to": [
+      -10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s4",
+     "to": [
+      10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 2.0,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w3",
+     "world_az": true,
+     "on": "shadow"
+    }
+   ]
+  },
+  {
+   "text": "They don't pay us. They keep it all. And they never let us go home.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "shadow": [
+     1.8,
+     -3,
+     90
+    ],
+    "me": [
+     -1.8,
+     -3,
+     -90
+    ],
+    "s1": [
+     -7,
+     -9,
+     90
+    ],
+    "s2": [
+     7,
+     -9,
+     -90
+    ],
+    "s3": [
+     -7,
+     -4,
+     90
+    ],
+    "s4": [
+     7,
+     -4,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "worried"
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "teary",
+     "at": "w9"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s4",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "shadow",
+     "to": [
+      4.5,
+      -5
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 4.2,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 25,
+     "at": "w9",
+     "world_az": true,
+     "on": "shadow"
+    }
+   ]
+  },
+  {
+   "text": "Then the Shadow Banker stood up.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "shadow": [
+     1.8,
+     -3,
+     90
+    ],
+    "me": [
+     -1.8,
+     -3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -14,
+      7
+     ],
+     "size": [
+      14,
+      8,
+      14
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -14,
+      11.0
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 0.85,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "z_keys": [
+      [
+       0,
+       -8
+      ],
+      [
+       "w3",
+       0
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.6
+      ],
+      [
+       "w4",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -6,
+     "shake": [
+      0.3,
+      1.6
+     ]
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "You want your shadow back? Then work for me. Forever.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "shadow": [
+     3,
+     -4,
+     90
+    ],
+    "me": [
+     -1.5,
+     -3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -14,
+      7
+     ],
+     "size": [
+      14,
+      8,
+      14
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -14,
+      11.0
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 0.85,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w2",
+       -8
+      ],
+      [
+       "w6",
+       4
+      ],
+      [
+       "w8",
+       -12
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORK FOREVER",
+     "show": "w6",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      -10,
+      14
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": "w8",
+     "az": 10,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "No deal.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "shadow": [
+     3,
+     -4,
+     90
+    ],
+    "me": [
+     -1.5,
+     -3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 0.85,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": 0.1,
+     "face": "furious"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I lit a single match. Every shadow in the vault stretched toward the light, and their chains snapped.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.5,
+     1,
+     180
+    ],
+    "shadow": [
+     1.5,
+     -3.5,
+     90
+    ],
+    "s1": [
+     -7,
+     -9,
+     90
+    ],
+    "s2": [
+     7,
+     -9,
+     -90
+    ],
+    "s3": [
+     -7,
+     -4,
+     90
+    ],
+    "s4": [
+     7,
+     -4,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 0.85,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -14,
+      7
+     ],
+     "size": [
+      14,
+      8,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s4",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s1",
+     "do": "walk",
+     "to": [
+      -5,
+      -7.5
+     ],
+     "at": "w12"
+    },
+    {
+     "who": "s2",
+     "do": "walk",
+     "to": [
+      5,
+      -7.5
+     ],
+     "at": "w12"
+    },
+    {
+     "who": "s3",
+     "do": "walk",
+     "to": [
+      -5,
+      -2.5
+     ],
+     "at": "w12"
+    },
+    {
+     "who": "s4",
+     "do": "walk",
+     "to": [
+      5.5,
+      -1.5
+     ],
+     "at": "w12"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": "me",
+     "color": "#ff9a3c",
+     "dur": 1.2,
+     "size": 0.45,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w5",
+     "from": "me",
+     "color": "#ffcf6a",
+     "dur": 2.6,
+     "size": 2.0
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s1",
+     "to": [
+      -10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 3.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s2",
+     "to": [
+      10.15,
+      -9
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 3.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s3",
+     "to": [
+      -10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 3.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "s4",
+     "to": [
+      10.15,
+      -4
+     ],
+     "z_to": 3,
+     "color": "#ffcf6a",
+     "dur": 3.6,
+     "size": 0.22,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "sparkle",
+     "at": "w17",
+     "from": "s1",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.0
+    },
+    {
+     "kind": "sparkle",
+     "at": "w17",
+     "from": "s2",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.0
+    },
+    {
+     "kind": "sparkle",
+     "at": "w17",
+     "from": "s3",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.0
+    },
+    {
+     "kind": "sparkle",
+     "at": "w17",
+     "from": "s4",
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ],
+    [
+     "rise",
+     "w10",
+     0.7
+    ],
+    [
+     "thud",
+     "w17",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "fx": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "tilt": -8
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w12",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w17",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The Banker screamed, and shrank into a puddle of ink.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.5,
+     1,
+     180
+    ],
+    "shadow": [
+     1.2,
+     -1,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "map_stack",
+     "pos": [
+      -6,
+      -17,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -4,
+      -19,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      4.5,
+      -18,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      6.5,
+      -16.5,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -8,
+      -15,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      8,
+      -20,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      -2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "pos": [
+      2.5,
+      -21,
+      0
+     ]
+    },
+    {
+     "pos": [
+      -2.5,
+      -11,
+      0.05
+     ],
+     "size": [
+      5,
+      4,
+      0.12
+     ],
+     "color": "#0a0612",
+     "name": "ink",
+     "show": "w8"
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      0,
+      -14,
+      7
+     ],
+     "size": [
+      14,
+      8,
+      14
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      0,
+      -14,
+      11.0
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "king",
+     "at": [
+      0,
+      -14,
+      0
+     ],
+     "style": "shadowking",
+     "scale": 0.85,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w3",
+       1.05
+      ],
+      [
+       "w8",
+       0.06
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w8",
+       0
+      ]
+     ],
+     "hide": "w9"
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": "w8",
+     "from": [
+      0,
+      -14
+     ],
+     "z": 1,
+     "color": "#9a5bff",
+     "dur": 1.2,
+     "size": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "boing",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0.1,
+      1.0
+     ]
+    },
+    {
+     "on": "prop:kfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "That night, every shadow in town came home, carrying a mountain of paychecks. Mine and I split it. Fifty, fifty.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -2.3,
+     5,
+     -90
+    ],
+    "shadow": [
+     2.3,
+     5,
+     90
+    ],
+    "s1": [
+     -9,
+     13,
+     180
+    ],
+    "s2": [
+     9,
+     13,
+     180
+    ],
+    "kai": [
+     -8,
+     -1,
+     20
+    ],
+    "mia": [
+     8,
+     -1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "s1",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "s2",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "s1",
+     "do": "walk",
+     "to": [
+      -6,
+      9
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "s2",
+     "do": "walk",
+     "to": [
+      6,
+      9
+     ],
+     "at": 0.4
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "talk",
+     "to": "shadow",
+     "at": "w13",
+     "face": "joy",
+     "listen_face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w16",
+     "face": "joy"
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w18",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "pos": [
+      -0.6,
+      5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      0.6,
+      5,
+      0.75
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHADOW BANK",
+     "show": 0,
+     "size": 1.1,
+     "color": "#b48cff",
+     "pos": [
+      0,
+      -16.4,
+      10.5
+     ]
+    },
+    {
+     "text": "50 / 50",
+     "show": "w18",
+     "size": 0.9,
+     "color": "#4ade80",
+     "pos": [
+      0,
+      5,
+      8.4
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.3,
+     0.6
+    ],
+    [
+     "ding",
+     "w17",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "orbit": 12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w6",
+     "world_az": true,
+     "on": "kai"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w13",
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -120,
+     "at": "w15",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w18",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "But tomorrow, the sun won't rise. Why won't the sun rise? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2,
+     6,
+     180
+    ],
+    "shadow": [
+     2,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 25,
+     "at": 0.4
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO SUNRISE?",
+     "show": "w4",
+     "size": 1.0,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      -20,
+      16
+     ]
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.8
+    ],
+    [
+     "thud",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w4",
+     "world_az": true,
+     "az": 180,
+     "tilt": 12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 4.350000000000003,
+     "world_az": true,
+     "on": "shadow"
+    }
+   ]
+  }
+ ]
+}
