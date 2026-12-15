@@ -31,7 +31,7 @@ PAY = [dict(prop="map_stack", pos=[x, y, 0]) for x, y in [(-6, -17), (-4, -19), 
 CHAINED = {"s1": [-7, -9, 90], "s2": [7, -9, -90], "s3": [-7, -4, 90], "s4": [7, -4, -90]}
 def CHAINS(who, dur, at=0):
     x, y, _ = CHAINED[who]
-    return dict(kind="bolt", at=at, **{"from": who}, to=[x * 1.45, y], z_to=3, color=GOLD, dur=dur, size=0.22, aim=False, pose=False, impact=False)
+    return dict(kind="bolt", at=at, **{"from": [x * 0.93, y]}, z=3, to=[x * 1.45, y], z_to=3, color=GOLD, dur=dur, size=0.22, aim=False, pose=False, impact=False)
 SHADOWS_SAD = [F(s, "redeyes", 0) for s in CHAINED]
 
 # 0 hook: your shadow goes to work and brings home your paycheck
@@ -79,7 +79,7 @@ b("Inside was a mountain of paychecks. And hundreds of shadows, in chains.", set
 # 6 there was mine, crying (close-up)
 b("And there was mine. Crying.", set=GV, look="ct_dark", place=dict({"me": [-2.5, 4, 180], "shadow": [2, -3, 30]}, **CHAINED), props=PAY,
   do=[F("me", "shock", 0), F("shadow", "teary", 0), P("shadow", "hands_on_head", "w4", face="teary")] + SHADOWS_SAD,
-  fx=[dict(kind="bolt", at=0, **{"from": "shadow"}, to=[4.5, -5], z_to=3, color=GOLD, dur=2.0, size=0.22, aim=False, pose=False, impact=False)]
+  fx=[dict(kind="bolt", at=0, **{"from": [2.4, -3.3]}, z=3, to=[4.5, -5], z_to=3, color=GOLD, dur=2.0, size=0.22, aim=False, pose=False, impact=False)]
      + [CHAINS(s, 2.0) for s in CHAINED],
   life=[0, 0], sfx=[["sparkle", "w4", 0.4]],
   shots=[sh("me", "close", "chest", 180, 0), sh("shadow", "close", "chest", 30, "w3")])
