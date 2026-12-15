@@ -1,0 +1,1969 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "ren": "milo",
+  "dad": "dad",
+  "mayor": "mayor",
+  "kai": "kai",
+  "mia": "mia",
+  "theo": "theo",
+  "grandma": "grandma",
+  "tess": "tess"
+ },
+ "beats": [
+  {
+   "text": "The river of gold fell out of the sky and landed in the middle of the city. Right into one empty bag.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "mayor": [
+     0,
+     -4,
+     0
+    ],
+    "kai": [
+     -6,
+     3,
+     30
+    ],
+    "mia": [
+     6,
+     4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": [
+      0,
+      -10
+     ],
+     "z": 45,
+     "to": [
+      0,
+      -4
+     ],
+     "z_to": 2,
+     "color": "#ffd23a",
+     "dur": 3.0,
+     "size": 1.4,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w10",
+     "from": [
+      2,
+      -10
+     ],
+     "z": 45,
+     "to": [
+      0,
+      -4
+     ],
+     "z_to": 2,
+     "color": "#ffd23a",
+     "dur": 2.0,
+     "size": 1.0,
+     "impact": false
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w14",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -16
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w8",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w15",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "The man holding the bag was the mayor of Aurelis. And he was smiling.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "mayor": [
+     0,
+     -4,
+     0
+    ],
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "ren": [
+     1.5,
+     6.5,
+     180
+    ],
+    "dad": [
+     6,
+     7.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 14
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "angry",
+     "at": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MAYOR",
+     "show": "w7",
+     "size": 0.7,
+     "color": "#ffd23a",
+     "over": "mayor",
+     "hide": "w10"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "at": "w10",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "Thank you, children. You just paid for my new body.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "mayor": [
+     0,
+     -4,
+     0
+    ],
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "ren": [
+     1.5,
+     6.5,
+     180
+    ],
+    "dad": [
+     6,
+     7.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 14
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "mayor",
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 1.2,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w6",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "Every coin crawled up his arms. His skin turned to gold. And he grew. Taller than the houses.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "mayor": [
+     0,
+     -4,
+     0
+    ],
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "ren": [
+     1.5,
+     6.5,
+     180
+    ],
+    "dad": [
+     6,
+     7.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.6,
+     "flap_amp": 16,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 14
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "show": "w10",
+     "scale_keys": [
+      [
+       "w10",
+       0.15
+      ],
+      [
+       "w13",
+       0.6
+      ],
+      [
+       "w16",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      13
+     ],
+     "size": [
+      14,
+      8,
+      26
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "hide",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": "w11"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2,
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.2,
+     "from": "mayor",
+     "color": "#ffd23a",
+     "dur": 2.4,
+     "size": 1.0
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      -4
+     ],
+     "z": 3,
+     "color": "#ffd23a",
+     "dur": 2.0,
+     "size": 3.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "thud",
+     "w13",
+     0.9
+    ],
+    [
+     "thud",
+     "w16",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "ground",
+     "at": "w10",
+     "az": 0,
+     "world_az": true,
+     "tilt": -12,
+     "shake": [
+      "w13",
+      "w17"
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": "w14",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "He's the one who paid my dad to stay away!",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     -1.8,
+     6,
+     -90
+    ],
+    "dad": [
+     1.8,
+     6,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.6,
+     "flap_amp": 16,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 14
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "talk",
+     "to": "dad",
+     "at": 0,
+     "face": "furious",
+     "listen_face": "sad"
+    },
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "furious"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w5",
+     "world_az": true,
+     "on": "dad"
+    }
+   ]
+  },
+  {
+   "text": "The golden giant stepped on the market. People ran screaming.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "kai": [
+     -4,
+     0,
+     0
+    ],
+    "mia": [
+     3,
+     -1,
+     0
+    ],
+    "theo": [
+     -8,
+     -2,
+     0
+    ],
+    "grandma": [
+     7,
+     1,
+     0
+    ],
+    "tess": [
+     1.5,
+     4,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y_keys": [
+      [
+       0,
+       -12
+      ],
+      [
+       "w3",
+       -9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      13
+     ],
+     "size": [
+      14,
+      8,
+      26
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -6,
+      12
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      5,
+      12
+     ],
+     "at": 0.4
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      -12,
+      10
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "run",
+     "to": [
+      10,
+      11
+     ],
+     "at": 0.5
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      1.5,
+      15
+     ],
+     "at": 0.6
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0.2
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0.2
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0.2
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "terror",
+     "at": 0.2
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0.2
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     1.0
+    ],
+    [
+     "thud",
+     "w3",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -10,
+     "shake": [
+      0.2,
+      0.8
+     ]
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "handheld": true
+    }
+   ]
+  },
+  {
+   "text": "I threw fire. It bounced off. Ren hit him with red light. Nothing.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "ren": [
+     1.5,
+     6.5,
+     180
+    ],
+    "dad": [
+     6,
+     7.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.2,
+     "flap_amp": 22,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 14
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y": -9
+    }
+   ],
+   "frames": [
+    {
+     "name": "ghead",
+     "pos": [
+      0,
+      -12,
+      22
+     ],
+     "size": [
+      8,
+      7,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": 0.1,
+     "from": "me",
+     "to": [
+      0,
+      -9
+     ],
+     "z_to": 12,
+     "color": "#ff7a1a",
+     "dur": 1.0,
+     "size": 1.6,
+     "power": 1.4,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": "ren",
+     "to": [
+      0,
+      -9
+     ],
+     "z_to": 16,
+     "color": "#ff2a3a",
+     "dur": 1.0,
+     "size": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.6
+    ],
+    [
+     "thud",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "fx": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 190,
+     "at": "w6",
+     "world_az": true,
+     "fx": true,
+     "on": "ren"
+    },
+    {
+     "on": "prop:ghead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w10",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then Ren's father stepped forward. His grey wings opened. And for the first time in twenty years, they burned red.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     2,
+     5,
+     180
+    ],
+    "ren": [
+     -3,
+     6.5,
+     180
+    ],
+    "me": [
+     -6,
+     6,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 2.0,
+     "flap_amp": 26,
+     "flap_base": 30
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y": -9
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "to": [
+      3,
+      2
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "angry",
+     "at": 0.1
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w7",
+     "from": "dad",
+     "color": "#ff2a3a",
+     "dur": 2.4,
+     "size": 1.8,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w7",
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 190,
+     "at": "w15",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Not my son. Not my city.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     1,
+     2,
+     180
+    ],
+    "ren": [
+     -1.5,
+     6.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 2.0,
+     "flap_amp": 26,
+     "flap_base": 30
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y": -9
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "redeyes"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "nod": 25,
+     "at": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "dad"
+    }
+   ]
+  },
+  {
+   "text": "Father and son flew together. Two red lights, straight through the giant's chest.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     2.5,
+     2,
+     180
+    ],
+    "ren": [
+     -2.5,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.4,
+     "flap_amp": 24,
+     "flap_base": 26
+    },
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 2.4,
+     "flap_amp": 26,
+     "flap_base": 30
+    },
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y": -9
+    }
+   ],
+   "frames": [
+    {
+     "name": "gfr",
+     "pos": [
+      0,
+      -12,
+      13
+     ],
+     "size": [
+      14,
+      8,
+      26
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "fly",
+     "to": [
+      3.5,
+      -6
+     ],
+     "height": 10,
+     "at": 0.1,
+     "until": "end",
+     "land": false
+    },
+    {
+     "who": "ren",
+     "do": "fly",
+     "to": [
+      -3.5,
+      -6
+     ],
+     "height": 10,
+     "at": 0.2,
+     "until": "end",
+     "land": false
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": "dad",
+     "to": [
+      0,
+      -9
+     ],
+     "z_to": 11,
+     "color": "#ff2a3a",
+     "dur": 1.2,
+     "size": 2.2
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": "ren",
+     "to": [
+      0,
+      -9
+     ],
+     "z_to": 11,
+     "color": "#ff2a3a",
+     "dur": 1.2,
+     "size": 2.2
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      -9
+     ],
+     "z": 11,
+     "color": "#ff2a3a",
+     "dur": 1.2,
+     "size": 3.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.8
+    ],
+    [
+     "thud",
+     "w9",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -14
+    },
+    {
+     "on": "prop:gfr",
+     "size": "medium",
+     "height": "ground",
+     "at": "w6",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w9",
+      "w12"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The gold exploded into coins. And rained down on every family the mayor had ever robbed.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "kai": [
+     -4,
+     3,
+     0
+    ],
+    "mia": [
+     3,
+     3,
+     0
+    ],
+    "grandma": [
+     -8,
+     5,
+     20
+    ],
+    "theo": [
+     8,
+     5,
+     -20
+    ],
+    "me": [
+     0,
+     7,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "giant",
+     "at": [
+      0,
+      -12,
+      0
+     ],
+     "style": "sandgolem",
+     "scale": 1.4,
+     "z": 0.0,
+     "hover": 0.2,
+     "flap": 0.5,
+     "y": -9,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       0.5,
+       0.05
+      ]
+     ],
+     "hide": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.1,
+     "from": [
+      0,
+      -9
+     ],
+     "z": 10,
+     "color": "#ffd23a",
+     "dur": 1.2,
+     "size": 4.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": [
+      -4,
+      3
+     ],
+     "z": 40,
+     "to": [
+      -4,
+      3
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      3,
+      3
+     ],
+     "z": 40,
+     "to": [
+      3,
+      3
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": [
+      -8,
+      5
+     ],
+     "z": 40,
+     "to": [
+      -8,
+      5
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w7",
+     "from": [
+      8,
+      5
+     ],
+     "z": 40,
+     "to": [
+      8,
+      5
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      0,
+      1
+     ],
+     "z": 40,
+     "to": [
+      0,
+      1
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.9
+    ],
+    [
+     "ding",
+     "w5",
+     0.5
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w9",
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    }
+   ]
+  },
+  {
+   "text": "The mayor was small again. Sitting in the street. Holding an empty bag.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "mayor": [
+     0,
+     -2,
+     0
+    ],
+    "me": [
+     -2.5,
+     2.5,
+     160
+    ],
+    "ren": [
+     2,
+     3,
+     -160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "fall_back",
+     "at": 0.1
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "teary",
+     "at": 0.4
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "mayor"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w8",
+     "world_az": true,
+     "on": "mayor"
+    }
+   ]
+  },
+  {
+   "text": "But inside the bag, a name was sewn in gold. Not his. Jon. Soul's brother. The one who was supposed to be gone forever. Is Jon coming back? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     2,
+     180
+    ],
+    "ren": [
+     4,
+     4,
+     -150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w21"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": "me",
+     "color": "#ff2a3a",
+     "dur": 2.0,
+     "size": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "JON",
+     "show": "w9",
+     "size": 1.0,
+     "color": "#ff2a3a",
+     "over": "me"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w9",
+     0.9
+    ],
+    [
+     "thud",
+     "w11",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 180,
+     "at": "w9",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": "w11",
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w18",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": "w23",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  }
+ ]
+}
