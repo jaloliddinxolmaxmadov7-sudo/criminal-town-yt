@@ -130,15 +130,16 @@
    ],
    "shots": [
     {
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0,
      "world_az": true,
+     "follow": true,
      "on": "aren"
     },
     {
-     "size": "xclose",
+     "size": "close",
      "height": "chest",
      "az": 20,
      "at": "w5",
@@ -1912,7 +1913,7 @@
    "place": {
     "aren": [
      3,
-     -24,
+     -20,
      160
     ]
    },
@@ -1999,9 +2000,24 @@
      0.8
     ]
    ],
+   "frames": [
+    {
+     "name": "throne",
+     "pos": [
+      0,
+      -30,
+      0
+     ],
+     "size": [
+      14,
+      8,
+      20
+     ]
+    }
+   ],
    "shots": [
     {
-     "on": "prop:tiny_clock",
+     "on": "prop:throne",
      "size": "medium",
      "height": "chest",
      "at": 0,
@@ -2265,7 +2281,7 @@
    "place": {
     "aren": [
      3,
-     -24,
+     -20,
      160
     ]
    },
@@ -2328,7 +2344,7 @@
      "color": "#ff3b2f",
      "pos": [
       3,
-      -24,
+      -20,
       8.8
      ]
     },
@@ -2339,7 +2355,7 @@
      "color": "#ff3b2f",
      "pos": [
       3,
-      -24,
+      -20,
       7.9
      ]
     },
@@ -2350,7 +2366,7 @@
      "color": "#ff3b2f",
      "pos": [
       3,
-      -24,
+      -20,
       7.1
      ]
     }
@@ -2398,12 +2414,12 @@
      "on": "aren"
     },
     {
-     "size": "close",
-     "height": "chest",
-     "az": 140,
+     "on": "prop:throne",
+     "size": "wide",
+     "height": "ground",
      "at": "w20",
-     "world_az": true,
-     "on": "aren"
+     "az": 10,
+     "world_az": true
     }
    ]
   }

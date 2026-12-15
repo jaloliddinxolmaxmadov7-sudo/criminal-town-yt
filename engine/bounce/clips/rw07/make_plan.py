@@ -37,7 +37,7 @@ b("Aren's hourglass was almost empty. Paid in full, by the Ticking King. And the
       dict(kind="sparkle", at="w17", **{"from": "aren"}, color="#9a5bff", dur=1.2, size=1.6)],
   signs=[SIGN("PAID IN FULL", pos=[0, 3, 8.4], show="w5", hide="w12", color=RED, size=0.7)],
   life=[0, 0], sfx=[["tick", 0.2, 0.8], ["tick", 0.9, 0.8], ["rise", "w12", 0.8], ["thud", "w18", 0.7]],
-  shots=[sh("aren", "close", "chest", 0, 0), sh("aren", "xclose", "chest", 20, "w5", handheld=True), sh("aren", "medium", "chest", -20, "w12", shake=["w13", "w17"]),
+  shots=[sh("aren", "medium", "chest", 0, 0, follow=True), sh("aren", "close", "chest", 20, "w5", handheld=True), sh("aren", "medium", "chest", -20, "w12", shake=["w13", "w17"]),
          spot(0, 0, "wide", "high", at="w18", az=0)])
 # 1 the market is dark; all the sand flows up into the throne
 b("The market was dark. Every stall was closed. And all the sand in the city was flowing up. Into the throne.", set=HM, look="ct_dark",
@@ -119,13 +119,14 @@ b("And the Ticking King started to shrink. Smaller. And smaller.", set=HM, look=
   life=[0, 0], sfx=[["tick", "w4", 0.8], ["tick", "w6", 0.7], ["tick", "w8", 0.6]],
   shots=[prop("throne", "wide", 0, az=0, h="ground"), sh("aren", "close", "chest", 160, "w5"), prop("throne", "medium", "w7", az=0, h="chest")])
 # 12 a baby clock: tick, tock, tick
-b("Until he was a baby clock. Going tick... tock... tick.", set=HM, look="ct_dusk", place={"aren": [3, -24, 160]},
+b("Until he was a baby clock. Going tick... tock... tick.", set=HM, look="ct_dusk", place={"aren": [3, -20, 160]},
   props=[dict(prop="tiny_clock", pos=[0, -29.6, 10.6])],
   do=[F("aren", "joy", "w4"), P("aren", "hips", "w6", face="smug")],
   signs=[SIGN("tick", pos=[0, -29, 13], show="w5", hide="w6", color=GOLD, size=0.6), SIGN("tock", pos=[0, -29, 13], show="w6", hide="w7", color=GOLD, size=0.6),
          SIGN("tick", pos=[0, -29, 13], show="w7", color=GOLD, size=0.6)],
   life=[0, 0], sfx=[["tick", "w5", 0.8], ["tick", "w6", 0.8], ["tick", "w7", 0.8]],
-  shots=[dict(on="prop:tiny_clock", size="medium", height="chest", at=0, az=0, world_az=True), sh("aren", "close", "chest", 160, "w6")])
+  frames=[THRONE],
+  shots=[prop("throne", "medium", 0, az=0, h="chest"), sh("aren", "close", "chest", 160, "w6")])
 # 13 Mira: your hourglass is full
 b("Your hourglass! It's full!", set=HM, look="ct_dusk", place={"mira": [1.8, 2, 90], "aren": [-1.8, 2, -90]},
   do=[T("mira", "aren", "joy", "shock"), HG("aren", 0), P("mira", "point", "w1", face="joy")],
@@ -141,13 +142,13 @@ b("Aren had his whole life back. And the market lit up again.", set=HM, look="ct
   shots=[sh("aren", "close", "chest", 0, 0), spot(0, 2, "wide", "chest", at="w6", az=180, orbit=12)])
 # 15 the letter on the empty throne, signed with a red crown
 b("But on the empty throne lay a letter. Thanks for the years. See you on floor four. Signed with a little red crown. Who is the red crown? Comment below.",
-  set=HM, look="ct_dark", place={"aren": [3, -24, 160]}, props=[dict(prop="tiny_clock", pos=[0, -29.6, 10.6])], frames=[THRONE],
+  set=HM, look="ct_dark", place={"aren": [3, -20, 160]}, props=[dict(prop="tiny_clock", pos=[0, -29.6, 10.6])], frames=[THRONE],
   do=[F("aren", "sus", 0), dict(who="aren", do="hold", item="ticket", at="w6"), F("aren", "shock", "w9"), F("aren", "angry", "w20")],
-  signs=[SIGN("THANKS FOR THE YEARS", pos=[3, -24, 8.8], show="w9", color=RED, size=0.5), SIGN("FLOOR 4", pos=[3, -24, 7.9], show="w13", color=RED, size=0.55),
-         SIGN("RED CROWN", pos=[3, -24, 7.1], show="w18", color=RED, size=0.5)],
+  signs=[SIGN("THANKS FOR THE YEARS", pos=[3, -20, 8.8], show="w9", color=RED, size=0.5), SIGN("FLOOR 4", pos=[3, -20, 7.9], show="w13", color=RED, size=0.55),
+         SIGN("RED CROWN", pos=[3, -20, 7.1], show="w18", color=RED, size=0.5)],
   life=[0, 0], sfx=[["rise", "w9", 0.7], ["thud", "w18", 0.7]],
   shots=[prop("throne", "wide", 0, az=0, h="ground"), sh("aren", "close", "chest", 160, "w6"), sh("aren", "xclose", "chest", 160, "w13", handheld=True),
-         sh("aren", "close", "chest", 140, "w20")])
+         prop("throne", "wide", "w20", az=10, h="ground")])
 
 json.dump(dict(cine=True, cast={"aren": "criminal", "mira": "ivy", "kai": "kai", "tess": "tess", "theo": "theo"}, beats=B), open("plan.json", "w"), indent=1)
 print(len(B), "beats")
