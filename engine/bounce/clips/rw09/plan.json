@@ -1830,26 +1830,19 @@
    ],
    "signs": [
     {
-     "text": "6",
+     "text": "COIN #6",
      "show": "w8",
-     "size": 0.9,
+     "size": 0.6,
      "color": "#ffcf6a",
-     "pos": [
-      0,
-      3.5,
-      4.2
-     ]
+     "over": "aren",
+     "hide": "w12"
     },
     {
-     "text": "AREN",
+     "text": "AREN?!",
      "show": "w12",
      "size": 0.6,
      "color": "#ff3b2f",
-     "pos": [
-      0,
-      3.5,
-      5.4
-     ]
+     "over": "aren"
     }
    ],
    "life": [
@@ -1886,9 +1879,9 @@
      "on": "aren"
     },
     {
-     "size": "xclose",
+     "size": "close",
      "height": "chest",
-     "az": 180,
+     "az": 200,
      "at": "w12",
      "world_az": true,
      "on": "aren"

@@ -107,9 +107,9 @@ b("For the first time in a hundred years, they stopped running.", set=DS, look="
 # 12 a coin, number six, with Aren's own face
 b("But in the gold, Aren found a coin. Number six. With his own face on it.", set=GV, look="ct_dark", place={"aren": [0, 5, 180]}, frames=[MOUNT],
   do=[F("aren", "sus", 0), dict(who="aren", do="hold", item="gold_coin", at="w5"), P("aren", "hold_forward", "w6", face="shock"), F("aren", "terror", "w12")],
-  signs=[SIGN("6", pos=[0, 3.5, 4.2], show="w8", color=GOLD, size=0.9), SIGN("AREN", pos=[0, 3.5, 5.4], show="w12", color=RED if False else "#ff3b2f", size=0.6)],
+  signs=[SIGN("COIN #6", over="aren", show="w8", hide="w12", color=GOLD, size=0.6), SIGN("AREN?!", over="aren", show="w12", color="#ff3b2f", size=0.6)],
   life=[0, 0], sfx=[["ding", "w8", 0.6], ["thud", "w12", 0.8]],
-  shots=[sh("aren", "medium", "chest", 180, 0), sh("aren", "close", "chest", 170, "w6"), sh("aren", "xclose", "chest", 180, "w12")])
+  shots=[sh("aren", "medium", "chest", 180, 0), sh("aren", "close", "chest", 170, "w6"), sh("aren", "close", "chest", 200, "w12")])
 # 13 mystery: who makes coins with Aren's face?
 b("Who is making coins with Aren's face? Comment below.", set=GV, look="ct_dark", place={"aren": [0, 5, 180]}, frames=[MOUNT],
   do=[dict(who="aren", do="hold", item="gold_coin", at=0), F("aren", "angry", 0), dict(who="aren", do="look", turn=30, at="w4"), F("aren", "sus", "w7")],
