@@ -1,0 +1,2927 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "ren": "milo",
+  "dad": "dad",
+  "col": "mayor"
+ },
+ "beats": [
+  {
+   "text": "The letter said: your father is still alive. And on the back was a map. It pointed up. Into the clouds.",
+   "set": "ct_soultomb",
+   "look": "ct_dark",
+   "place": {
+    "ren": [
+     0.4,
+     4,
+     180
+    ],
+    "me": [
+     -3.5,
+     3,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "walk",
+     "to": [
+      0.4,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w9"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "ren",
+     "do": "look",
+     "nod": 35,
+     "at": "w16"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "ren",
+     "color": "#ffd23a",
+     "dur": 1.2,
+     "size": 1.0,
+     "sfx": "sparkle"
+    },
+    {
+     "kind": "bolt",
+     "at": "w16",
+     "from": "ren",
+     "to": [
+      0,
+      2
+     ],
+     "z_to": 40,
+     "color": "#ffd23a",
+     "dur": 1.2,
+     "size": 0.6,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "YOUR FATHER IS STILL ALIVE",
+     "show": 0,
+     "size": 0.55,
+     "color": "#ffd23a",
+     "over": "ren",
+     "hide": "w8"
+    },
+    {
+     "text": "MAP",
+     "show": "w10",
+     "size": 0.7,
+     "color": "#ffd23a",
+     "over": "ren",
+     "hide": "w16"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ],
+    [
+     "rise",
+     "w16",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w9",
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w13",
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w16",
+     "world_az": true,
+     "az": 0,
+     "tilt": 12
+    }
+   ]
+  },
+  {
+   "text": "Ren opened his wings and grabbed my hand. We flew up through the storm, to a palace made of clouds and gold.",
+   "set": "ct_cloudpalace",
+   "look": "ct_mystery",
+   "place": {
+    "ren": [
+     2,
+     8,
+     180
+    ],
+    "me": [
+     -2.5,
+     8,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.4,
+     "flap_amp": 24,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "fly",
+     "to": [
+      2,
+      -4
+     ],
+     "height": 9,
+     "at": 0.1,
+     "until": "w14",
+     "land": true
+    },
+    {
+     "who": "me",
+     "do": "fly",
+     "to": [
+      -2.5,
+      -4
+     ],
+     "height": 8,
+     "at": 0.2,
+     "until": "w14",
+     "land": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w15"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": "w6",
+     "from": [
+      0,
+      0
+     ],
+     "z": 12,
+     "color": "#ffffff",
+     "dur": 0.4,
+     "size": 2.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.6
+    ],
+    [
+     "rise",
+     "w13",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "ren"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w6",
+     "world_az": true,
+     "follow": true,
+     "shake": [
+      "w6",
+      "w8"
+     ],
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w13",
+     "world_az": true,
+     "az": 0,
+     "tilt": -8
+    }
+   ]
+  },
+  {
+   "text": "Coins were falling from the sky like rain. Piling into golden mountains on the floor.",
+   "set": "ct_cloudpalace",
+   "look": "ct_mystery",
+   "place": {
+    "ren": [
+     2,
+     -4,
+     180
+    ],
+    "me": [
+     -2.5,
+     -4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -9,
+      -10,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -11,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -10,
+      -12,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      9,
+      -9,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      10,
+      -10,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -11,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -3,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -2,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -12,
+      -5,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      12,
+      -6,
+      0.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 35,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.1,
+     "from": [
+      -9,
+      -10
+     ],
+     "z": 28,
+     "to": [
+      -9,
+      -10
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.4,
+     "from": [
+      9,
+      -9
+     ],
+     "z": 28,
+     "to": [
+      9,
+      -9
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.7,
+     "from": [
+      -6,
+      -3
+     ],
+     "z": 28,
+     "to": [
+      -6,
+      -3
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.0,
+     "from": [
+      7,
+      -2
+     ],
+     "z": 28,
+     "to": [
+      7,
+      -2
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.3,
+     "from": [
+      -12,
+      -5
+     ],
+     "z": 28,
+     "to": [
+      -12,
+      -5
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.6,
+     "from": [
+      12,
+      -6
+     ],
+     "z": 28,
+     "to": [
+      12,
+      -6
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.9,
+     "from": [
+      -8,
+      -11
+     ],
+     "z": 28,
+     "to": [
+      -8,
+      -11
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 2.2,
+     "from": [
+      10,
+      -10
+     ],
+     "z": 28,
+     "to": [
+      10,
+      -10
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 2.5,
+     "from": [
+      -1,
+      -7
+     ],
+     "z": 28,
+     "to": [
+      -1,
+      -7
+     ],
+     "z_to": 0.3,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ],
+    [
+     "ding",
+     0.4,
+     0.4
+    ],
+    [
+     "ding",
+     1.0,
+     0.4
+    ],
+    [
+     "ding",
+     1.6,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "ren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    }
+   ]
+  },
+  {
+   "text": "And in front of the throne stood a man in golden chains. He had wings, just like Ren. But grey. And broken.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     2,
+     -6,
+     180
+    ],
+    "me": [
+     -1.5,
+     -5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "frames": [
+    {
+     "name": "throne",
+     "pos": [
+      0,
+      -24,
+      6
+     ],
+     "size": [
+      14,
+      8,
+      12
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -9,
+      -10,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -11,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -10,
+      -12,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      9,
+      -9,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      10,
+      -10,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -11,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -3,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -2,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -12,
+      -5,
+      0.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      12,
+      -6,
+      0.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "rest",
+     "at": 0.3,
+     "face": "sad"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w16"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.5
+    ],
+    [
+     "rise",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:throne",
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w11",
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w16",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Ren? Is that really you?",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     1.8,
+     -13,
+     90
+    ],
+    "ren": [
+     -1.8,
+     -13,
+     -90
+    ],
+    "me": [
+     -6,
+     -9,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "talk",
+     "to": "ren",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "nod": -10,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "dad"
+    }
+   ]
+  },
+  {
+   "text": "Dad?",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     1.8,
+     -13,
+     90
+    ],
+    "ren": [
+     -1.8,
+     -13,
+     -90
+    ],
+    "me": [
+     -6,
+     -9,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "talk",
+     "to": "dad",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "The chains weren't gold. They were coins. Every coin someone had paid him to stay away from his son.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     1.8,
+     -13,
+     90
+    ],
+    "ren": [
+     -1.8,
+     -13,
+     -90
+    ],
+    "me": [
+     -6,
+     -9,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w12"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "teary",
+     "at": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w5",
+     "size": 0.8,
+     "color": "#ffd23a",
+     "pos": [
+      -3,
+      -20,
+      7
+     ]
+    },
+    {
+     "text": "$$$",
+     "show": "w6",
+     "size": 0.8,
+     "color": "#ffd23a",
+     "pos": [
+      3,
+      -20,
+      7
+     ]
+    },
+    {
+     "text": "STAY AWAY",
+     "show": "w12",
+     "size": 0.6,
+     "color": "#ff2a3a",
+     "pos": [
+      0,
+      -16.5,
+      8.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ],
+    [
+     "ding",
+     "w6",
+     0.5
+    ],
+    [
+     "thud",
+     "w12",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "orbit": 10,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w15",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Then the clouds roared. A golden dragon. The palace guard.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     0.5,
+     -12.5,
+     180
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.6,
+     "flap_amp": 16,
+     "flap_base": 26
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       -20
+      ],
+      [
+       "w4",
+       6.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -42,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0.3
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": 0.4
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "terror",
+     "at": 0.5
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     "w4",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -14,
+     "shake": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": "w5",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Pay one million coins, it roared, or he stays here forever.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     0.5,
+     -12.5,
+     180
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       -12
+      ],
+      [
+       "w5",
+       4
+      ],
+      [
+       "w8",
+       -10
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -42,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1,000,000",
+     "show": "w1",
+     "size": 1.4,
+     "color": "#ffd23a",
+     "pos": [
+      0,
+      -43,
+      24.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.7
+    ],
+    [
+     "ding",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I don't have a million coins. But I have fire.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     0.5,
+     -12.5,
+     180
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 5.5,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 1.4,
+     "size": 1.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "furious",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 130,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I lit my hands and melted the chains into a river of gold.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     0.5,
+     -12.5,
+     180
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 1.2,
+     "flap_amp": 12,
+     "flap_base": 26
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      -5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 1.8,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": "dad",
+     "to": [
+      5,
+      -24
+     ],
+     "z_to": 7,
+     "color": "#ffd23a",
+     "dur": 1.8,
+     "size": 0.25,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "fire",
+     "at": 0.2,
+     "from": "me",
+     "to": [
+      0,
+      -16.5
+     ],
+     "z_to": 3,
+     "color": "#ff7a1a",
+     "dur": 1.4,
+     "size": 1.6,
+     "power": 1.4,
+     "cast_pose": "hold_forward"
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      0,
+      -16.5
+     ],
+     "z": 0.5,
+     "to": [
+      6,
+      10
+     ],
+     "z_to": 0.2,
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 1.2,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.9
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "fx": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -16.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The dragon dived at us. And Ren flew straight at it, with red light from both hands.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "ren": [
+     0.5,
+     -12.5,
+     180
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.6,
+     "flap_amp": 8,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 2.4,
+     "flap_amp": 24,
+     "flap_base": 26
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       14
+      ],
+      [
+       "w5",
+       6
+      ],
+      [
+       "w10",
+       -10
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       6.0
+      ],
+      [
+       "w4",
+       4.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      0,
+      -42,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "ren",
+     "do": "fly",
+     "to": [
+      0.5,
+      -20
+     ],
+     "height": 12,
+     "at": "w5",
+     "until": "end",
+     "land": false
+    },
+    {
+     "who": "ren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "redeyes",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": "ren",
+     "to": [
+      0,
+      -43
+     ],
+     "z_to": 18.0,
+     "color": "#ff2a3a",
+     "dur": 1.4,
+     "size": 2.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ],
+    [
+     "thud",
+     "w12",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "tilt": -10
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w10",
+     "world_az": true,
+     "fx": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "The dragon fell back into the clouds. And it didn't come back.",
+   "set": "ct_cloudpalace",
+   "look": "ct_mystery",
+   "place": {
+    "dad": [
+     0,
+     -16.5,
+     0
+    ],
+    "me": [
+     -3.5,
+     -10,
+     160
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "drag_angry",
+     "at": [
+      0,
+      -44,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w5",
+       25
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       6.0
+      ],
+      [
+       "w5",
+       -30
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.2,
+     "from": [
+      0,
+      -44
+     ],
+     "z": 16.0,
+     "color": "#ff2a3a",
+     "dur": 1.4,
+     "size": 3.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I'm sorry, son. They paid me to forget you.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dusk",
+   "place": {
+    "dad": [
+     1.8,
+     -12,
+     90
+    ],
+    "ren": [
+     -1.8,
+     -12,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "talk",
+     "to": "ren",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "teary"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "nod": -20,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "dad"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w4",
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "I never forgot you.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dusk",
+   "place": {
+    "dad": [
+     1.8,
+     -12,
+     90
+    ],
+    "ren": [
+     -1.8,
+     -12,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.8,
+     "flap_amp": 8,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "talk",
+     "to": "dad",
+     "at": 0,
+     "face": "teary",
+     "listen_face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "ren"
+    }
+   ]
+  },
+  {
+   "text": "Ren hugged his father for the first time in his life. And I looked away. That's what side characters do.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dusk",
+   "place": {
+    "dad": [
+     1.1,
+     -12,
+     90
+    ],
+    "ren": [
+     -1.1,
+     -12,
+     -90
+    ],
+    "me": [
+     -6,
+     -7,
+     120
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dwings",
+     "at": "dad",
+     "trail": "dad",
+     "style": "wings",
+     "scale": 0.9,
+     "flap": 0.3,
+     "flap_amp": 4,
+     "flap_base": 8
+    },
+    {
+     "id": "wings",
+     "at": "ren",
+     "trail": "ren",
+     "style": "wings",
+     "scale": 1.0,
+     "show": "w0",
+     "flap": 0.6,
+     "flap_amp": 6,
+     "flap_base": 26
+    }
+   ],
+   "do": [
+    {
+     "who": "ren",
+     "do": "hug",
+     "to": "dad",
+     "at": 0.2,
+     "until": "end"
+    },
+    {
+     "who": "ren",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "yaw": -30,
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": "ren",
+     "color": "#ffd23a",
+     "dur": 2.0,
+     "size": 1.2,
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w14",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "But the river of gold kept flowing. Down from the clouds, straight into the city. And at the bottom, someone was waiting with an empty bag. Who is collecting the gold? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "col": [
+     0,
+     -4,
+     0
+    ],
+    "me": [
+     5,
+     6,
+     200
+    ]
+   },
+   "do": [
+    {
+     "who": "col",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "col",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "col",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w14",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w18"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": [
+      0,
+      -10
+     ],
+     "z": 40,
+     "to": [
+      0,
+      -4
+     ],
+     "z_to": 2,
+     "color": "#ffd23a",
+     "dur": 2.4,
+     "size": 1.2,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      0,
+      -10
+     ],
+     "z": 40,
+     "to": [
+      0,
+      -4
+     ],
+     "z_to": 2,
+     "color": "#ffd23a",
+     "dur": 2.4,
+     "size": 1.2,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w14",
+     "from": "col",
+     "color": "#ff2a3a",
+     "dur": 1.4,
+     "size": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "show": "w18",
+     "size": 1.2,
+     "color": "#ff2a3a",
+     "over": "col"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "thud",
+     "w14",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -14
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w5",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w12",
+     "world_az": true,
+     "on": "col"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w15",
+     "world_az": true,
+     "on": "col"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w20",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w26",
+     "world_az": true,
+     "on": "col"
+    }
+   ]
+  }
+ ]
+}
