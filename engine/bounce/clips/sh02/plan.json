@@ -2824,8 +2824,8 @@
    "shots": [
     {
      "on": {
-      "x": 0,
-      "y": 4
+      "x": -1.5,
+      "y": 9
      },
      "size": "wide",
      "height": "ground",
@@ -2971,8 +2971,8 @@
    "shots": [
     {
      "on": {
-      "x": 0,
-      "y": 2
+      "x": -1.5,
+      "y": 9
      },
      "size": "wide",
      "height": "chest",

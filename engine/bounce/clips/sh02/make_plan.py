@@ -122,14 +122,14 @@ b("The sun rolled out of the palace, and fell back into the sky. Morning, finall
   fx=[dict(kind="bolt", at=0.2, **{"from": [0, -20]}, z=40, to=[0, -26], z_to=24, color=SUN, dur=1.6, size=2.0, aim=False, pose=False, impact=False),
       dict(kind="aura", at="w10", **{"from": [0, -26]}, z=24, color=SUN, dur=2.0, size=2.0, sfx="whoosh")],
   life=[2, 1], sfx=[["rise", 0.2, 0.8], ["sparkle", "w10", 0.8]],
-  shots=[spot(0, 4, "wide", "ground", az=180, tilt=16), sh("me", "close", "chest", 180, "w10")])
+  shots=[spot(-1.5, 9, "wide", "ground", az=180, tilt=16), sh("me", "close", "chest", 180, "w10")])
 # 12 the town cheered; every sunlight shop went broke
 b("The whole town cheered. And every sunlight shop went broke in one minute.", set=MC, look="ct_weird",
   place={"me": [-2.5, 6, 180], "shadow": [2.5, 6, 180], "kai": [-4, -6, 180], "mia": [-11, -2, 160], "banker": [-6, -12, 0], "theo": [4, 9, 180]},
   do=[F("shadow", "redeyes", 0), P("kai", "both_arms_up", 0, face="joy"), P("mia", "both_arms_up", 0.2, face="joy"), P("theo", "both_arms_up", 0.3, face="joy"),
       F("banker", "shock", "w6"), P("banker", "hands_on_head", "w10", face="teary"), F("me", "smug", "w10")],
   signs=[SHOPSIGN, SIGN("CLOSED", pos=[-6, -16.4, 8], show="w11", color=RED, size=0.9)], life=[3, 1], sfx=[["ding", 0.2, 0.6], ["thud", "w11", 0.7]],
-  shots=[spot(0, 2, "wide", "chest", az=180, orbit=10), sh("banker", "close", "chest", 0, "w8"), sh("me", "close", "chest", 180, "w12")])
+  shots=[spot(-1.5, 9, "wide", "chest", az=180, orbit=10), sh("banker", "close", "chest", 0, "w8"), sh("me", "close", "chest", 180, "w12")])
 # 13 mystery: that night the moon was missing too
 b("But that night, the moon was missing too. Who took the moon? Comment below.", set=MC, look="ct_dark",
   place={"me": [-2.5, 6, 180], "shadow": [2.5, 6, 180]},
