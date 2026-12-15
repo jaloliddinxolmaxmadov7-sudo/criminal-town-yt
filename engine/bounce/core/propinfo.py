@@ -58,6 +58,7 @@ PROPS = {
     "badge":        dict(size=(0.8, 0.2, 0.8), hand=True),
     "gold_coin":    dict(size=(0.9, 0.2, 0.9), hand=True),
     "red_crown":    dict(size=(0.9, 0.9, 0.7), hand=True),
+    "sun_orb":      dict(size=(3.9, 3.9, 3.9)),
     "money_bag":    dict(size=(1.2, 1.2, 1.5), hand=True),
     "lever_base":   dict(size=(2.8, 2.2, 3.4)),
     "lever_handle": dict(size=(1.6, 0.6, 4.7)),

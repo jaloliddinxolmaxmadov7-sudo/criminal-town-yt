@@ -1,0 +1,3127 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "shadow": "criminal",
+  "banker": "mayor",
+  "kai": "kai",
+  "mia": "mia",
+  "theo": "theo",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "The next morning, the sun didn't rise. The whole town stood in the street, waiting in the dark.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "shadow": [
+     2.5,
+     6,
+     180
+    ],
+    "kai": [
+     -7,
+     3,
+     160
+    ],
+    "mia": [
+     7,
+     3,
+     -160
+    ],
+    "theo": [
+     -4,
+     10,
+     180
+    ],
+    "grandma": [
+     5,
+     10,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 30,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "nod": 30,
+     "at": 0.5
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 30,
+     "at": 0.7
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sad",
+     "at": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00 PM",
+     "show": 0,
+     "size": 0.9,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -16.4,
+      10
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "tilt": 14
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w10",
+     "world_az": true,
+     "az": 180,
+     "orbit": 10
+    }
+   ]
+  },
+  {
+   "text": "The clocks said noon. The sky said midnight. And the shops started selling sunlight. Ten dollars a minute.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "banker": [
+     -6,
+     -12,
+     0
+    ],
+    "kai": [
+     -1,
+     -5,
+     180
+    ],
+    "mia": [
+     -8,
+     -5,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      -2,
+      -11
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -10,
+      -11
+     ],
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w8",
+     "from": [
+      -6,
+      -12
+     ],
+     "z": 3,
+     "color": "#ffb02e",
+     "dur": 2.5,
+     "size": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00 PM",
+     "show": 0,
+     "size": 0.9,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      -16.4,
+      10
+     ],
+     "hide": "w4"
+    },
+    {
+     "text": "SUNLIGHT $10/MIN",
+     "show": "w8",
+     "size": 0.8,
+     "color": "#ffb02e",
+     "pos": [
+      -6,
+      -16.4,
+      9.5
+     ]
+    },
+    {
+     "text": "$10",
+     "show": "w15",
+     "size": 0.8,
+     "color": "#4ade80",
+     "pos": [
+      -6,
+      -12,
+      7.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.6
+    ],
+    [
+     "ding",
+     "w15",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": -6,
+      "y": -9
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w14",
+     "world_az": true,
+     "on": "banker"
+    }
+   ]
+  },
+  {
+   "text": "Then my shadow pointed up. Way up. At a ladder of clouds nobody had ever seen before.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "shadow": [
+     2.5,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "point",
+     "at": 0.3,
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "shadow",
+     "do": "look",
+     "nod": 35,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 35,
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      2.5,
+      3
+     ],
+     "z": 1,
+     "to": [
+      3,
+      -6
+     ],
+     "z_to": 40,
+     "color": "#dfe9ff",
+     "dur": 2.5,
+     "size": 1.2,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "sparkle",
+     "at": "w9",
+     "from": [
+      3,
+      -4
+     ],
+     "z": 14,
+     "color": "#ffffff",
+     "dur": 1.5,
+     "size": 2.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w4",
+     "world_az": true,
+     "az": 180,
+     "tilt": 20
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "We climbed all night, to a palace above the sky.",
+   "set": "ct_cloudpalace",
+   "look": "ct_mystery",
+   "place": {
+    "me": [
+     -1.8,
+     10,
+     180
+    ],
+    "shadow": [
+     1.8,
+     10,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      -1.8,
+      4
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "shadow",
+     "do": "walk",
+     "to": [
+      1.8,
+      4
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "world_az": true,
+     "az": 180,
+     "tilt": 10
+    }
+   ]
+  },
+  {
+   "text": "And there it was. The sun. Locked in a cage of gold, and guarded by a dragon.",
+   "set": "ct_cloudpalace",
+   "look": "ct_mystery",
+   "place": {
+    "me": [
+     -1.8,
+     4,
+     180
+    ],
+    "shadow": [
+     1.8,
+     4,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "cage",
+     "pos": [
+      -5,
+      -24,
+      5.0
+     ],
+     "size": [
+      5,
+      5,
+      7
+     ]
+    },
+    {
+     "name": "dhead",
+     "pos": [
+      4,
+      -38,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       -20
+      ],
+      [
+       "w13",
+       -20
+      ],
+      [
+       "w15",
+       6.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w15"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "terror",
+     "at": "w15"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.7
+    ],
+    [
+     "rise",
+     "w13",
+     0.9
+    ],
+    [
+     "thud",
+     "w15",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:cage",
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "az": 0,
+     "world_az": true,
+     "orbit": 12
+    },
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Whoever pays the most owns the sun. Today, the Shadow Banker paid everything he had.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "cage",
+     "pos": [
+      -5,
+      -24,
+      5.0
+     ],
+     "size": [
+      5,
+      5,
+      7
+     ]
+    },
+    {
+     "name": "dhead",
+     "pos": [
+      4,
+      -38,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w2",
+       -10
+      ],
+      [
+       "w6",
+       4
+      ],
+      [
+       "w10",
+       -8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "SOLD",
+     "show": "w9",
+     "size": 0.9,
+     "color": "#ff3b2f",
+     "pos": [
+      -5,
+      -24,
+      10.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:dhead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w5",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "on": "prop:cage",
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then I'll pay more.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": 0.2,
+     "face": "angry"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "With what? You have nothing.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dhead",
+     "pos": [
+      4,
+      -38,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       12
+      ],
+      [
+       "w4",
+       -6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w3",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "But my shadow had something. Every paycheck we split last night.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "shadow",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w2"
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "$$$",
+     "show": "w5",
+     "size": 0.8,
+     "color": "#4ade80",
+     "over": "shadow"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "We threw the whole mountain of money at its feet.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -1,
+      -15,
+      0.75
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      0.5,
+      -15.5,
+      0.75
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      2,
+      -15,
+      0.75
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -0.2,
+      -16.5,
+      0.75
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      1.4,
+      -16.8,
+      0.75
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      0.5,
+      -17,
+      0
+     ],
+     "show": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -6
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -5
+      ],
+      [
+       6.0,
+       2
+      ],
+      [
+       8,
+       -4
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       -3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "angry"
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "redeyes"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": [
+      -2.5,
+      2
+     ],
+     "z": 2,
+     "to": [
+      0.5,
+      -16
+     ],
+     "z_to": 1,
+     "color": "#ffd23a",
+     "dur": 0.6,
+     "size": 0.7,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.5,
+     "from": [
+      2.5,
+      2
+     ],
+     "z": 2,
+     "to": [
+      0.5,
+      -16
+     ],
+     "z_to": 1,
+     "color": "#ffd23a",
+     "dur": 0.6,
+     "size": 0.7,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.9,
+     "from": [
+      -2.5,
+      2
+     ],
+     "z": 2,
+     "to": [
+      0.5,
+      -16
+     ],
+     "z_to": 1,
+     "color": "#ffd23a",
+     "dur": 0.6,
+     "size": 0.7,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.3,
+     "from": [
+      2.5,
+      2
+     ],
+     "z": 2,
+     "to": [
+      0.5,
+      -16
+     ],
+     "z_to": 1,
+     "color": "#ffd23a",
+     "dur": 0.6,
+     "size": 0.7,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.4,
+     0.6
+    ],
+    [
+     "thud",
+     0.9,
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "tilt": 6
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": -16
+     },
+     "size": "medium",
+     "height": "high",
+     "at": "w5",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The dragon counted every single coin. Then it opened the cage.",
+   "set": "ct_cloudpalace",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     2,
+     180
+    ],
+    "shadow": [
+     2.5,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "pos": [
+      -2.8,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389595,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -21.8,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -22.444365081389595,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -7.2,
+      -24.0,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -6.555634918610405,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5.0,
+      -26.2,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -3.444365081389596,
+      -25.555634918610405,
+      1.5
+     ],
+     "size": [
+      0.25,
+      0.25,
+      7.5
+     ],
+     "color": "#e0a419"
+    },
+    {
+     "pos": [
+      -5,
+      -24,
+      9.0
+     ],
+     "size": [
+      5,
+      5,
+      0.3
+     ],
+     "color": "#e0a419",
+     "hide": "w8"
+    },
+    {
+     "prop": "sun_orb",
+     "name": "sun",
+     "pos": [
+      -5,
+      -24,
+      4.6
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -1,
+      -15,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      0.5,
+      -15.5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      2,
+      -15,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -0.2,
+      -16.5,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      1.4,
+      -16.8,
+      0.75
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      0.5,
+      -17,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "cage",
+     "pos": [
+      -5,
+      -24,
+      5.0
+     ],
+     "size": [
+      5,
+      5,
+      7
+     ]
+    },
+    {
+     "name": "dhead",
+     "pos": [
+      4,
+      -38,
+      15.5
+     ],
+     "size": [
+      10,
+      9,
+      10
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "drag_angry",
+     "at": [
+      4,
+      -40,
+      0
+     ],
+     "style": "golddragon:angry",
+     "scale": 1.4,
+     "z": 6.0,
+     "hover": 0.6,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       14
+      ],
+      [
+       1.2,
+       18
+      ],
+      [
+       2.0,
+       12
+      ],
+      [
+       "w8",
+       -8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": 0,
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 5.5,
+     "color": "#ffb02e",
+     "dur": 0.8,
+     "size": 1.4
+    },
+    {
+     "kind": "sparkle",
+     "at": "w8",
+     "from": [
+      -5,
+      -24
+     ],
+     "z": 9,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 1.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "1, 2, 3...",
+     "show": 0.5,
+     "size": 0.7,
+     "color": "#ffd23a",
+     "pos": [
+      0.5,
+      -17,
+      6
+     ],
+     "hide": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.5,
+     0.4
+    ],
+    [
+     "ding",
+     1.2,
+     0.4
+    ],
+    [
+     "thud",
+     "w8",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dhead",
+     "size": "close",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:cage",
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "The sun rolled out of the palace, and fell back into the sky. Morning, finally.",
+   "set": "ct_magiccity",
+   "look": "ct_weird",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "shadow": [
+     2.5,
+     6,
+     180
+    ],
+    "kai": [
+     -7,
+     3,
+     160
+    ],
+    "mia": [
+     7,
+     3,
+     -160
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": [
+      0,
+      -20
+     ],
+     "z": 40,
+     "to": [
+      0,
+      -26
+     ],
+     "z_to": 24,
+     "color": "#ffb02e",
+     "dur": 1.6,
+     "size": 2.0,
+     "aim": false,
+     "pose": false,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": [
+      0,
+      -26
+     ],
+     "z": 24,
+     "color": "#ffb02e",
+     "dur": 2.0,
+     "size": 2.0,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "tilt": 16
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "The whole town cheered. And every sunlight shop went broke in one minute.",
+   "set": "ct_magiccity",
+   "look": "ct_weird",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "shadow": [
+     2.5,
+     6,
+     180
+    ],
+    "kai": [
+     -4,
+     -6,
+     180
+    ],
+    "mia": [
+     -11,
+     -2,
+     160
+    ],
+    "banker": [
+     -6,
+     -12,
+     0
+    ],
+    "theo": [
+     4,
+     9,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.3,
+     "face": "joy"
+    },
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w10",
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SUNLIGHT $10/MIN",
+     "show": 0,
+     "size": 0.8,
+     "color": "#ffb02e",
+     "pos": [
+      -6,
+      -16.4,
+      9.5
+     ]
+    },
+    {
+     "text": "CLOSED",
+     "show": "w11",
+     "size": 0.9,
+     "color": "#ff3b2f",
+     "pos": [
+      -6,
+      -16.4,
+      8
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.2,
+     0.6
+    ],
+    [
+     "thud",
+     "w11",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "orbit": 10
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w8",
+     "world_az": true,
+     "on": "banker"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w12",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "But that night, the moon was missing too. Who took the moon? Comment below.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "shadow": [
+     2.5,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "redeyes",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 30,
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "terror",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO MOON?",
+     "show": "w5",
+     "size": 1.0,
+     "color": "#9a5bff",
+     "pos": [
+      0,
+      -20,
+      16
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.8
+    ],
+    [
+     "thud",
+     "w11",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "world_az": true,
+     "az": 180,
+     "tilt": 14
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w11",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 4.4,
+     "world_az": true,
+     "on": "shadow"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 5.4,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  }
+ ]
+}
