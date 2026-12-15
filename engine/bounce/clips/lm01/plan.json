@@ -1,0 +1,2620 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "mia": "mia",
+  "theo": "theo",
+  "kai": "kai",
+  "grandma": "grandma",
+  "grandpa": "principal"
+ },
+ "beats": [
+  {
+   "text": "In this town, everything you lose falls up. Into a market in the sky.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "mia": [
+     -3,
+     3,
+     30
+    ],
+    "theo": [
+     3,
+     4,
+     -30
+    ],
+    "me": [
+     0,
+     8,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -2.4,
+      3.4,
+      0.5
+     ],
+     "hide": "w1"
+    },
+    {
+     "prop": "remote",
+     "pos": [
+      2.4,
+      4.2,
+      0.1
+     ],
+     "hide": "w3"
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 40,
+     "at": 0.3
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0,
+     "from": [
+      -2.4,
+      3.4
+     ],
+     "z": 0.5,
+     "to": [
+      -2.4,
+      3.4
+     ],
+     "z_to": 40,
+     "color": "#ffffff",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w3",
+     "from": [
+      2.4,
+      4.2
+     ],
+     "z": 0.5,
+     "to": [
+      2.4,
+      4.2
+     ],
+     "z_to": 40,
+     "color": "#5ad0ff",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      -6,
+      0
+     ],
+     "z": 0.5,
+     "to": [
+      -6,
+      0
+     ],
+     "z_to": 40,
+     "color": "#ffcf6a",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w7",
+     "from": [
+      6,
+      1
+     ],
+     "z": 0.5,
+     "to": [
+      6,
+      1
+     ],
+     "z_to": 40,
+     "color": "#ff7ad9",
+     "dur": 1.2,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.6
+    ],
+    [
+     "rise",
+     "w7",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": 6
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "tilt": 16
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Lost keys. Lost phones. Lost dogs. Even lost money. All of it piled into a mountain, waiting to be sold back.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "kai": [
+     -6,
+     5,
+     -150
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      2,
+      0
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -12.6,
+      2.8,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -9.5,
+      1.4,
+      0.75
+     ]
+    },
+    {
+     "prop": "shoes_pair",
+     "pos": [
+      -8.8,
+      3.2,
+      0.1
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -13.4,
+      1.2,
+      0.5
+     ]
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      -10.2,
+      4.0,
+      0.1
+     ]
+    },
+    {
+     "prop": "remote",
+     "pos": [
+      -11.6,
+      3.8,
+      0.1
+     ]
+    },
+    {
+     "prop": "controller",
+     "pos": [
+      -8.4,
+      0.6000000000000001,
+      0.1
+     ]
+    },
+    {
+     "prop": "mug",
+     "pos": [
+      -13.8,
+      3.6,
+      0.1
+     ]
+    },
+    {
+     "prop": "homework",
+     "pos": [
+      -9.8,
+      4.8,
+      0.05
+     ]
+    },
+    {
+     "prop": "map_paper",
+     "pos": [
+      -12.4,
+      4.6,
+      0.05
+     ]
+    },
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      -10.8,
+      0.19999999999999996,
+      0.0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      -11,
+      2,
+      2
+     ],
+     "size": [
+      8,
+      6,
+      4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KEYS",
+     "show": "w1",
+     "size": 0.5,
+     "color": "#ffcf6a",
+     "pos": [
+      -12.5,
+      2.5,
+      5
+     ]
+    },
+    {
+     "text": "PHONES",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#5ad0ff",
+     "pos": [
+      -9.5,
+      2,
+      5.6
+     ]
+    },
+    {
+     "text": "DOGS",
+     "show": "w5",
+     "size": 0.5,
+     "color": "#ff7ad9",
+     "pos": [
+      -11.5,
+      1.5,
+      6.4
+     ]
+    },
+    {
+     "text": "$$$",
+     "show": "w7",
+     "size": 0.7,
+     "color": "#4ade80",
+     "pos": [
+      -10,
+      2.5,
+      7.2
+     ]
+    },
+    {
+     "text": "FOR SALE",
+     "show": "w13",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      -11,
+      2,
+      8.4
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ],
+    [
+     "ding",
+     "w3",
+     0.4
+    ],
+    [
+     "ding",
+     "w5",
+     0.4
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ],
+    [
+     "thud",
+     "w13",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:pile",
+     "size": "wide",
+     "height": "ground",
+     "at": "w8",
+     "az": 20,
+     "world_az": true,
+     "orbit": 12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": "w13",
+     "world_az": true,
+     "on": "kai"
+    }
+   ]
+  },
+  {
+   "text": "I lost something too. My grandma's gold watch. The last thing she ever gave me.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -25,
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRANDMA'S WATCH",
+     "show": "w5",
+     "size": 0.55,
+     "color": "#ffcf6a",
+     "over": "me",
+     "hide": "w10"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "at": "w10",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "So I climbed the ladder of lanterns. All the way up to the clouds.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     6,
+     8,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fly",
+     "to": [
+      2,
+      4
+     ],
+     "height": 6,
+     "at": 0,
+     "until": "w8",
+     "land": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "sparkle",
+     "at": "w8",
+     "from": [
+      2,
+      4
+     ],
+     "z": 1,
+     "color": "#ffcf6a",
+     "dur": 0.8,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "thud",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The market was run by a stone giant. The Keeper of Lost Things. He could smell what you lost.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     2,
+     4,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w13",
+       -10
+      ],
+      [
+       "w15",
+       0
+      ],
+      [
+       "w17",
+       -10
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    },
+    {
+     "name": "khead",
+     "pos": [
+      -3,
+      -12.5,
+      11
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0.5
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 1.2,
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOST THINGS",
+     "show": "w8",
+     "size": 0.7,
+     "color": "#ffcf6a",
+     "pos": [
+      -3,
+      -9,
+      7.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ],
+    [
+     "rise",
+     "w13",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:kfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -10
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w8",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w14",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "A gold watch. From a grandmother. That costs... one thousand dollars.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     2,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "pitch_keys": [
+      [
+       0,
+       -10
+      ],
+      [
+       "w2",
+       0
+      ],
+      [
+       "w6",
+       -6
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      -3,
+      -12.5,
+      11
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1000",
+     "show": "w6",
+     "size": 1.2,
+     "color": "#4ade80",
+     "pos": [
+      -3,
+      -11,
+      15.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I don't have a thousand dollars!",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     2,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 20,
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then pay with something you'll never get back.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     2,
+     3,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "hide": "w3"
+    },
+    {
+     "id": "keep_reach",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper:reach",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "show": "w3"
+    }
+   ],
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      -3,
+      -12.5,
+      11
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    },
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": "prop:kfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w3",
+     "az": 0,
+     "world_az": true,
+     "crash": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone around me was paying with strange things. A girl gave away her laugh. An old man gave away his best memory.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1,
+     5,
+     180
+    ],
+    "mia": [
+     4,
+     1,
+     160
+    ],
+    "grandpa": [
+     8,
+     2,
+     150
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w17"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": "mia",
+     "to": [
+      -3,
+      -14
+     ],
+     "z_to": 14,
+     "color": "#ff7ad9",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w15",
+     "from": "grandpa",
+     "to": [
+      -3,
+      -14
+     ],
+     "z_to": 14,
+     "color": "#5ad0ff",
+     "dur": 1.0,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "signs": [
+    {
+     "text": "HA HA",
+     "show": "w6",
+     "size": 0.6,
+     "color": "#ff7ad9",
+     "over": "mia",
+     "hide": "w9"
+    },
+    {
+     "text": "MEMORY",
+     "show": "w14",
+     "size": 0.55,
+     "color": "#5ad0ff",
+     "over": "grandpa",
+     "hide": "w17"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w15",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 3,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w5",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": "w13",
+     "world_az": true,
+     "on": "grandpa"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w18",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "Then I looked closer at the mountain. Half of it wasn't lost. It was stolen. By the Keeper himself. His pockets were full of things people still had yesterday.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -6.5,
+     5,
+     -150
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      2,
+      0
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -12.6,
+      2.8,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -9.5,
+      1.4,
+      0.75
+     ]
+    },
+    {
+     "prop": "shoes_pair",
+     "pos": [
+      -8.8,
+      3.2,
+      0.1
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -13.4,
+      1.2,
+      0.5
+     ]
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      -10.2,
+      4.0,
+      0.1
+     ]
+    },
+    {
+     "prop": "remote",
+     "pos": [
+      -11.6,
+      3.8,
+      0.1
+     ]
+    },
+    {
+     "prop": "controller",
+     "pos": [
+      -8.4,
+      0.6000000000000001,
+      0.1
+     ]
+    },
+    {
+     "prop": "mug",
+     "pos": [
+      -13.8,
+      3.6,
+      0.1
+     ]
+    },
+    {
+     "prop": "homework",
+     "pos": [
+      -9.8,
+      4.8,
+      0.05
+     ]
+    },
+    {
+     "prop": "map_paper",
+     "pos": [
+      -12.4,
+      4.6,
+      0.05
+     ]
+    },
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      -10.8,
+      0.19999999999999996,
+      0.0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      -11,
+      2,
+      2
+     ],
+     "size": [
+      8,
+      6,
+      4
+     ]
+    },
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -30,
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "yaw": 170,
+     "at": "w13"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w17"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STOLEN",
+     "show": "w9",
+     "size": 0.8,
+     "color": "#ff3b2f",
+     "pos": [
+      -11,
+      2,
+      7.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.6
+    ],
+    [
+     "rise",
+     "w17",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": "w8",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:kfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w21",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "You're not a shopkeeper. You're a thief. And I know thieves.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     0,
+     1,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "talk",
+     "to": null,
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 25,
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w5",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "I pulled one thread on his coat. And everything he stole came pouring out.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1,
+     -5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep_wide",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper:wide",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w6",
+       -6
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": 2,
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0.2,
+     "from": "me",
+     "color": "#ff3b2f",
+     "dur": 1.0,
+     "size": 0.8,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "bolt",
+     "at": 0.3,
+     "from": "me",
+     "to": [
+      -3,
+      -13
+     ],
+     "z_to": 6,
+     "color": "#ff3b2f",
+     "dur": 0.6,
+     "size": 0.3,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w5",
+     "from": [
+      -3,
+      -12
+     ],
+     "z": 9,
+     "to": [
+      -6,
+      2
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": [
+      -3,
+      -12
+     ],
+     "z": 9,
+     "to": [
+      3,
+      1
+     ],
+     "z_to": 0.3,
+     "color": "#5ad0ff",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w7",
+     "from": [
+      -3,
+      -12
+     ],
+     "z": 9,
+     "to": [
+      -1,
+      4
+     ],
+     "z_to": 0.3,
+     "color": "#ff7ad9",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      -3,
+      -12
+     ],
+     "z": 9,
+     "to": [
+      6,
+      3
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w9",
+     "from": [
+      -3,
+      -12
+     ],
+     "z": 9,
+     "to": [
+      -9,
+      1
+     ],
+     "z_to": 0.3,
+     "color": "#ffffff",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.6
+    ],
+    [
+     "rise",
+     "w5",
+     0.9
+    ],
+    [
+     "ding",
+     "w6",
+     0.4
+    ],
+    [
+     "ding",
+     "w8",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:kfr",
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w5",
+      "w8"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Thousands of things, raining down onto the town below. Right back to their owners.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "mia": [
+     -3,
+     3,
+     30
+    ],
+    "theo": [
+     3,
+     4,
+     -30
+    ],
+    "grandma": [
+     -8.5,
+     7,
+     40
+    ],
+    "kai": [
+     7,
+     5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "soccer_ball",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "remote",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": 0.2,
+     "from": [
+      -3,
+      3
+     ],
+     "z": 40,
+     "to": [
+      -3,
+      3
+     ],
+     "z_to": 1.5,
+     "color": "#ffffff",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.5,
+     "from": [
+      3,
+      4
+     ],
+     "z": 40,
+     "to": [
+      3,
+      4
+     ],
+     "z_to": 1.5,
+     "color": "#5ad0ff",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 0.8,
+     "from": [
+      -8.5,
+      7
+     ],
+     "z": 40,
+     "to": [
+      -8.5,
+      7
+     ],
+     "z_to": 1.5,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.1,
+     "from": [
+      7,
+      5
+     ],
+     "z": 40,
+     "to": [
+      7,
+      5
+     ],
+     "z_to": 1.5,
+     "color": "#ff7ad9",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.4,
+     "from": [
+      0,
+      1
+     ],
+     "z": 40,
+     "to": [
+      0,
+      1
+     ],
+     "z_to": 1.5,
+     "color": "#ffcf6a",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": 1.7,
+     "from": [
+      -10,
+      2
+     ],
+     "z": 40,
+     "to": [
+      -10,
+      2
+     ],
+     "z_to": 1.5,
+     "color": "#5ad0ff",
+     "dur": 1.0,
+     "size": 0.5,
+     "impact": false
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.8
+    ],
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w4",
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 0,
+     "orbit": 12
+    }
+   ]
+  },
+  {
+   "text": "The Keeper's eyes turned red. But the whole market was watching him now. He sat down. And he cried stones.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1,
+     1,
+     180
+    ],
+    "mia": [
+     4,
+     3,
+     170
+    ],
+    "grandpa": [
+     8,
+     4,
+     160
+    ],
+    "kai": [
+     -6,
+     4,
+     -170
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "keep",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "hide": "w0+0.3"
+    },
+    {
+     "id": "keep_red",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper:red",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "show": "w0+0.3",
+     "hide": "w13",
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w5",
+       6
+      ]
+     ]
+    },
+    {
+     "id": "keep_red",
+     "at": [
+      -3,
+      -14,
+      0
+     ],
+     "style": "gatekeeper:red",
+     "scale": 2.4,
+     "z": 0.0,
+     "hover": 0.1,
+     "show": "w13",
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w15",
+       -5
+      ]
+     ],
+     "pitch_keys": [
+      [
+       "w13",
+       6
+      ],
+      [
+       "w16",
+       18
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "khead",
+     "pos": [
+      -3,
+      -12.5,
+      11
+     ],
+     "size": [
+      6,
+      5,
+      6
+     ]
+    },
+    {
+     "name": "kfr",
+     "pos": [
+      -3,
+      -14,
+      7
+     ],
+     "size": [
+      10,
+      6,
+      15
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": "w6"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "angry",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "angry",
+     "at": "w8"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w17",
+     "from": [
+      -4,
+      -12
+     ],
+     "z": 10,
+     "to": [
+      -4.5,
+      -10
+     ],
+     "z_to": 0.4,
+     "color": "#9ca3af",
+     "dur": 0.8,
+     "size": 0.6,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w18",
+     "from": [
+      -2,
+      -12
+     ],
+     "z": 10,
+     "to": [
+      -1.5,
+      -10
+     ],
+     "z_to": 0.4,
+     "color": "#9ca3af",
+     "dur": 0.8,
+     "size": 0.6,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.3,
+     0.8
+    ],
+    [
+     "thud",
+     "w14",
+     0.8
+    ],
+    [
+     "thud",
+     "w17",
+     0.4
+    ],
+    [
+     "thud",
+     "w18",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:khead",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w5",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:kfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w13",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w17",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "And in the pile, I found it. Grandma's watch. Still ticking.",
+   "set": "ct_nightmarket",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -7,
+     5,
+     -150
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      2,
+      0
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -12.6,
+      2.8,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -9.5,
+      1.4,
+      0.75
+     ]
+    },
+    {
+     "prop": "shoes_pair",
+     "pos": [
+      -8.8,
+      3.2,
+      0.1
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "pos": [
+      -13.4,
+      1.2,
+      0.5
+     ]
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      -10.2,
+      4.0,
+      0.1
+     ]
+    },
+    {
+     "prop": "remote",
+     "pos": [
+      -11.6,
+      3.8,
+      0.1
+     ]
+    },
+    {
+     "prop": "controller",
+     "pos": [
+      -8.4,
+      0.6000000000000001,
+      0.1
+     ]
+    },
+    {
+     "prop": "mug",
+     "pos": [
+      -13.8,
+      3.6,
+      0.1
+     ]
+    },
+    {
+     "prop": "homework",
+     "pos": [
+      -9.8,
+      4.8,
+      0.05
+     ]
+    },
+    {
+     "prop": "map_paper",
+     "pos": [
+      -12.4,
+      4.6,
+      0.05
+     ]
+    },
+    {
+     "prop": "tiny_clock",
+     "pos": [
+      -10.8,
+      0.19999999999999996,
+      0.0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      -11,
+      2,
+      2
+     ],
+     "size": [
+      8,
+      6,
+      4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -30,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": "w6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": "me",
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 0.8,
+     "sfx": "sparkle"
+    }
+   ],
+   "signs": [
+    {
+     "text": "tick",
+     "show": "w9",
+     "size": 0.6,
+     "color": "#ffcf6a",
+     "over": "me"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "tick",
+     "w9",
+     0.8
+    ],
+    [
+     "tick",
+     "w10",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -150,
+     "at": "w9",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "But on the back, there was a new name. Not hers. Mine. With tomorrow's date. Who is going to lose me tomorrow? Comment below.",
+   "set": "ct_nightmarket",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -7,
+     5,
+     -150
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.2,
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w13"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MY NAME",
+     "show": "w9",
+     "size": 0.6,
+     "color": "#ff3b2f",
+     "over": "me",
+     "hide": "w12"
+    },
+    {
+     "text": "TOMORROW",
+     "show": "w12",
+     "size": 0.6,
+     "color": "#ff3b2f",
+     "over": "me"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w9",
+     0.8
+    ],
+    [
+     "thud",
+     "w12",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -150,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -150,
+     "at": "w9",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": -7,
+      "y": 5
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w15",
+     "world_az": true,
+     "az": -150,
+     "orbit": 12
+    }
+   ]
+  }
+ ]
+}
