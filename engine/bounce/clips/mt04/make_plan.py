@@ -40,8 +40,9 @@ b("The stairs ended in a throne room. Black stone. A cracked halo. And on the th
   place={"me": [-1.6, 4, 180], "skye": [1.8, 5, 180]}, props=[CROWN_SEAT] + BAGS, frames=[SEAT],
   do=[W("me", [-1.6, 0], 0.1), W("skye", [1.8, 1.2], 0.3), F("me", "sus", "w6"), F("skye", "worried", "w8"), F("me", "shock", "w16")],
   fx=[dict(kind="aura", at="w14", **{"from": [0, -15.2]}, z=5.8, color=RED, dur=1.6, size=0.8, sfx="sparkle")],
+  signs=[SIGN("RED CROWN", pos=[0, -14, 8.5], show="w15", color=RED, size=0.8)],
   life=[0, 0], sfx=[["rise", "w6", 0.6]],
-  shots=[spot(0, -6, "wide", "chest", az=0), spot(0, -14, "wide", "high", at="w6", az=0, tilt=-8), prop("seat", "medium", "w13", az=0, crash=True)])
+  shots=[spot(0, -6, "wide", "chest", az=0), spot(0, -14, "wide", "high", at="w6", az=0, tilt=-8), spot(0, -9, "medium", "chest", at="w13", az=0, tilt=-6)])
 # 2 the shadows stood up: a smoke king, twenty feet tall, wearing the tiny crown
 b("Then the shadows stood up. A king made of smoke, twenty feet tall. Wearing that tiny crown.", set=TH, look="ct_dark",
   place=dict(PL), props=BAGS, frames=[KFR, KHEAD],
@@ -122,13 +123,13 @@ b("The wall printed ten thousand dollars. He gave half to Skye. And the other ha
   shots=[sh("boy", "medium", "chest", 0, 0), sh("skye", "close", "chest", -120, "w7"), sh("me", "close", "chest", 120, "w13")])
 # 14 the crown got warm; floor five, the owner is waiting
 b("But the crown in my hand got warm. And a voice upstairs said: Floor five. The owner is waiting. Who built the Money Tower? Comment below.",
-  set=TH, look="ct_dark", place={"me": [-1, -2, 180], "skye": [2.2, -1, 180]},
+  set=TH, look="ct_dark", place={"me": [-1, -2, 180], "skye": [2.2, -1, 180]}, frames=[KHEAD],
   do=[dict(who="me", do="hold", item="red_crown", at=0), F("me", "sus", 0), F("me", "shock", "w6"), dict(who="me", do="look", nod=35, at="w10"),
       F("skye", "terror", "w12"), F("me", "angry", "w19")],
   fx=[dict(kind="aura", at="w4", **{"from": "me"}, color=RED, dur=2.0, size=0.9), dict(kind="bolt", at="w12", **{"from": [0, -16]}, z=30, to=[0, -16], z_to=8, color=RED, dur=1.4, size=0.8, impact=False)],
   signs=[SIGN("FLOOR 5", pos=[0, -16, 18], show="w12", color=RED, size=1.2), SIGN("THE OWNER", pos=[0, -16, 16.4], show="w14", color=RED, size=0.8)],
   life=[0, 0], sfx=[["rise", "w4", 0.6], ["thud", "w12", 0.8]],
-  shots=[sh("me", "close", "chest", 180, 0), sh("me", "xclose", "chest", 180, "w6", handheld=True), spot(0, -10, "wide", "chest", at="w11", az=0, tilt=-14),
+  shots=[sh("me", "close", "chest", 180, 0), sh("me", "xclose", "chest", 180, "w6", handheld=True), prop("khead", "wide", "w11", az=0, h="chest"),
          sh("me", "close", "chest", 180, "w19")])
 
 json.dump(dict(cine=True, cast={"me": "criminal", "skye": "skye", "boy": "theo"}, beats=B), open("plan.json", "w"), indent=1)
