@@ -961,13 +961,19 @@ def sun_orb(k):
     k.sphere(1.95, (0, 0, 1.6), "#ff9a1f", emit=1.5)
 
 
+def moon_orb(k):
+    """WHO TOOK THE MOON: a big pale glowing moon ball with a soft blue-white glow shell."""
+    k.sphere(1.6, (0, 0, 1.6), "#eef3ff", emit=5.0)
+    k.sphere(1.95, (0, 0, 1.6), "#9ad8ff", emit=1.2)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge gold_coin bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock red_crown sun_orb").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock red_crown sun_orb moon_orb").split()}
 
 
 def build(name, parent=None):
