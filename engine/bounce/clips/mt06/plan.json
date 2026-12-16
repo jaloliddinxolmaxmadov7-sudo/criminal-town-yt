@@ -1,0 +1,2522 @@
+{
+ "cine": true,
+ "cast": {
+  "me": "criminal",
+  "skye": "skye",
+  "kai": "kai",
+  "mia": "mia",
+  "tess": "tess",
+  "theo": "theo",
+  "grandma": "grandma",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "The coin with my face started to burn in Skye's hand. Then it pulled us down, under the Money Tower.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     3.0,
+     2,
+     90
+    ],
+    "me": [
+     -3.0,
+     2,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      -6,
+      4.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "jump",
+     "at": 0.1
+    },
+    {
+     "who": "skye",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "skye",
+     "do": "jump",
+     "at": "w13"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w14"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": "w13"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "skye",
+     "color": "#ff7a1a",
+     "dur": 4.0,
+     "size": 1.1,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w13",
+     "from": [
+      0,
+      2
+     ],
+     "z": 0.5,
+     "color": "#ffcf6a",
+     "dur": 1.4,
+     "size": 2.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w13",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 60,
+     "at": "w5",
+     "world_az": true,
+     "handheld": true,
+     "on": "skye"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "high",
+     "at": "w12",
+     "world_az": true,
+     "az": 0,
+     "shake": [
+      "w13",
+      "w17"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Under the city was a giant mint. Rivers of gold, and coins falling like rain, day and night.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     6,
+     180
+    ],
+    "skye": [
+     2.5,
+     6,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -6,
+      -6,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      6.5,
+      -6.5,
+      0.75
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "drop",
+     "height": 10,
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "skye",
+     "do": "drop",
+     "height": 10,
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": -25,
+     "at": "w8"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w9",
+     "from": [
+      -6,
+      -4
+     ],
+     "z": 30,
+     "to": [
+      -6,
+      -4
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w11",
+     "from": [
+      5,
+      -5
+     ],
+     "z": 30,
+     "to": [
+      5,
+      -5
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      -2,
+      -8
+     ],
+     "z": 30,
+     "to": [
+      -2,
+      -8
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w14",
+     "from": [
+      8,
+      -2
+     ],
+     "z": 30,
+     "to": [
+      8,
+      -2
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w15",
+     "from": [
+      -9,
+      -6
+     ],
+     "z": 30,
+     "to": [
+      -9,
+      -6
+     ],
+     "z_to": 0.3,
+     "color": "#ffcf6a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.8,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 0,
+     "orbit": 22
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w13",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every coin had a face on it. The faces of people from our town.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.5,
+     3,
+     180
+    ],
+    "skye": [
+     2.5,
+     3.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -1.2,
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      0,
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      1.2,
+      1.0,
+      1.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "show": "w8",
+     "size": 0.4,
+     "color": "#ffcf6a",
+     "pos": [
+      -1.2,
+      1.0,
+      2.0
+     ]
+    },
+    {
+     "text": "MIA",
+     "show": "w9",
+     "size": 0.4,
+     "color": "#ffcf6a",
+     "pos": [
+      0,
+      1.0,
+      2.0
+     ]
+    },
+    {
+     "text": "TESS",
+     "show": "w10",
+     "size": 0.4,
+     "color": "#ffcf6a",
+     "pos": [
+      1.2,
+      1.0,
+      2.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w8",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w6",
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w11",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "These coins are people! It turns people into money!",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     1.8,
+     3,
+     90
+    ],
+    "me": [
+     -1.8,
+     3,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "terror",
+     "listen_face": "shock"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w6",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "On the biggest pile sat the Coin Maker. A safe as big as a house, with teeth made of coins.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     4,
+     180
+    ],
+    "skye": [
+     2.5,
+     4,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_angry",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:angry",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -4
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -3
+      ],
+      [
+       6.0,
+       2
+      ]
+     ],
+     "hide": "w15"
+    },
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -4
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -3
+      ],
+      [
+       6.0,
+       2
+      ]
+     ],
+     "show": "w15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -14,
+      8.5
+     ],
+     "size": [
+      16,
+      6,
+      18
+     ]
+    },
+    {
+     "name": "mount",
+     "pos": [
+      0,
+      -26,
+      6
+     ],
+     "size": [
+      30,
+      20,
+      12
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w15"
+    },
+    {
+     "who": "skye",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w15"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COIN MAKER",
+     "show": "w6",
+     "size": 1.2,
+     "color": "#ffcf6a",
+     "pos": [
+      0,
+      -13,
+      17.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.8
+    ],
+    [
+     "thud",
+     "w15",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:mount",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "still": true
+    },
+    {
+     "on": "prop:safef",
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w16",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "text": "One face is missing. Yours, little thief. You will be my most valuable coin.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -2.5,
+     4,
+     180
+    ],
+    "skye": [
+     2.5,
+     4,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w4",
+       -12
+      ],
+      [
+       "w8",
+       4
+      ],
+      [
+       "w12",
+       -10
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -14,
+      8.5
+     ],
+     "size": [
+      16,
+      6,
+      18
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w4",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": "prop:safef",
+     "size": "close",
+     "height": "chest",
+     "at": "w8",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Its mouth opened, and a storm of gold pulled me in. Skye grabbed my hand.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.2,
+     3,
+     180
+    ],
+    "skye": [
+     2.2,
+     4.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       -16
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -14,
+      8.5
+     ],
+     "size": [
+      16,
+      6,
+      18
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "struggle_up",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "dist": -2.5,
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "walk",
+     "to": [
+      2.6,
+      3.6
+     ],
+     "at": "w10"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w11",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "furious",
+     "at": "w11"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w4",
+     "from": [
+      -1.2,
+      1
+     ],
+     "z": 1.5,
+     "to": [
+      0,
+      -15
+     ],
+     "z_to": 7,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 1.4,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0,
+     "world_az": true,
+     "handheld": true,
+     "shake": [
+      "w4",
+      "w10"
+     ],
+     "on": "me"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 210,
+     "at": "w10",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Use the crown!",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "skye": [
+     2.0,
+     2,
+     90
+    ],
+    "me": [
+     -2.0,
+     2,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -4
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -3
+      ],
+      [
+       6.0,
+       2
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "furious",
+     "listen_face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "I put on the red crown. And red fire came out of my hand, bigger than the machine.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.5,
+     4,
+     180
+    ],
+    "skye": [
+     3,
+     5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -4
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -3
+      ],
+      [
+       6.0,
+       2
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -14,
+      8.5
+     ],
+     "size": [
+      16,
+      6,
+      18
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "redeyes",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w7",
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w4",
+     "from": "me",
+     "color": "#ff2236",
+     "dur": 1.4,
+     "size": 1.4,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "fire",
+     "at": "w8",
+     "from": "me",
+     "to": [
+      0,
+      -15
+     ],
+     "z_to": 8,
+     "color": "#ff2236",
+     "dur": 1.6,
+     "size": 3.0,
+     "power": 1.8,
+     "cast_pose": "hold_forward"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w8",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 7
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w7",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w14",
+      "w17"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The Coin Maker cracked open. A thousand coins jumped out, and turned back into people.",
+   "set": "ct_goldvault",
+   "look": "ct_dusk",
+   "place": {
+    "me": [
+     -2.5,
+     4,
+     180
+    ],
+    "skye": [
+     2.5,
+     4,
+     180
+    ],
+    "kai": [
+     -6,
+     -6,
+     0
+    ],
+    "mia": [
+     -2.5,
+     -8,
+     0
+    ],
+    "tess": [
+     2.5,
+     -8,
+     0
+    ],
+    "theo": [
+     6,
+     -6,
+     0
+    ],
+    "grandma": [
+     -9,
+     -3,
+     20
+    ],
+    "jax": [
+     9,
+     -3,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "safe_open",
+     "at": [
+      0,
+      -17,
+      0
+     ],
+     "style": "safemonster:open",
+     "scale": 3.4,
+     "z": 3.8,
+     "hover": 0.25,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       1.5,
+       -4
+      ],
+      [
+       3.0,
+       3
+      ],
+      [
+       4.5,
+       -3
+      ],
+      [
+       6.0,
+       2
+      ]
+     ],
+     "hide": "w3",
+     "scale_keys": [
+      [
+       0,
+       3.4
+      ],
+      [
+       "w3",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "safef",
+     "pos": [
+      0,
+      -14,
+      8.5
+     ],
+     "size": [
+      16,
+      6,
+      18
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "tess",
+     "do": "show",
+     "at": "w12"
+    },
+    {
+     "who": "theo",
+     "do": "show",
+     "at": "w13"
+    },
+    {
+     "who": "grandma",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "joy",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w3",
+     "from": [
+      0,
+      -17
+     ],
+     "z": 6,
+     "color": "#ffcf6a",
+     "dur": 1.4,
+     "size": 4.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "sparkle",
+     "at": "w10",
+     "from": [
+      0,
+      -6
+     ],
+     "z": 1.0,
+     "color": "#ffcf6a",
+     "dur": 1.6,
+     "size": 3.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:safef",
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0.2,
+      1.0
+     ]
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "world_az": true,
+     "az": 0
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w13",
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "Families ran to each other. And every pocket was full of the money the machine had stolen.",
+   "set": "ct_goldvault",
+   "look": "ct_dusk",
+   "place": {
+    "kai": [
+     -5.5,
+     -3,
+     90
+    ],
+    "mia": [
+     -3.2,
+     -3,
+     -90
+    ],
+    "tess": [
+     3.2,
+     -4,
+     90
+    ],
+    "theo": [
+     5.5,
+     -4,
+     -90
+    ],
+    "grandma": [
+     -11,
+     4,
+     30
+    ],
+    "jax": [
+     11,
+     4,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      -6,
+      -6,
+      0.75
+     ]
+    },
+    {
+     "prop": "money_bag",
+     "pos": [
+      6.5,
+      -6.5,
+      0.75
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "run",
+     "to": [
+      -9,
+      1.5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      9,
+      1.5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "hug",
+     "to": "mia",
+     "at": 0.2,
+     "until": "w5"
+    },
+    {
+     "who": "tess",
+     "do": "hug",
+     "to": "theo",
+     "at": 0.3,
+     "until": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w7"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "money_bag",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.6
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -3.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "orbit": 10
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 220,
+     "at": "w7",
+     "world_az": true,
+     "on": "grandma"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w12",
+     "world_az": true,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody in this town is money anymore!",
+   "set": "ct_goldvault",
+   "look": "ct_dusk",
+   "place": {
+    "skye": [
+     2.2,
+     3,
+     90
+    ],
+    "me": [
+     -2.2,
+     3,
+     -90
+    ],
+    "kai": [
+     -6,
+     -2,
+     20
+    ],
+    "mia": [
+     6,
+     -2,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "talk",
+     "to": "me",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "happy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "skye"
+    }
+   ]
+  },
+  {
+   "text": "But inside the broken machine, one coin was still warm. It didn't have a face. It had a door. Door number seven. Where does it go? Comment below.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "me": [
+     -1.8,
+     2,
+     -90
+    ],
+    "skye": [
+     1.8,
+     2.5,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      11,
+      -10,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      -14,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "gold_pile",
+     "pos": [
+      14,
+      -5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "red_crown",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w16"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "shock",
+     "at": "w19"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w24"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": "w24"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": "me",
+     "color": "#ff7a1a",
+     "dur": 1.4,
+     "size": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "DOOR 7",
+     "show": "w19",
+     "size": 1.0,
+     "color": "#ffcf6a",
+     "over": "me"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w9",
+     0.6
+    ],
+    [
+     "thud",
+     "w19",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -40,
+     "at": "w9",
+     "world_az": true,
+     "handheld": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w14",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w19",
+     "world_az": true,
+     "on": "me"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w24",
+     "world_az": true,
+     "on": "skye"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -25,
+     "at": "w26",
+     "world_az": true,
+     "on": "me"
+    }
+   ]
+  }
+ ]
+}
