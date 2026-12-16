@@ -37,7 +37,7 @@ b("Aren pressed the coin with the number seven. It opened like a tiny door. And 
       F("aren", "shock", "w9"), dict(who="aren", do="vanish", at="w16")],
   fx=[dict(kind="aura", at=0, **{"from": "aren"}, color=PURPLE, dur=1.4, size=1.0, sfx="whoosh"),
       dict(kind="aura", at="w9", **{"from": [0, 2]}, z=2.5, color=PURPLE, dur=2.4, size=2.2)],
-  signs=[SIGN("7", over="aren", show="w6", hide="w15", color=GOLD, size=1.0)], life=[0, 0], sfx=[["ding", "w6", 0.6], ["whoosh", "w16", 1.0]],
+  signs=[SIGN("SEVEN", over="aren", show="w6", hide="w15", color=GOLD, size=0.8)], life=[0, 0], sfx=[["ding", "w6", 0.6], ["whoosh", "w16", 1.0]],
   shots=[sh("aren", "close", "chest", 180, 0), sh("aren", "xclose", "chest", 170, "w8", handheld=True), spot(0, 3, "medium", "chest", at="w14", az=180, shake=["w16", "w19"])])
 # 1 a forest where money grew on trees; gold coins hang like apples
 b("He landed in a forest where money grew on trees. Gold coins hung from every branch, like apples.", set=GR, look="ct_weird",
@@ -97,7 +97,7 @@ b("Without her gold, her crown was just a hat. And the Queen shrank to the size 
                                                                      z_keys=[[0, QZ], ["w11", QZ], ["w18", 1.0]])], frames=[QFR],
   do=[F("aren", "smug", "w8"), F("mia", "joy", "w14"), dict(who="mia", do="jump", at="w16")],
   life=[0, 0], sfx=[["rise", "w11", 0.7], ["ding", "w18", 0.6]],
-  shots=[prop("qfr", "wide", 0, az=0, h="ground", tilt=-12), spot(0, -6, "medium", "chest", at="w11", az=180), sh("aren", "close", "chest", 170, "w18")])
+  shots=[spot(0, 9, "wide", "ground", az=0, tilt=-25), spot(0, -6, "medium", "chest", at="w11", az=180), sh("aren", "close", "chest", 170, "w18")])
 # 10 the workers dropped their bags and picked the fruit for themselves
 b("The workers dropped their heavy bags. And for the first time, they picked the fruit for themselves.", set=GR, look="ct_dusk",
   place={w: [x, y - 2, 180] for w, (x, y, r) in WORKERS.items()}, props=[dict(prop="gold_coin", pos=[x, y - 1.2, 4.2]) for w, (x, y, r) in WORKERS.items()],
@@ -113,7 +113,7 @@ b("But on the last tree hung a coin that wasn't gold. It was black. Door number 
   set=GR, look="ct_dark", place={"aren": [0, 3, 180]}, props=[dict(prop="gold_coin", name="blackcoin", pos=[0, 0.8, 3.4])],
   do=[F("aren", "sus", 0), W("aren", [0, 2], 0.2), F("aren", "shock", "w13"), dict(who="aren", do="hold", item="gold_coin", at="w14"), P("aren", "hold_forward", "w15", face="shock", keep=True)],
   fx=[dict(kind="aura", at="w11", **{"from": [0, 0.8]}, z=3.6, color=BLACK, dur=2.0, size=0.9)],
-  signs=[SIGN("8", over="aren", show="w16", color="#ff3b2f", size=1.1), SIGN("TICK TOCK", pos=[0, 0.6, 5.0], show="w19", color="#ffffff", size=0.6)],
+  signs=[SIGN("EIGHT", over="aren", show="w16", color="#ff3b2f", size=0.8)],
   life=[0, 0], sfx=[["rise", "w11", 0.7], ["ding", "w19", 0.6], ["ding", "w20", 0.6]],
   shots=[sh("aren", "medium", "chest", 140, 0), prop("blackcoin", "close", "w8", az=180, h="chest"), sh("aren", "close", "chest", 140, "w15"), sh("aren", "xclose", "chest", 150, 5.6, handheld=True),
          spot(0, 1, "wide", "chest", at=7.0, az=180, orbit=10)])

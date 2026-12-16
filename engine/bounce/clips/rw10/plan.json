@@ -82,9 +82,9 @@
    ],
    "signs": [
     {
-     "text": "7",
+     "text": "SEVEN",
      "show": "w6",
-     "size": 1.0,
+     "size": 0.8,
      "color": "#ffd23a",
      "over": "aren",
      "hide": "w15"
@@ -2055,13 +2055,16 @@
    ],
    "shots": [
     {
-     "on": "prop:qfr",
+     "on": {
+      "x": 0,
+      "y": 9
+     },
      "size": "wide",
      "height": "ground",
      "at": 0,
-     "az": 0,
      "world_az": true,
-     "tilt": -12
+     "az": 0,
+     "tilt": -25
     },
     {
      "on": {
@@ -2428,22 +2431,11 @@
    ],
    "signs": [
     {
-     "text": "8",
+     "text": "EIGHT",
      "show": "w16",
-     "size": 1.1,
+     "size": 0.8,
      "color": "#ff3b2f",
      "over": "aren"
-    },
-    {
-     "text": "TICK TOCK",
-     "show": "w19",
-     "size": 0.6,
-     "color": "#ffffff",
-     "pos": [
-      0,
-      0.6,
-      5.0
-     ]
     }
    ],
    "life": [
