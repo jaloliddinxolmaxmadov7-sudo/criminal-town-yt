@@ -1,0 +1,2519 @@
+{
+ "cine": true,
+ "cast": {
+  "aren": "criminal",
+  "mia": "mia",
+  "jax": "jax",
+  "tess": "tess",
+  "kai": "kai",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "Aren pressed the coin with the number seven. It opened like a tiny door. And he fell right through it.",
+   "set": "ct_goldvault",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "aren",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "get_up",
+     "at": "w3"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "vanish",
+     "at": "w16"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": "aren",
+     "color": "#9a5bff",
+     "dur": 1.4,
+     "size": 1.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      2
+     ],
+     "z": 2.5,
+     "color": "#9a5bff",
+     "dur": 2.4,
+     "size": 2.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "7",
+     "show": "w6",
+     "size": 1.0,
+     "color": "#ffd23a",
+     "over": "aren",
+     "hide": "w15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.6
+    ],
+    [
+     "whoosh",
+     "w16",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 170,
+     "at": "w8",
+     "world_az": true,
+     "handheld": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "world_az": true,
+     "az": 180,
+     "shake": [
+      "w16",
+      "w19"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He landed in a forest where money grew on trees. Gold coins hung from every branch, like apples.",
+   "set": "ct_grove",
+   "look": "ct_weird",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "coinfr",
+     "pos": [
+      -7,
+      -5,
+      4.3
+     ],
+     "size": [
+      4,
+      3,
+      3
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "drop",
+     "height": 12,
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "aren",
+     "do": "get_up",
+     "at": "w4"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "look",
+     "nod": -20,
+     "at": "w11"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "point",
+     "at": "w14",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      0,
+      4
+     ],
+     "z": 12,
+     "color": "#9a5bff",
+     "dur": 0.8,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.8,
+     0.7
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 4
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w9",
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "on": "prop:coinfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w14",
+     "az": 150,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But nobody picked them. Everyone walked past with their eyes on the ground.",
+   "set": "ct_grove",
+   "look": "ct_weird",
+   "place": {
+    "aren": [
+     -1,
+     6,
+     120
+    ],
+    "mia": [
+     -8,
+     2,
+     -90
+    ],
+    "jax": [
+     8,
+     -2,
+     90
+    ],
+    "tess": [
+     -9,
+     -6,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      6,
+      2
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      -6,
+      -2
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "tess",
+     "do": "walk",
+     "to": [
+      5,
+      -6
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    },
+    {
+     "who": "tess",
+     "do": "look",
+     "nod": 30,
+     "at": 0.2
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -90,
+     "at": "w5",
+     "world_az": true,
+     "follow": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 120,
+     "at": "w10",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Don't touch the gold! The Queen counts every single coin.",
+   "set": "ct_grove",
+   "look": "ct_weird",
+   "place": {
+    "mia": [
+     1.8,
+     3,
+     90
+    ],
+    "aren": [
+     -1.8,
+     3,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "terror",
+     "listen_face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Then the trees shook. A giant bug queen flew down, wearing a crown made of coins.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -2,
+     4,
+     180
+    ],
+    "mia": [
+     2,
+     4.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       20
+      ],
+      [
+       "w9",
+       12.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "qfr",
+     "pos": [
+      0,
+      -6,
+      16.0
+     ],
+     "size": [
+      12,
+      6,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w9"
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$ CROWN $",
+     "show": "w12",
+     "size": 0.8,
+     "color": "#ffd23a",
+     "pos": [
+      0,
+      -5,
+      21.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w5",
+     0.9
+    ],
+    [
+     "thud",
+     "w9",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180,
+     "shake": [
+      0.2,
+      1.0
+     ]
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 9
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "world_az": true,
+     "az": 0,
+     "tilt": -25
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w10",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:qfr",
+     "size": "wide",
+     "height": "ground",
+     "at": "w13",
+     "az": 0,
+     "world_az": true,
+     "tilt": -12
+    }
+   ]
+  },
+  {
+   "text": "Who picked my fruit? Whoever steals one coin works for me for a hundred years.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -2,
+     4,
+     180
+    ],
+    "mia": [
+     2,
+     4.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w4",
+       -10
+      ],
+      [
+       "w8",
+       4
+      ],
+      [
+       "w12",
+       -8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "qfr",
+     "pos": [
+      0,
+      -6,
+      16.0
+     ],
+     "size": [
+      12,
+      6,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100 YEARS",
+     "show": "w13",
+     "size": 0.9,
+     "color": "#ff3b2f",
+     "pos": [
+      0,
+      -5,
+      21.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w13",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:qfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w6",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:qfr",
+     "size": "wide",
+     "height": "ground",
+     "at": "w11",
+     "az": 20,
+     "world_az": true,
+     "tilt": -12
+    }
+   ]
+  },
+  {
+   "text": "Behind her came her workers. Hundreds of kids, carrying her gold, never allowed to rest.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "mia": [
+     -6,
+     3,
+     90
+    ],
+    "jax": [
+     -3,
+     5.5,
+     90
+    ],
+    "tess": [
+     1,
+     3.5,
+     90
+    ],
+    "kai": [
+     4.5,
+     6,
+     90
+    ],
+    "theo": [
+     8,
+     4,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "money_bag",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      3,
+      3
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      6,
+      5.5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "tess",
+     "do": "walk",
+     "to": [
+      10,
+      3.5
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      13.5,
+      6
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      17,
+      4
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": 4.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "on": {
+      "x": 9,
+      "y": 4.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w7",
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": "w11",
+     "world_az": true,
+     "follow": true,
+     "on": "kai"
+    }
+   ]
+  },
+  {
+   "text": "Then I'll steal all of it.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     -1.8,
+     3,
+     -90
+    ],
+    "mia": [
+     1.8,
+     3,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "talk",
+     "to": "mia",
+     "at": 0,
+     "face": "smug",
+     "listen_face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "Aren opened a rift in the sky. And every coin in the forest fell through it, like golden rain, into the workers' hands.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     -1.5,
+     180
+    ],
+    "mia": [
+     -6,
+     1,
+     180
+    ],
+    "jax": [
+     -3,
+     3.5,
+     180
+    ],
+    "tess": [
+     1,
+     1.5,
+     180
+    ],
+    "kai": [
+     4.5,
+     4,
+     180
+    ],
+    "theo": [
+     8,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -7,
+      -6,
+      4.2
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      -5,
+      5.0
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -8,
+      -4,
+      3.6
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      7,
+      -6,
+      4.4
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      6.2,
+      -4.6,
+      3.8
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      -5,
+      5.1
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -4,
+      -9,
+      4.8
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4,
+      -9,
+      4.6
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -2,
+      -10,
+      5.4
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      2.5,
+      -10.5,
+      3.9
+     ],
+     "hide": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.1,
+     "face": "redeyes",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w19",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -4
+     ],
+     "z": 22,
+     "color": "#9a5bff",
+     "dur": 2.0,
+     "size": 2.0,
+     "sfx": "whoosh"
+    },
+    {
+     "kind": "bolt",
+     "at": 0.3,
+     "from": "aren",
+     "z": 3,
+     "to": [
+      0,
+      -4
+     ],
+     "z_to": 22,
+     "color": "#9a5bff",
+     "dur": 1.4,
+     "size": 1.2,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      -6,
+      1
+     ],
+     "z": 30,
+     "to": [
+      -6,
+      1
+     ],
+     "z_to": 1.8,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w13",
+     "from": [
+      -3,
+      3.5
+     ],
+     "z": 30,
+     "to": [
+      -3,
+      3.5
+     ],
+     "z_to": 1.8,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w15",
+     "from": [
+      1,
+      1.5
+     ],
+     "z": 30,
+     "to": [
+      1,
+      1.5
+     ],
+     "z_to": 1.8,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w17",
+     "from": [
+      4.5,
+      4
+     ],
+     "z": 30,
+     "to": [
+      4.5,
+      4
+     ],
+     "z_to": 1.8,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w18",
+     "from": [
+      8,
+      2
+     ],
+     "z": 30,
+     "to": [
+      8,
+      2
+     ],
+     "z_to": 1.8,
+     "color": "#ffd23a",
+     "dur": 0.9,
+     "size": 0.7,
+     "impact": false
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "fx": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "world_az": true,
+     "az": 180,
+     "tilt": -24
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 4
+     },
+     "size": "wide",
+     "height": "high",
+     "at": "w15",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "Without her gold, her crown was just a hat. And the Queen shrank to the size of a ladybug.",
+   "set": "ct_grove",
+   "look": "ct_dusk",
+   "place": {
+    "aren": [
+     0,
+     4,
+     180
+    ],
+    "mia": [
+     4.6,
+     4.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "queen",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "queen",
+     "scale": 3.2,
+     "z": 12.0,
+     "hover": 0.6,
+     "flap": 2.0,
+     "scale_keys": [
+      [
+       0,
+       3.2
+      ],
+      [
+       "w11",
+       3.2
+      ],
+      [
+       "w14",
+       1.5
+      ],
+      [
+       "w18",
+       0.3
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       12.0
+      ],
+      [
+       "w11",
+       12.0
+      ],
+      [
+       "w18",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "qfr",
+     "pos": [
+      0,
+      -6,
+      16.0
+     ],
+     "size": [
+      12,
+      6,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w14"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w16"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w11",
+     0.7
+    ],
+    [
+     "ding",
+     "w18",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:qfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -12
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w11",
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w18",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "The workers dropped their heavy bags. And for the first time, they picked the fruit for themselves.",
+   "set": "ct_grove",
+   "look": "ct_dusk",
+   "place": {
+    "mia": [
+     -6,
+     1,
+     180
+    ],
+    "jax": [
+     -3,
+     3.5,
+     180
+    ],
+    "tess": [
+     1,
+     1.5,
+     180
+    ],
+    "kai": [
+     4.5,
+     4,
+     180
+    ],
+    "theo": [
+     8,
+     2,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -6,
+      1.8,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      -3,
+      4.3,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      1,
+      2.3,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      4.5,
+      4.8,
+      4.2
+     ]
+    },
+    {
+     "prop": "gold_coin",
+     "pos": [
+      8,
+      2.8,
+      4.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "tess",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": "w15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "tess"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w13",
+     "world_az": true,
+     "on": "jax"
+    }
+   ]
+  },
+  {
+   "text": "You're the Riftwalker! Everybody talks about you!",
+   "set": "ct_grove",
+   "look": "ct_dusk",
+   "place": {
+    "mia": [
+     1.8,
+     3,
+     90
+    ],
+    "aren": [
+     -1.8,
+     3,
+     -90
+    ],
+    "jax": [
+     5,
+     6,
+     150
+    ],
+    "tess": [
+     -5,
+     6,
+     -150
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "talk",
+     "to": "aren",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "mia"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w4",
+     "world_az": true,
+     "on": "aren"
+    }
+   ]
+  },
+  {
+   "text": "But on the last tree hung a coin that wasn't gold. It was black. Door number eight. And it was ticking. What's behind door eight? Comment below.",
+   "set": "ct_grove",
+   "look": "ct_dark",
+   "place": {
+    "aren": [
+     0,
+     3,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "gold_coin",
+     "name": "blackcoin",
+     "pos": [
+      0,
+      0.8,
+      3.4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "aren",
+     "do": "walk",
+     "to": [
+      0,
+      2
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "aren",
+     "do": "face",
+     "face": "shock",
+     "at": "w13"
+    },
+    {
+     "who": "aren",
+     "do": "hold",
+     "item": "gold_coin",
+     "at": "w14"
+    },
+    {
+     "who": "aren",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w15",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": [
+      0,
+      0.8
+     ],
+     "z": 3.6,
+     "color": "#22202a",
+     "dur": 2.0,
+     "size": 0.9
+    }
+   ],
+   "signs": [
+    {
+     "text": "8",
+     "show": "w16",
+     "size": 1.1,
+     "color": "#ff3b2f",
+     "over": "aren"
+    },
+    {
+     "text": "TICK TOCK",
+     "show": "w19",
+     "size": 0.6,
+     "color": "#ffffff",
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w11",
+     0.7
+    ],
+    [
+     "ding",
+     "w19",
+     0.6
+    ],
+    [
+     "ding",
+     "w20",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "on": "prop:blackcoin",
+     "size": "close",
+     "height": "chest",
+     "at": "w8",
+     "az": 180,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 140,
+     "at": "w15",
+     "world_az": true,
+     "on": "aren"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 150,
+     "at": 5.6,
+     "world_az": true,
+     "handheld": true,
+     "on": "aren"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 7.0,
+     "world_az": true,
+     "az": 180,
+     "orbit": 10
+    }
+   ]
+  }
+ ]
+}
