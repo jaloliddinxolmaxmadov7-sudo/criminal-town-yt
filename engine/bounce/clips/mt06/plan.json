@@ -968,7 +968,7 @@
     },
     {
      "on": "prop:safef",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "at": "w6",
      "az": 0,
@@ -1237,11 +1237,6 @@
     },
     {
      "who": "me",
-     "do": "struggle_up",
-     "at": 0.3
-    },
-    {
-     "who": "me",
      "do": "face",
      "face": "terror",
      "at": 0.3
@@ -1308,14 +1303,22 @@
    ],
    "shots": [
     {
+     "on": "prop:safef",
      "size": "medium",
      "height": "chest",
-     "az": 160,
      "at": 0,
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 170,
+     "at": "w5",
      "world_az": true,
      "handheld": true,
      "shake": [
-      "w4",
+      "w5",
       "w10"
      ],
      "on": "me"
@@ -1676,32 +1679,32 @@
     ],
     "kai": [
      -6,
-     -6,
+     0,
      0
     ],
     "mia": [
-     -2.5,
-     -8,
+     -3,
+     -1.5,
      0
     ],
     "tess": [
-     2.5,
-     -8,
+     3,
+     -1.5,
      0
     ],
     "theo": [
      6,
-     -6,
+     0,
      0
     ],
     "grandma": [
      -9,
-     -3,
+     1,
      20
     ],
     "jax": [
      9,
-     -3,
+     1,
      -20
     ]
    },
@@ -1974,15 +1977,12 @@
      ]
     },
     {
-     "on": {
-      "x": 0,
-      "y": -6
-     },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
+     "az": 0,
      "at": "w8",
      "world_az": true,
-     "az": 0
+     "on": "mia"
     },
     {
      "size": "close",
@@ -2001,32 +2001,32 @@
    "place": {
     "kai": [
      -5.5,
-     -3,
+     1,
      90
     ],
     "mia": [
      -3.2,
-     -3,
+     1,
      -90
     ],
     "tess": [
      3.2,
-     -4,
+     0.5,
      90
     ],
     "theo": [
      5.5,
-     -4,
+     0.5,
      -90
     ],
     "grandma": [
-     -11,
-     4,
+     -12,
+     8,
      30
     ],
     "jax": [
-     11,
-     4,
+     12,
+     8,
      -30
     ]
    },
@@ -2085,8 +2085,8 @@
      "who": "grandma",
      "do": "run",
      "to": [
-      -9,
-      1.5
+      -10.5,
+      5.5
      ],
      "at": 0.1
     },
@@ -2094,8 +2094,8 @@
      "who": "jax",
      "do": "run",
      "to": [
-      9,
-      1.5
+      10.5,
+      5.5
      ],
      "at": 0.1
     },
@@ -2193,16 +2193,12 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": -3.5
-     },
      "size": "medium",
      "height": "chest",
+     "az": -60,
      "at": 0,
      "world_az": true,
-     "az": 0,
-     "orbit": 10
+     "on": "kai"
     },
     {
      "size": "close",
@@ -2213,15 +2209,12 @@
      "on": "grandma"
     },
     {
-     "on": {
-      "x": 0,
-      "y": -2
-     },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
+     "az": 220,
      "at": "w12",
      "world_az": true,
-     "az": 0
+     "on": "grandma"
     }
    ]
   },

@@ -32,7 +32,7 @@ COINS = [dict(prop="gold_coin", pos=[x, 1.0, 1.1]) for x in (-1.2, 0, 1.2)]
 RAIN = lambda ts, z=30: [dict(kind="bolt", at=t, **{"from": [x, y]}, z=z, to=[x, y], z_to=0.3, color=GOLD, dur=0.9, size=0.7, impact=False) for t, (x, y) in ts]
 PL = {"me": [-2.5, 4, 180], "skye": [2.5, 4, 180]}
 CROWN = lambda at=0: dict(who="me", do="hold", item="red_crown", at=at)
-FOLK = {"kai": [-6, -6, 0], "mia": [-2.5, -8, 0], "tess": [2.5, -8, 0], "theo": [6, -6, 0], "grandma": [-9, -3, 20], "jax": [9, -3, -20]}
+FOLK = {"kai": [-6, 0, 0], "mia": [-3, -1.5, 0], "tess": [3, -1.5, 0], "theo": [6, 0, 0], "grandma": [-9, 1, 20], "jax": [9, 1, -20]}
 
 # 0 the coin with my face burns, pulls us down under the tower
 b("The coin with my face started to burn in Skye's hand. Then it pulled us down, under the Money Tower.", set=GV, look="ct_dark",
@@ -68,7 +68,7 @@ b("On the biggest pile sat the Coin Maker. A safe as big as a house, with teeth 
   props=PILES, turkeys=[SAFE(hide="w15"), SAFE("open", show="w15")], frames=[SAFEF, MOUNT],
   do=[CROWN(0), F("me", "sus", 0), F("skye", "worried", 0), F("me", "terror", "w15"), dict(who="skye", do="backwards", dist=1.5, at="w15")],
   signs=[SIGN("COIN MAKER", pos=[0, SY + 4, 17.5], show="w6", color=GOLD, size=1.2)], life=[0, 0], sfx=[["thud", "w6", 0.8], ["thud", "w15", 0.9]],
-  shots=[prop("mount", "wide", 0, az=0, h="ground", still=True), prop("safef", "wide", "w6", az=0, h="chest"), sh("me", "close", "chest", 170, "w16")])
+  shots=[prop("mount", "wide", 0, az=0, h="ground", still=True), prop("safef", "medium", "w6", az=0, h="chest"), sh("me", "close", "chest", 170, "w16")])
 # 5 COIN MAKER: one face is missing. Yours.
 b("One face is missing. Yours, little thief. You will be my most valuable coin.", set=GV, look="ct_dark", place=dict(PL), props=PILES,
   turkeys=[SAFE("open", pitch_keys=[[0, 0], ["w4", -12], ["w8", 4], ["w12", -10]])], frames=[SAFEF],
@@ -78,11 +78,11 @@ b("One face is missing. Yours, little thief. You will be my most valuable coin."
 # 6 its mouth opened, a storm of gold pulled me in; Skye grabbed my hand
 b("Its mouth opened, and a storm of gold pulled me in. Skye grabbed my hand.", set=GV, look="ct_dark", place={"me": [-1.2, 3, 180], "skye": [2.2, 4.5, 180]},
   props=PILES, turkeys=[SAFE("open", pitch_keys=[[0, 0], [0.5, -16]])], frames=[SAFEF],
-  do=[CROWN(0), dict(who="me", do="struggle_up", at=0.3), F("me", "terror", 0.3), dict(who="me", do="backwards", dist=-2.5, at="w4"),
+  do=[CROWN(0), F("me", "terror", 0.3), dict(who="me", do="backwards", dist=-2.5, at="w4"),
       W("skye", [2.6, 3.6], "w10"), P("skye", "hold_forward", "w11", keep=True), F("skye", "furious", "w11")],
   fx=[dict(kind="bolt", at="w4", **{"from": [-1.2, 1]}, z=1.5, to=[0, SY + 2], z_to=7, color=GOLD, dur=1.6, size=1.4, impact=False)],
   life=[0, 0], sfx=[["whoosh", "w4", 1.0]],
-  shots=[sh("me", "medium", "chest", 160, 0, handheld=True, shake=["w4", "w10"]), sh("skye", "medium", "chest", 210, "w10")])
+  shots=[prop("safef", "medium", 0, az=0, h="chest"), sh("me", "close", "chest", 170, "w5", handheld=True, shake=["w5", "w10"]), sh("skye", "medium", "chest", 210, "w10")])
 # 7 SKYE: use the crown!
 b("Use the crown!", set=GV, look="ct_dark", place={"skye": [2.0, 2, 90], "me": [-2.0, 2, -90]}, props=PILES, turkeys=[SAFE("open")],
   do=[CROWN(0), T("skye", "me", "furious", "terror")], life=[0, 0],
@@ -103,17 +103,17 @@ b("The Coin Maker cracked open. A thousand coins jumped out, and turned back int
   fx=[dict(kind="aura", at="w3", **{"from": [0, SY]}, z=6, color=GOLD, dur=1.4, size=4.0, sfx="whoosh"),
       dict(kind="sparkle", at="w10", **{"from": [0, -6]}, z=1.0, color=GOLD, dur=1.6, size=3.0)],
   life=[0, 0], sfx=[["thud", "w3", 1.0], ["sparkle", "w10", 0.9]],
-  shots=[prop("safef", "medium", 0, az=0, h="chest", shake=[0.2, 1.0]), spot(0, -6, "wide", "chest", at="w8", az=0), sh("skye", "close", "chest", 170, "w13")])
+  shots=[prop("safef", "medium", 0, az=0, h="chest", shake=[0.2, 1.0]), sh("mia", "medium", "chest", 0, "w8"), sh("skye", "close", "chest", 170, "w13")])
 # 10 families ran to each other; every pocket full of the stolen money
 b("Families ran to each other. And every pocket was full of the money the machine had stolen.", set=GV, look="ct_dusk",
-  place={"kai": [-5.5, -3, 90], "mia": [-3.2, -3, -90], "tess": [3.2, -4, 90], "theo": [5.5, -4, -90], "grandma": [-11, 4, 30], "jax": [11, 4, -30]},
+  place={"kai": [-5.5, 1, 90], "mia": [-3.2, 1, -90], "tess": [3.2, 0.5, 90], "theo": [5.5, 0.5, -90], "grandma": [-12, 8, 30], "jax": [12, 8, -30]},
   props=PILES + BAGS,
-  do=[dict(who="grandma", do="run", to=[-9, 1.5], at=0.1), dict(who="jax", do="run", to=[9, 1.5], at=0.1),dict(who="kai", do="hug", to="mia", at=0.2, until="w5"), dict(who="tess", do="hug", to="theo", at=0.3, until="w5"), F("kai", "teary", 0), F("tess", "teary", 0),
+  do=[dict(who="grandma", do="run", to=[-10.5, 5.5], at=0.1), dict(who="jax", do="run", to=[10.5, 5.5], at=0.1),dict(who="kai", do="hug", to="mia", at=0.2, until="w5"), dict(who="tess", do="hug", to="theo", at=0.3, until="w5"), F("kai", "teary", 0), F("tess", "teary", 0),
       F("mia", "joy", 0), F("theo", "joy", 0),
       dict(who="grandma", do="hold", item="money_bag", at="w7"), P("grandma", "both_arms_up", "w8", face="joy"),
       dict(who="jax", do="hold", item="money_bag", at="w8"), F("jax", "joy", "w8"), P("kai", "both_arms_up", "w10", face="joy"), dict(who="theo", do="jump", at="w12")],
   life=[0, 0], sfx=[["sparkle", 0.2, 0.6], ["ding", "w7", 0.5]],
-  shots=[spot(0, -3.5, "medium", "chest", az=0, orbit=10), sh("grandma", "close", "chest", 220, "w7"), spot(0, -2, "wide", "chest", at="w12", az=0)])
+  shots=[sh("kai", "medium", "chest", -60, 0), sh("grandma", "close", "chest", 220, "w7"), sh("grandma", "medium", "chest", 220, "w12")])
 # 11 SKYE: nobody in this town is money anymore!
 b("Nobody in this town is money anymore!", set=GV, look="ct_dusk", place={"skye": [2.2, 3, 90], "me": [-2.2, 3, -90], "kai": [-6, -2, 20], "mia": [6, -2, -20]},
   props=PILES,
