@@ -967,13 +967,56 @@ def moon_orb(k):
     k.sphere(1.95, (0, 0, 1.6), "#9ad8ff", emit=1.2)
 
 
+def _magic_egg(k, shell, spot, rune, r=1.0, emit=0.5):
+    """EGG CHOOSING DAY (2026-12-17): a big glossy monster egg on its own base (height ~2.9 at r 1.0), speckled,
+    with a glowing rune band around the middle."""
+    import math as _m
+    k.cyl(1.05 * r, 0.35 * r, (0, 0, 0.17 * r), "#3a3348", rough=0.7, r2=0.9 * r)                  # stone base
+    k.torus(0.95 * r, 0.07 * r, (0, 0, 0.36 * r), rune, emit=3.0)
+    k.sphere(1.0 * r, (0, 0, 1.55 * r), shell, scale=(1, 1, 1.3), rough=0.25, emit=emit)          # the egg
+    for i in range(14):
+        a, zz = i * 2.4, 0.9 + (i * 0.37) % 1.4
+        rr = _m.sqrt(max(0.05, 1 - ((zz - 1.55) / 1.3) ** 2)) * 0.98
+        k.sphere(0.12 * r, (_m.cos(a) * rr * r, _m.sin(a) * rr * r, zz * r), spot, scale=(1, 1, 0.6), emit=emit * 0.6)
+    k.torus(1.0 * r, 0.05 * r, (0, 0, 1.45 * r), rune, emit=5.0)                                     # rune band
+    for i in range(6):
+        a = i * _m.pi / 3
+        k.box((0.12 * r, 0.05 * r, 0.32 * r), (_m.cos(a) * 1.0 * r, _m.sin(a) * 1.0 * r, 1.45 * r), rune, rot=(0, 0, _m.degrees(a) + 90), emit=6.0)
+
+
+def egg_red(k):    _magic_egg(k, "#c8202c", "#ffb020", "#ff5a3a")
+def egg_blue(k):   _magic_egg(k, "#1c6fd6", "#9ae6ff", "#5ad0ff")
+def egg_gold(k):   _magic_egg(k, "#e3a820", "#fff0a8", "#ffd23a", emit=0.8)
+def egg_green(k):  _magic_egg(k, "#2c9a4a", "#c9ff7a", "#7dffa0")
+def egg_purple(k): _magic_egg(k, "#6a2cc8", "#e2b8ff", "#c084fc")
+def egg_small(k):  _magic_egg(k, "#cfc8bb", "#8a8072", "#9a9488", r=0.62, emit=0.05)
+
+
+def egg_shell(k):
+    """A cracked-open monster egg: the bottom half with a jagged rim, light pouring out."""
+    import math as _m
+    k.cyl(0.65, 0.22, (0, 0, 0.11), "#3a3348", rough=0.7, r2=0.55)
+    k.sphere(0.62, (0, 0, 0.75), "#cfc8bb", scale=(1, 1, 0.75), rough=0.3)
+    for i in range(9):
+        a = i * 2 * _m.pi / 9
+        k.cone(0.16, 0.42, (_m.cos(a) * 0.55, _m.sin(a) * 0.55, 1.2), "#cfc8bb", rot=(0, 0, 0))
+    k.sphere(0.45, (0, 0, 1.05), "#fff6c8", scale=(1, 1, 0.35), emit=6.0)
+
+
+def plain_stick(k):
+    """The hero's 'monster': one plain, thin wooden stick with a single tiny leaf (long axis y)."""
+    k.cyl(0.11, 2.1, (0, 0, 0), "#8a5a32", rot=(90, 0, 0), rough=0.9, r2=0.08, sides=8)
+    k.cyl(0.035, 0.35, (0.1, 0.25, 0.08), "#7a5232", rot=(70, 0, -40), rough=0.9, sides=6)
+    k.sphere(0.16, (0.22, 0.4, 0.18), "#5ed46a", scale=(1, 0.3, 0.6), emit=0.8)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "lamp_post lamp_post_off cake_one city_car gas_truck birthday_cake cuffs badge gold_coin bucket pipe_seg bucket_row gold_pile water_stall helipad "
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock red_crown sun_orb moon_orb").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon motorbike shoes_pair lever_base lever_handle bone_small bone_big money_bag hourglass fork spoon plate_bone clock_key tiny_clock red_crown sun_orb moon_orb egg_red egg_blue egg_gold egg_green egg_purple egg_small egg_shell plain_stick").split()}
 
 
 def build(name, parent=None):

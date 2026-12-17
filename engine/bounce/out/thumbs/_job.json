@@ -1,0 +1,56 @@
+{
+ "mode": "lineup",
+ "chars": {
+  "criminal": {
+   "avatar": "criminal",
+   "joints": {
+    "Torso": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "Head": [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "Left Arm": [
+     0.0,
+     0.06981,
+     -0.0
+    ],
+    "Right Arm": [
+     0.0,
+     -0.06981,
+     0.0
+    ],
+    "Left Leg": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "Right Leg": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "face": null,
+   "yaw": 0.0,
+   "z": 0.0,
+   "cam_az": 0.0
+  }
+ },
+ "joint_order": {
+  "Torso": "XYZ",
+  "Head": "XYZ",
+  "Left Arm": "XZY",
+  "Right Arm": "XZY",
+  "Left Leg": "XZY",
+  "Right Leg": "XZY"
+ },
+ "out": "/home/claude/tse/bounce/out/thumbs",
+ "res": 900,
+ "samples": 32,
+ "engine": "eevee"
+}

@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("shadowking", "sandgolem", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "safemonster", "heli", "bubbles")
+STYLES = ("shadowking", "sandgolem", "boneguardian", "boneguardian_open", "wings", "imp", "slime", "warden", "beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "dragon", "golddragon", "bigslime", "safemonster", "heli", "bubbles", "demon", "treegiant")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -654,6 +654,144 @@ def shadowking(k, sand=False):
     k.box((2.4, 0.25, 0.5), (0, 1.78, 14.9), R, emit=7.0, bevel=0.05)                    # glowing jaw line
 
 
+def _pivot(k, name, loc, side, axis=None, amp=None, rate=None, out=None):
+    import bpy as _bpy
+    piv = _bpy.data.objects.new(name, None)
+    _bpy.context.scene.collection.objects.link(piv)
+    piv.parent = k.root
+    piv.location = loc
+    piv["side"] = side
+    if axis:
+        piv["axis"] = axis
+    if amp is not None:
+        piv["amp"] = amp
+    if rate is not None:
+        piv["rate"] = rate
+    if out is not None:
+        piv["out"] = out
+    return piv
+
+
+def _into(piv, before):
+    import bpy as _bpy
+    for ob in set(_bpy.data.objects) - before - {piv}:
+        if ob.parent is None or ob.parent == piv.parent:
+            ob.parent = piv
+            ob.location = (ob.location[0] - piv.location[0], ob.location[1] - piv.location[1], ob.location[2] - piv.location[2])
+
+
+def demon(k):
+    """EGG DAY villain monster (2026-12-17): a winged demon ~13 tall at scale 1 (feet at z 0, +y front): coal-black
+    muscled body with glowing orange cracks, curled horns, burning yellow eyes, a fanged grin, clawed hands, a spiked
+    tail and two huge bat wings on flapping pivots (bugwing_L / bugwing_R). Flies: give it "z" and "hover"."""
+    import bpy as _bpy
+    B, B2, G, M = "#1c1216", "#33202a", "#ff7a1a", "#5a1020"
+    for sx in (-1, 1):                                                      # legs (digitigrade)
+        k.box((1.1, 1.2, 3.0), (sx * 1.0, -0.2, 4.6), B, rough=0.6, bevel=0.35)
+        k.box((0.9, 1.0, 2.6), (sx * 1.0, 0.3, 1.9), B2, rot=(-14, 0, 0), rough=0.6, bevel=0.3)
+        k.box((1.1, 1.6, 0.5), (sx * 1.0, 0.7, 0.25), B, rough=0.6, bevel=0.2)
+        for f in range(3):
+            k.cone(0.14, 0.5, (sx * 1.0 + (f - 1) * 0.32, 1.6, 0.25), "#e8dcc0", rot=(-90, 0, 0))
+        k.box((0.08, 0.05, 2.0), (sx * 1.0, 0.42, 4.6), G, emit=7.0)
+    k.box((3.2, 2.0, 1.3), (0, 0, 6.5), B2, rough=0.6, bevel=0.4)          # hips
+    k.box((4.6, 2.8, 4.2), (0, 0, 9.0), B, rough=0.55, bevel=0.8)          # chest
+    for (cx, cz, rz) in [(-0.9, 9.6, 30), (0.8, 8.6, -35), (0.1, 10.4, 80), (-0.4, 7.9, -60)]:
+        k.box((0.12, 0.06, 1.5), (cx, 1.42, cz), G, rot=(0, rz, 0), emit=9.0)
+    k.sphere(0.6, (0, 1.35, 9.2), G, scale=(1, 0.4, 1), emit=12.0)          # burning core
+    for sx in (-1, 1):                                                      # arms + claws
+        k.sphere(1.0, (sx * 2.7, 0, 10.6), B2, rough=0.6)
+        k.cyl(0.6, 3.2, (sx * 3.2, 0.2, 8.6), B, r2=0.5, rot=(0, sx * 14, 0), rough=0.6)
+        k.cyl(0.5, 2.8, (sx * 3.6, 0.9, 6.2), B2, r2=0.55, rot=(-20, sx * 6, 0), rough=0.6)
+        k.box((1.1, 1.0, 0.9), (sx * 3.7, 1.5, 4.8), B, rough=0.6, bevel=0.25)
+        for f in range(4):
+            k.cone(0.13, 0.9, (sx * 3.7 + (f - 1.5) * 0.28, 2.1, 4.3), "#e8dcc0", rot=(-140, 0, 0))
+    k.cyl(0.7, 0.8, (0, 0.1, 11.5), B2, rough=0.6)                          # neck
+    k.box((2.4, 2.4, 2.4), (0, 0.3, 13.0), B, rough=0.5, bevel=0.6)        # head
+    k.box((1.8, 1.0, 1.0), (0, 1.4, 12.4), B2, rough=0.5, bevel=0.3)       # jaw / snout
+    for x in (-0.6, -0.2, 0.2, 0.6):
+        k.cone(0.12, 0.42, (x, 1.92, 12.05), "#fff4dc", rot=(180, 0, 0))   # fangs
+    k.box((1.5, 0.08, 0.14), (0, 1.92, 12.3), G, emit=8.0)                  # glowing mouth line
+    for sx in (-1, 1):
+        k.sphere(0.3, (sx * 0.6, 1.5, 13.35), "#ffe14a", scale=(1.4, 0.5, 0.7), emit=18.0)   # eyes
+        k.box((0.9, 0.3, 0.25), (sx * 0.6, 1.5, 13.75), B, rot=(0, sx * 22, 0), bevel=0.06)  # brows
+        k.cyl(0.38, 2.2, (sx * 1.2, 0.0, 14.8), "#2a1a12", rot=(-30, sx * 40, 0), r2=0.04, sides=10)   # horns
+        k.cyl(0.22, 1.2, (sx * 2.1, -0.5, 15.9), "#2a1a12", rot=(-70, sx * 20, 0), r2=0.02, sides=8)
+    for q in range(7):                                                      # spiked tail
+        t = q / 6
+        k.sphere(0.45 - 0.05 * q, (0, -1.4 - 1.1 * q, 6.4 - 1.2 * t + 0.9 * t * t), B2, rough=0.6)
+    k.cone(0.5, 1.0, (0, -9.3, 6.6), G, rot=(-90, 0, 0), emit=6.0)
+    for sx, nm in ((-1, "L"), (1, "R")):                                    # bat wings
+        before = set(_bpy.data.objects)
+        piv = _pivot(k, "bugwing_" + nm, (sx * 1.6, -1.2, 10.4), sx)
+        for (x0, z0, x1, z1, r) in [(0, 0, 3.5, 2.5, 0.28), (3.5, 2.5, 7.5, 3.6, 0.22), (7.5, 3.6, 11.0, 2.4, 0.16)]:
+            L = math.hypot(x1 - x0, z1 - z0)
+            b = k.cyl(r, L, (sx * (x0 + x1) / 2, 0, (z0 + z1) / 2), B, r2=r * 0.8, sides=10, rough=0.6)
+            b.rotation_euler = (0, math.radians(sx * (90 - math.degrees(math.atan2(z1 - z0, x1 - x0)))), 0)
+        for (fx, fz, L, ang) in [(7.5, 3.6, 7.0, -70), (7.5, 3.6, 8.2, -95), (7.5, 3.6, 7.2, -120), (3.5, 2.5, 6.4, -110)]:
+            f = k.cyl(0.11, L, (0, 0, 0), B, r2=0.04, sides=8, rough=0.6)
+            ra = math.radians(ang)
+            f.location = (sx * (fx + math.cos(ra) * L / 2 * 0.3), 0, fz + math.sin(ra) * L / 2)
+            f.rotation_euler = (0, math.radians(sx * (90 - ang)), 0)
+        for (cx, cz, sw, sh) in [(5.0, 1.0, 5.4, 4.6), (9.0, 0.6, 3.8, 5.4), (2.2, 0.4, 3.2, 3.6)]:
+            k.sphere(1.0, (sx * cx, 0.05, cz), M, scale=(sw / 2, 0.06, sh / 2), rough=0.7, emit=0.5)   # membrane
+            k.box((0.06, 0.08, sh * 0.8), (sx * cx, 0.1, cz), G, emit=2.5)                          # glowing veins
+        _into(piv, before)
+        piv.scale = (1, 1, 1)
+
+
+def treegiant(k):
+    """EGG DAY hero monster (2026-12-17): the stick grown into a forest giant ~22 tall at scale 1, rising out of the
+    water (base at z 0 = the water line): a twisted bark trunk-body with a kind face carved in it (glowing green eyes),
+    root legs, a huge leafy crown with glowing seed-lights, and SIX long branch arms with leafy hands on swinging
+    pivots (bugwing_arm*, axis x, each its own speed) so the arms never stop moving. +y = front."""
+    import bpy as _bpy
+    BK, BK2, LF, LF2, GL = "#5a3a22", "#7a5232", "#2f8a3a", "#4fc25a", "#9dff7a"
+    for q in range(7):                                                      # roots spreading on the water
+        a = q * 2 * math.pi / 7 + 0.3
+        k.cyl(0.9, 6.0, (math.cos(a) * 3.0, math.sin(a) * 3.0, 0.4), BK, r2=0.25, rot=(0, 80, math.degrees(a)), rough=0.9, sides=10)
+    for i in range(10):                                                     # twisted trunk
+        t = i / 9
+        z = 1.0 + 13.0 * t
+        r = 3.2 - 1.0 * t
+        k.cyl(r, 1.7, (0.35 * math.sin(t * 5), 0.25 * math.cos(t * 4), z), BK if i % 2 else BK2, r2=r * 0.95, rough=0.95, sides=14)
+    for q in range(10):                                                     # bark ridges
+        a = q * 0.63
+        k.box((0.35, 0.3, 11.0), (math.cos(a) * 2.75, math.sin(a) * 2.75, 7.5), BK2, rot=(0, 0, math.degrees(a)), rough=0.95, bevel=0.1)
+    fy = 2.55                                                               # face on the front of the trunk
+    for sx in (-1, 1):
+        k.sphere(0.55, (sx * 0.95, fy, 11.6), "#1a0f08", scale=(1.2, 0.4, 0.9))
+        k.sphere(0.36, (sx * 0.95, fy + 0.18, 11.6), GL, scale=(1.2, 0.4, 0.9), emit=14.0)
+        k.box((1.2, 0.4, 0.3), (sx * 0.95, fy + 0.1, 12.35), BK2, rot=(0, sx * -10, 0), bevel=0.1)
+    k.box((1.6, 0.35, 0.3), (0, fy + 0.1, 10.1), "#1a0f08", bevel=0.1)
+    k.sphere(0.5, (0, fy + 0.2, 10.95), BK2, scale=(0.8, 0.8, 1.0))       # nose knot
+    for (x, y, z, r) in [(0, 0, 17.5, 5.6), (-4.6, -0.5, 16.0, 3.8), (4.6, -0.5, 16.2, 3.9), (0, -3.0, 18.2, 4.2),
+                         (-2.6, 2.4, 19.4, 3.3), (2.8, 2.0, 19.8, 3.2), (0, 0.5, 21.6, 3.0)]:
+        k.sphere(r, (x, y, z), LF if (x + z) % 2 < 1 else LF2, scale=(1, 1, 0.8), rough=0.8, emit=0.15)
+    for i in range(16):                                                     # glowing seed-lights in the crown
+        a, zz = i * 2.4, 15.5 + (i * 0.9) % 6
+        k.sphere(0.3, (math.cos(a) * 5.0, math.sin(a) * 4.0 + 1.0, zz), GL, emit=10.0)
+    arms = [(-1, 12.5, 0.55, 0.5), (1, 12.5, 0.6, 0.45), (-1, 9.5, 0.75, 0.62), (1, 9.5, 0.7, 0.7), (-1, 6.8, 0.5, 0.85), (1, 6.8, 0.55, 0.8)]
+    for n, (sx, z0, rate, ph) in enumerate(arms):
+        before = set(_bpy.data.objects)
+        piv = _pivot(k, "bugwing_arm%d" % n, (sx * 2.4, 0.6, z0), sx, axis="x", amp=22.0 + 4 * n, rate=rate, out=8.0)
+        reach = 7.5 - 0.5 * (n // 2)
+        lift = 2.5 - 1.6 * (n // 2)
+        segs = [(0, 0, reach * 0.5, lift * 0.6), (reach * 0.5, lift * 0.6, reach, lift)]
+        for (x0, z_0, x1, z1) in segs:
+            L = math.hypot(x1 - x0, z1 - z_0)
+            b = k.cyl(0.65 if x0 == 0 else 0.48, L, (sx * 2.4 + sx * (x0 + x1) / 2, 0.6 + 0.6 * (x1 / reach), z0 + (z_0 + z1) / 2), BK, r2=0.45 if x0 == 0 else 0.3, sides=10, rough=0.95)
+            b.rotation_euler = (0, math.radians(sx * (90 - math.degrees(math.atan2(z1 - z_0, x1 - x0)))), 0)
+        hx, hz = sx * (2.4 + reach), z0 + lift
+        k.sphere(0.8, (hx, 1.4, hz), BK2, rough=0.9)                        # hand knot
+        for f in range(4):                                                  # twig fingers
+            ang = -40 + f * 27
+            ra = math.radians(ang)
+            fc = k.cyl(0.16, 1.8, (hx + sx * math.cos(ra) * 0.9, 1.8, hz + math.sin(ra) * 0.9), BK2, r2=0.05, sides=6, rough=0.9)
+            fc.rotation_euler = (0, math.radians(sx * (90 - ang)), 0)
+        k.sphere(1.1, (hx + sx * 0.6, 1.2, hz + 1.0), LF2, scale=(1, 0.8, 0.7), emit=0.2, rough=0.8)
+        _into(piv, before)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -700,6 +838,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         heli(k, tank=(arg == "tank"))
     elif style == "bubbles":
         bubbles(k)
+    elif style == "demon":
+        demon(k)
+    elif style == "treegiant":
+        treegiant(k)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

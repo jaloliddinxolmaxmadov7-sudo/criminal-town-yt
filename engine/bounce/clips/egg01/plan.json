@@ -1,0 +1,4612 @@
+{
+ "cine": true,
+ "cast": {
+  "leo": "criminal",
+  "max": "milo",
+  "jax": "jax",
+  "tess": "tess",
+  "mia": "mia",
+  "kai": "kai",
+  "theo": "theo",
+  "zoe": "zoe",
+  "vorn": "mayor"
+ },
+ "beats": [
+  {
+   "text": "In this world, on your eighteenth birthday, you choose one egg. And out of it hatches the monster that will protect you for the rest of your life.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "jax": [
+     -4,
+     -2.5,
+     150
+    ],
+    "mia": [
+     -13,
+     3,
+     180
+    ],
+    "kai": [
+     -8,
+     5.5,
+     180
+    ],
+    "theo": [
+     8,
+     5.5,
+     180
+    ],
+    "zoe": [
+     13,
+     3,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_small",
+     "name": "egg_small5",
+     "pos": [
+      0,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      -7,
+      -7
+     ],
+     "show": "w0"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      -7,
+      -10,
+      0
+     ],
+     "style": "gatekeeper:reach",
+     "scale": 2.2,
+     "scale_keys": [
+      [
+       0,
+       0.15
+      ],
+      [
+       0.9,
+       1.0
+      ]
+     ],
+     "show": 0.05
+    }
+   ],
+   "frames": [
+    {
+     "name": "gkfr",
+     "pos": [
+      -7,
+      -10,
+      6
+     ],
+     "size": [
+      7,
+      5,
+      11
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": 0.45
+    },
+    {
+     "who": "jax",
+     "do": "get_up",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w11",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "point",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "point",
+     "at": "w12",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w20"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      -7,
+      -8
+     ],
+     "z": 2.0,
+     "color": "#ffd23a",
+     "dur": 0.8,
+     "size": 1.3,
+     "sfx": "whoosh"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EIGHTEEN",
+     "show": "w4",
+     "size": 0.8,
+     "color": "#ffd23a",
+     "over": "jax",
+     "hide": "w10"
+    }
+   ],
+   "life": [
+    0,
+    4
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.4,
+     0.9
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gkfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 25,
+     "world_az": true,
+     "tilt": -14,
+     "shake": [
+      0.2,
+      1.0
+     ]
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 150,
+     "at": "w8",
+     "world_az": true,
+     "on": "jax"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -7
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w12",
+     "world_az": true,
+     "az": 10
+    },
+    {
+     "on": "prop:gkfr",
+     "size": "medium",
+     "height": "chest",
+     "at": "w20",
+     "az": -20,
+     "world_az": true,
+     "tilt": -10
+    }
+   ]
+  },
+  {
+   "text": "In the center of the city stands the Egg Hall. Thousands of glowing eggs, and every kid in town waits years for this day.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "leo": [
+     -1.5,
+     8,
+     180
+    ],
+    "max": [
+     2,
+     8.5,
+     180
+    ],
+    "mia": [
+     -13,
+     3,
+     180
+    ],
+    "kai": [
+     -8,
+     5.5,
+     180
+    ],
+    "theo": [
+     8,
+     5.5,
+     180
+    ],
+    "zoe": [
+     13,
+     3,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_small",
+     "name": "egg_small5",
+     "pos": [
+      0,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      -1.5,
+      2
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "max",
+     "do": "walk",
+     "to": [
+      2,
+      2.5
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -11.700000000000001,
+      1.0
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      -7.2,
+      3.5
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      7.2,
+      3.5
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "to": [
+      11.700000000000001,
+      1.0
+     ],
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": [
+      0,
+      -6
+     ],
+     "z": 1.4,
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    2,
+    3
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -30
+    },
+    {
+     "on": "prop:egg_gold2",
+     "size": "close",
+     "height": "chest",
+     "at": "w8",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w13",
+     "world_az": true,
+     "follow": true,
+     "on": "leo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -8
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w19",
+     "world_az": true,
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Jax picked a red egg, and out stepped a giant made of stone. Tess got a golden dragon. The whole crowd cheered.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "jax": [
+     -5,
+     -2.5,
+     160
+    ],
+    "tess": [
+     5,
+     -2.5,
+     200
+    ],
+    "mia": [
+     -13,
+     3,
+     180
+    ],
+    "kai": [
+     -8,
+     5.5,
+     180
+    ],
+    "theo": [
+     8,
+     5.5,
+     180
+    ],
+    "zoe": [
+     13,
+     3,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_small",
+     "name": "egg_small5",
+     "pos": [
+      0,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      -7,
+      -7
+     ],
+     "show": "w0"
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell2",
+     "pos": [
+      7,
+      -7
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      -7,
+      -10,
+      0
+     ],
+     "style": "gatekeeper:reach",
+     "scale": 2.2
+    },
+    {
+     "id": "gd",
+     "at": [
+      7,
+      -16,
+      0
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.3,
+     "z": -1.0,
+     "z_keys": [
+      [
+       "w11",
+       -14
+      ],
+      [
+       "w14",
+       -1.0
+      ]
+     ],
+     "show": "w11"
+    }
+   ],
+   "frames": [
+    {
+     "name": "gkfr",
+     "pos": [
+      -7,
+      -10,
+      6
+     ],
+     "size": [
+      7,
+      5,
+      11
+     ]
+    },
+    {
+     "name": "gdfr",
+     "pos": [
+      7,
+      -14.5,
+      9
+     ],
+     "size": [
+      6,
+      6,
+      8
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w14",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w17",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w17",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w17",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w17",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w18"
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": "w18"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": [
+      7,
+      -8
+     ],
+     "z": 2.0,
+     "color": "#ffd23a",
+     "dur": 1.0,
+     "size": 1.3,
+     "sfx": "whoosh"
+    }
+   ],
+   "life": [
+    0,
+    4
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.7
+    ],
+    [
+     "rise",
+     "w11",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w17",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:gkfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 20,
+     "world_az": true,
+     "tilt": -12
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w5",
+     "world_az": true,
+     "on": "jax"
+    },
+    {
+     "on": "prop:gdfr",
+     "size": "wide",
+     "height": "ground",
+     "at": "w11",
+     "az": -15,
+     "world_az": true,
+     "tilt": -14
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w17",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "Then it was Leo's turn. He picked the smallest egg. It cracked open, and out came a stick. Just one plain stick.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "leo": [
+     0,
+     -1,
+     180
+    ],
+    "max": [
+     4,
+     1.5,
+     200
+    ],
+    "mia": [
+     -13,
+     3,
+     180
+    ],
+    "kai": [
+     -8,
+     5.5,
+     180
+    ],
+    "theo": [
+     8,
+     5.5,
+     180
+    ],
+    "zoe": [
+     13,
+     3,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      0,
+      -6
+     ],
+     "show": "w11"
+    },
+    {
+     "prop": "egg_small",
+     "name": "smallegg",
+     "pos": [
+      0,
+      -6
+     ],
+     "hide": "w11"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      -3.6
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": "w15"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w15",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "worried",
+     "at": "w16"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w11",
+     "from": [
+      0,
+      -6
+     ],
+     "z": 1.2,
+     "color": "#cfc8bb",
+     "dur": 0.6,
+     "size": 0.4
+    }
+   ],
+   "life": [
+    0,
+    3
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w11",
+     0.5
+    ],
+    [
+     "boing",
+     "w16",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "follow": true,
+     "on": "leo"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 200,
+     "at": "w7",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w14",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 170,
+     "at": "w19",
+     "world_az": true,
+     "handheld": true,
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "text": "And the whole city laughed at him.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "leo": [
+     0,
+     -3.6,
+     0
+    ],
+    "jax": [
+     -4,
+     2,
+     200
+    ],
+    "tess": [
+     4,
+     2,
+     160
+    ],
+    "mia": [
+     -13,
+     3,
+     180
+    ],
+    "kai": [
+     -8,
+     5.5,
+     180
+    ],
+    "theo": [
+     8,
+     5.5,
+     180
+    ],
+    "zoe": [
+     13,
+     3,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "point",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0.1,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0.1,
+     "face": "grin"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0.1,
+     "face": "grin"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0.1,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0.2
+    }
+   ],
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      0,
+      -6
+     ],
+     "show": "w0"
+    }
+   ],
+   "life": [
+    0,
+    4
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true,
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "text": "A stick? What is it gonna do, scratch the villain's back?",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "tess": [
+     1.8,
+     -1,
+     90
+    ],
+    "leo": [
+     -1.8,
+     -1,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      0,
+      -6
+     ],
+     "show": "w0"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "talk",
+     "to": "leo",
+     "at": 0,
+     "face": "smug",
+     "listen_face": "sad"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    3
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "tess"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w6",
+     "world_az": true,
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "text": "Leo wanted to disappear. But his best friend Max stepped in front of him.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "leo": [
+     0,
+     3,
+     180
+    ],
+    "max": [
+     6,
+     1.5,
+     90
+    ],
+    "jax": [
+     -3.5,
+     -3,
+     0
+    ],
+    "tess": [
+     3.5,
+     -3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      0,
+      -6
+     ],
+     "show": "w0"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0.1,
+     "face": "teary"
+    },
+    {
+     "who": "max",
+     "do": "walk",
+     "to": [
+      0,
+      0.8
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "max",
+     "do": "turn",
+     "yaw": 180,
+     "at": "w11"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "angry",
+     "at": "w11"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    3
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 90,
+     "at": "w6",
+     "world_az": true,
+     "follow": true,
+     "on": "max"
+    }
+   ]
+  },
+  {
+   "text": "Come on, buddy. You and me, together. All the way to the end.",
+   "set": "ct_arcane",
+   "look": "ct_mystery",
+   "place": {
+    "max": [
+     2.2,
+     -1,
+     90
+    ],
+    "leo": [
+     -2.2,
+     -1,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "egg_red",
+     "name": "egg_red0",
+     "pos": [
+      -7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue1",
+     "pos": [
+      -3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold2",
+     "pos": [
+      3.5,
+      -8.5
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green3",
+     "pos": [
+      7,
+      -7
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple4",
+     "pos": [
+      -10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue6",
+     "pos": [
+      -13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green7",
+     "pos": [
+      -9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple8",
+     "pos": [
+      -4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red9",
+     "pos": [
+      4,
+      -13
+     ]
+    },
+    {
+     "prop": "egg_gold",
+     "name": "egg_gold10",
+     "pos": [
+      9,
+      -12
+     ]
+    },
+    {
+     "prop": "egg_blue",
+     "name": "egg_blue11",
+     "pos": [
+      13,
+      -10
+     ]
+    },
+    {
+     "prop": "egg_purple",
+     "name": "egg_purple12",
+     "pos": [
+      10,
+      -4
+     ]
+    },
+    {
+     "prop": "egg_red",
+     "name": "egg_red13",
+     "pos": [
+      14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_green",
+     "name": "egg_green14",
+     "pos": [
+      -14,
+      -6
+     ]
+    },
+    {
+     "prop": "egg_shell",
+     "name": "shell",
+     "pos": [
+      0,
+      -6
+     ],
+     "show": "w0"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "talk",
+     "to": "leo",
+     "at": 0,
+     "face": "happy",
+     "listen_face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "max",
+     "do": "high_five",
+     "to": "leo",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    3
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": 45,
+     "at": 0,
+     "world_az": true,
+     "on": "max"
+    },
+    {
+     "size": "xclose",
+     "height": "chest",
+     "az": -45,
+     "at": "w5",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w9",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "So they kept going. Every day Leo trained his stick. It never did anything. But Max never left his side.",
+   "set": "ct_academy",
+   "look": "ct_mystery",
+   "place": {
+    "leo": [
+     -2,
+     0,
+     180
+    ],
+    "max": [
+     2.5,
+     1,
+     200
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w9",
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w13"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "jump",
+     "at": "w15"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w17"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w10",
+     "from": [
+      -2.4,
+      -2
+     ],
+     "z": 3.4,
+     "color": "#cfc8bb",
+     "dur": 0.5,
+     "size": 0.3
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w11",
+     0.6
+    ],
+    [
+     "boing",
+     "w13",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 160,
+     "at": "w11",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w15",
+     "world_az": true,
+     "on": "max"
+    }
+   ]
+  },
+  {
+   "text": "Then one night, the sky turned red. A man named Vorn walked into the city, and above him flew his monster: a winged demon.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "vorn": [
+     -14,
+     3,
+     -90
+    ],
+    "jax": [
+     8,
+     5,
+     90
+    ],
+    "tess": [
+     10,
+     7,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      -18,
+      -2,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.0,
+     "z": 9.0,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "walk": [
+      [
+       "w9",
+       4,
+       -2
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       22
+      ],
+      [
+       "w20",
+       11
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmfr",
+     "pos": [
+      0,
+      -8,
+      17
+     ],
+     "size": [
+      8.0,
+      5.0,
+      9.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "vorn",
+     "do": "walk",
+     "to": [
+      2,
+      3
+     ],
+     "at": "w9"
+    },
+    {
+     "who": "vorn",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w20"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": "w20"
+    },
+    {
+     "who": "tess",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w21"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      0,
+      -20
+     ],
+     "z": 30,
+     "color": "#ff3b2f",
+     "dur": 2.4,
+     "size": 4.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w20",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -28
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": -90,
+     "at": "w9",
+     "world_az": true,
+     "follow": true,
+     "on": "vorn"
+    },
+    {
+     "on": {
+      "x": -6,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w19",
+     "world_az": true,
+     "az": 20,
+     "tilt": -24
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 90,
+     "at": "w22",
+     "world_az": true,
+     "on": "jax"
+    }
+   ]
+  },
+  {
+   "text": "Your monsters belong to me now. All of them.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "vorn": [
+     -1.8,
+     3,
+     -90
+    ],
+    "jax": [
+     1.8,
+     3,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -5,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.0,
+     "z": 11,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmfr",
+     "pos": [
+      0,
+      -8,
+      17
+     ],
+     "size": [
+      8.0,
+      5.0,
+      9.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "vorn",
+     "do": "talk",
+     "to": "jax",
+     "at": 0,
+     "face": "furious",
+     "listen_face": "terror"
+    },
+    {
+     "who": "vorn",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "redeyes"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true,
+     "on": "vorn"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -2
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "world_az": true,
+     "az": 10,
+     "tilt": -26
+    }
+   ]
+  },
+  {
+   "text": "The demon opened its mouth and sucked the power out of every monster in the city. The giants fell. The dragons went dark. Everyone ran.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "jax": [
+     -6,
+     5,
+     180
+    ],
+    "tess": [
+     6,
+     5,
+     180
+    ],
+    "mia": [
+     -2,
+     7,
+     180
+    ],
+    "kai": [
+     2,
+     7,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.0,
+     "z": 13,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w14",
+       1.25
+      ]
+     ]
+    },
+    {
+     "id": "g1",
+     "at": [
+      -14,
+      -4,
+      30
+     ],
+     "style": "gatekeeper",
+     "scale": 2.0,
+     "scale_keys": [
+      [
+       "w16",
+       1.0
+      ],
+      [
+       "w19",
+       0.35
+      ]
+     ]
+    },
+    {
+     "id": "g2",
+     "at": [
+      14,
+      -12,
+      -20
+     ],
+     "style": "golddragon:sad",
+     "scale": 1.0,
+     "z": -1.0,
+     "z_keys": [
+      [
+       "w19",
+       -1.0
+      ],
+      [
+       "w22",
+       -9
+      ]
+     ]
+    },
+    {
+     "id": "g3",
+     "at": [
+      22,
+      -6,
+      -40
+     ],
+     "style": "sandgolem",
+     "scale": 0.5,
+     "scale_keys": [
+      [
+       "w16",
+       1.0
+      ],
+      [
+       "w19",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmfr",
+     "pos": [
+      0,
+      -8,
+      19
+     ],
+     "size": [
+      9.6,
+      6.0,
+      10.799999999999999
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -28,
+      8
+     ],
+     "at": "w23"
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      28,
+      8
+     ],
+     "at": "w23"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -26,
+      9
+     ],
+     "at": "w23"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      26,
+      9
+     ],
+     "at": "w23"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w6",
+     "from": [
+      -14,
+      -4
+     ],
+     "z": 9,
+     "to": [
+      0,
+      -6
+     ],
+     "z_to": 19,
+     "color": "#ffd23a",
+     "dur": 1.6,
+     "size": 1.1,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w7",
+     "from": [
+      14,
+      -12
+     ],
+     "z": 10,
+     "to": [
+      0,
+      -6
+     ],
+     "z_to": 19,
+     "color": "#5ad0ff",
+     "dur": 1.6,
+     "size": 1.1,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w8",
+     "from": [
+      22,
+      -6
+     ],
+     "z": 6,
+     "to": [
+      0,
+      -6
+     ],
+     "z_to": 19,
+     "color": "#7dff8a",
+     "dur": 1.6,
+     "size": 1.1,
+     "impact": false
+    }
+   ],
+   "life": [
+    5,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.9
+    ],
+    [
+     "thud",
+     "w18",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w23",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dmfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -20
+    },
+    {
+     "on": {
+      "x": -2,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w8",
+     "world_az": true,
+     "az": 20
+    },
+    {
+     "on": {
+      "x": -14,
+      "y": -4
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w16",
+     "world_az": true,
+     "az": 10,
+     "tilt": -10
+    },
+    {
+     "size": "wide",
+     "height": "chest",
+     "az": 50,
+     "at": "w23",
+     "world_az": true,
+     "follow": true,
+     "shake": [
+      "w23",
+      "w26"
+     ],
+     "on": "jax"
+    }
+   ]
+  },
+  {
+   "text": "The demon grew bigger and bigger. Then it turned around, and burned its own master to ash.",
+   "set": "ct_magiccity",
+   "look": "ct_dark",
+   "place": {
+    "vorn": [
+     0,
+     5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -7,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.0,
+     "z": 12,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "scale_keys": [
+      [
+       0,
+       1.25
+      ],
+      [
+       "w6",
+       1.7
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmfr",
+     "pos": [
+      0,
+      -8,
+      21
+     ],
+     "size": [
+      12.0,
+      7.5,
+      13.5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "vorn",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "vorn",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "vorn",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "vorn",
+     "do": "backwards",
+     "dist": 1.0,
+     "at": "w10"
+    },
+    {
+     "who": "vorn",
+     "do": "vanish",
+     "at": "w16"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "fire",
+     "at": "w12",
+     "from": [
+      0,
+      -6
+     ],
+     "z": 20,
+     "to": [
+      0,
+      5
+     ],
+     "z_to": 2.5,
+     "color": "#ff7a1a",
+     "dur": 0.9,
+     "size": 1.4
+    },
+    {
+     "kind": "aura",
+     "at": "w16",
+     "from": [
+      0,
+      5
+     ],
+     "z": 2.4,
+     "color": "#3a3036",
+     "dur": 1.6,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.3,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w12",
+     0.9
+    ],
+    [
+     "thud",
+     "w16",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dmfr",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -22
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 200,
+     "at": "w7",
+     "world_az": true,
+     "on": "vorn"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w12",
+     "world_az": true,
+     "az": 200,
+     "tilt": -18
+    }
+   ]
+  },
+  {
+   "text": "It came for Leo last. It looked at his little stick and laughed. It didn't even bother to take its power.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -3,
+     -6,
+     180
+    ],
+    "max": [
+     1,
+     -5.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -22,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.5,
+     "z": 9.0,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "z_keys": [
+      [
+       0,
+       14
+      ],
+      [
+       "w4",
+       7
+      ]
+     ],
+     "pitch_keys": [
+      [
+       "w11",
+       0
+      ],
+      [
+       "w12",
+       -12
+      ],
+      [
+       "w13",
+       6
+      ],
+      [
+       "w14",
+       -10
+      ],
+      [
+       "w15",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmriver",
+     "pos": [
+      0,
+      -21,
+      15
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0.1,
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w16"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.7
+    ],
+    [
+     "boing",
+     "w12",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -22
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "on": "prop:dmriver",
+     "size": "wide",
+     "height": "chest",
+     "at": "w11",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w17",
+     "world_az": true,
+     "on": "max"
+    }
+   ]
+  },
+  {
+   "text": "One swing of its wing, and the stick flew out of Leo's hand, straight into the river.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -3,
+     -6,
+     180
+    ],
+    "max": [
+     1,
+     -5.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -20,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.5,
+     "z": 7,
+     "hover": 0.5,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w3",
+       -20
+      ],
+      [
+       "w5",
+       8
+      ],
+      [
+       "w7",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmriver",
+     "pos": [
+      0,
+      -19,
+      8
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "plain_stick",
+     "name": "stick",
+     "pos": [
+      -3,
+      -7,
+      3.2
+     ],
+     "show": "w8",
+     "path": [
+      [
+       "w8",
+       -3,
+       -7.2,
+       0,
+       3.4
+      ],
+      [
+       "w11",
+       -2,
+       -12,
+       200,
+       9.0
+      ],
+      [
+       "w15",
+       -1,
+       -18,
+       400,
+       -0.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "plain_stick",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": "w7"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "max",
+     "do": "backwards",
+     "dist": 1.5,
+     "at": "w7"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w15",
+     "from": [
+      -1,
+      -18
+     ],
+     "z": 0.2,
+     "color": "#5ad0ff",
+     "dur": 0.8,
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     1.0
+    ],
+    [
+     "thud",
+     "w7",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w10",
+     0.6
+    ],
+    [
+     "boing",
+     "w15",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 20,
+     "tilt": -16,
+     "shake": [
+      "w5",
+      "w7"
+     ]
+    },
+    {
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "at": "w6",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "on": "prop:stick",
+     "size": "medium",
+     "height": "chest",
+     "at": "w10",
+     "az": 60,
+     "world_az": true,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Leo fell to his knees and cried. He had nothing left.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -3,
+     -6,
+     180
+    ],
+    "max": [
+     1.2,
+     -4.6,
+     200
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "struggle_up",
+     "stage": "kneel",
+     "at": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sob",
+     "at": 1.2
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "teary",
+     "at": 0.2
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w6",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [],
+   "shots": [
+    {
+     "size": "wide",
+     "height": "ground",
+     "az": 180,
+     "at": 0,
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "size": "close",
+     "height": "ground",
+     "az": 170,
+     "at": "w5",
+     "world_az": true,
+     "handheld": true,
+     "on": "leo"
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": "w9",
+     "world_az": true,
+     "on": "max"
+    }
+   ]
+  },
+  {
+   "text": "Then the water started to glow. The ground shook. And out of the river rose a tree. A giant tree with six enormous arms.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -8,
+     -5,
+     180
+    ],
+    "max": [
+     8,
+     -5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      0,
+      -46,
+      0
+     ],
+     "style": "treegiant",
+     "scale": 2.0,
+     "z_keys": [
+      [
+       0,
+       -52
+      ],
+      [
+       "w9",
+       -52
+      ],
+      [
+       "w17",
+       -1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "trfr",
+     "pos": [
+      0,
+      -45,
+      22
+     ],
+     "size": [
+      28,
+      12,
+      40
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -25,
+     "at": "w10"
+    },
+    {
+     "who": "max",
+     "do": "look",
+     "nod": -25,
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w19",
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "backwards",
+     "dist": 1.0,
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": 0,
+     "from": [
+      -1,
+      -20
+     ],
+     "z": 0.3,
+     "color": "#7dff8a",
+     "dur": 1.6,
+     "size": 0.6,
+     "sfx": "rise"
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      -42
+     ],
+     "z": 1.0,
+     "color": "#7dff8a",
+     "dur": 2.0,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.2,
+     0.8
+    ],
+    [
+     "thud",
+     "w7",
+     1.0
+    ],
+    [
+     "thud",
+     "w12",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w19",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -10
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w5",
+     "world_az": true,
+     "shake": [
+      "w6",
+      "w9"
+     ],
+     "on": "leo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w10",
+     "world_az": true,
+     "az": 0,
+     "tilt": -26
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -14
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w18",
+     "world_az": true,
+     "az": -10,
+     "tilt": -32
+    }
+   ]
+  },
+  {
+   "text": "The stick was never weak. It was a seed, waiting for the day the city would need it.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -8,
+     -5,
+     180
+    ],
+    "max": [
+     8,
+     -5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      0,
+      -46,
+      0
+     ],
+     "style": "treegiant",
+     "scale": 2.0,
+     "z": -1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "trfr",
+     "pos": [
+      0,
+      -45,
+      22
+     ],
+     "size": [
+      28,
+      12,
+      40
+     ]
+    },
+    {
+     "name": "trface",
+     "pos": [
+      0,
+      -40.5,
+      23.4
+     ],
+     "size": [
+      7,
+      2,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w6",
+     "from": [
+      0,
+      -40
+     ],
+     "z": 23,
+     "color": "#7dff8a",
+     "dur": 1.2,
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -24
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -34
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w8",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w13",
+     "world_az": true,
+     "az": 10,
+     "tilt": -30
+    }
+   ]
+  },
+  {
+   "text": "The tree grabbed the demon with all six hands and squeezed. Every bit of stolen power flew back to the monsters it belonged to.",
+   "set": "aqua_shore",
+   "look": "ct_dark",
+   "place": {
+    "leo": [
+     -8,
+     -5,
+     180
+    ],
+    "max": [
+     8,
+     -5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      0,
+      -46,
+      0
+     ],
+     "style": "treegiant",
+     "scale": 2.0,
+     "z": -1.0
+    },
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -37,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.5,
+     "z": 18,
+     "hover": 0.0,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "pitch_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w5",
+       -15
+      ],
+      [
+       "w6",
+       10
+      ],
+      [
+       "w7",
+       -12
+      ],
+      [
+       "w8",
+       8
+      ],
+      [
+       "w9",
+       -6
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "trfr",
+     "pos": [
+      0,
+      -45,
+      22
+     ],
+     "size": [
+      28,
+      12,
+      40
+     ]
+    },
+    {
+     "name": "dmtree",
+     "pos": [
+      0,
+      -37,
+      28
+     ],
+     "size": [
+      12,
+      8,
+      14
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "jump",
+     "at": "w14"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "bolt",
+     "at": "w12",
+     "from": [
+      0,
+      -37
+     ],
+     "z": 28,
+     "to": [
+      -40,
+      30
+     ],
+     "z_to": 8,
+     "color": "#ffd23a",
+     "dur": 1.4,
+     "size": 1.0,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w13",
+     "from": [
+      0,
+      -37
+     ],
+     "z": 28,
+     "to": [
+      40,
+      30
+     ],
+     "z_to": 8,
+     "color": "#5ad0ff",
+     "dur": 1.4,
+     "size": 1.0,
+     "impact": false
+    },
+    {
+     "kind": "bolt",
+     "at": "w14",
+     "from": [
+      0,
+      -37
+     ],
+     "z": 28,
+     "to": [
+      0,
+      40
+     ],
+     "z_to": 8,
+     "color": "#7dff8a",
+     "dur": 1.4,
+     "size": 1.0,
+     "impact": false
+    },
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      -37
+     ],
+     "z": 28,
+     "color": "#7dff8a",
+     "dur": 1.2,
+     "size": 1.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ],
+    [
+     "thud",
+     "w9",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "world_az": true,
+     "az": 0,
+     "tilt": -30
+    },
+    {
+     "on": "prop:dmtree",
+     "size": "wide",
+     "height": "chest",
+     "at": "w6",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      "w7",
+      "w10"
+     ]
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w12",
+     "world_az": true,
+     "az": -12,
+     "tilt": -32
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w18",
+     "world_az": true,
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "text": "The demon crumbled to ash. The stone giants stood up again. The dragons began to glow.",
+   "set": "ct_magiccity",
+   "look": "ct_dusk",
+   "place": {
+    "jax": [
+     -7,
+     5,
+     180
+    ],
+    "tess": [
+     7,
+     5,
+     180
+    ],
+    "mia": [
+     -2.5,
+     8.5,
+     180
+    ],
+    "kai": [
+     2.5,
+     8.5,
+     180
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0,
+      -16,
+      0
+     ],
+     "style": "demon",
+     "scale": 1.0,
+     "z": 20,
+     "hover": 0.0,
+     "flap": 1.6,
+     "flap_amp": 28,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w4",
+       0.02
+      ]
+     ]
+    },
+    {
+     "id": "g1",
+     "at": [
+      -12,
+      -5,
+      30
+     ],
+     "style": "gatekeeper:wide",
+     "scale": 2.0,
+     "scale_keys": [
+      [
+       "w5",
+       0.35
+      ],
+      [
+       "w8",
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "g2",
+     "at": [
+      13,
+      -12,
+      -20
+     ],
+     "style": "golddragon:happy",
+     "scale": 1.0,
+     "z_keys": [
+      [
+       "w11",
+       -9
+      ],
+      [
+       "w14",
+       -1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dmash",
+     "pos": [
+      0,
+      -16,
+      26
+     ],
+     "size": [
+      8,
+      6,
+      9
+     ]
+    },
+    {
+     "name": "g1fr",
+     "pos": [
+      -12,
+      -5,
+      5
+     ],
+     "size": [
+      7,
+      5,
+      10
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w2",
+     "from": [
+      0,
+      -16
+     ],
+     "z": 26,
+     "color": "#3a3036",
+     "dur": 1.8,
+     "size": 2.8
+    }
+   ],
+   "life": [
+    4,
+    3
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.8
+    ],
+    [
+     "thud",
+     "w8",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:dmash",
+     "size": "wide",
+     "height": "ground",
+     "at": 0,
+     "az": 0,
+     "world_az": true,
+     "tilt": -20
+    },
+    {
+     "on": "prop:g1fr",
+     "size": "wide",
+     "height": "ground",
+     "at": "w5",
+     "az": 20,
+     "world_az": true,
+     "tilt": -12
+    },
+    {
+     "on": {
+      "x": 10,
+      "y": -10
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w11",
+     "world_az": true,
+     "az": -15,
+     "tilt": -14
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": "w13",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "Told you, buddy. All the way to the end!",
+   "set": "aqua_shore",
+   "look": "ct_dusk",
+   "place": {
+    "max": [
+     1.6,
+     -5,
+     90
+    ],
+    "leo": [
+     -1.6,
+     -5,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      0,
+      -46,
+      0
+     ],
+     "style": "treegiant",
+     "scale": 2.0,
+     "z": -1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "max",
+     "do": "talk",
+     "to": "leo",
+     "at": 0,
+     "face": "joy",
+     "listen_face": "joy"
+    },
+    {
+     "who": "max",
+     "do": "hug",
+     "to": "leo",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "world_az": true,
+     "on": "max"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -5
+     },
+     "size": "medium",
+     "height": "chest",
+     "at": "w4",
+     "world_az": true,
+     "az": 180
+    }
+   ]
+  },
+  {
+   "text": "Now nobody laughs at Leo's stick. But deep inside the tree, something new is growing. What do you think it is? Comment below.",
+   "set": "aqua_shore",
+   "look": "ct_dusk",
+   "place": {
+    "leo": [
+     -8.5,
+     -5,
+     180
+    ],
+    "max": [
+     -4.5,
+     -5,
+     180
+    ],
+    "jax": [
+     4.5,
+     -4,
+     200
+    ],
+    "tess": [
+     8.5,
+     -4.5,
+     200
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "tr",
+     "at": [
+      0,
+      -46,
+      0
+     ],
+     "style": "treegiant",
+     "scale": 2.0,
+     "z": -1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "trfr",
+     "pos": [
+      0,
+      -45,
+      22
+     ],
+     "size": [
+      28,
+      12,
+      40
+     ]
+    },
+    {
+     "name": "trface",
+     "pos": [
+      0,
+      -40.5,
+      23.4
+     ],
+     "size": [
+      7,
+      2,
+      6
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0.2
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": 0.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w13"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "aura",
+     "at": "w9",
+     "from": [
+      0,
+      -42
+     ],
+     "z": 14,
+     "color": "#ffd23a",
+     "dur": 2.0,
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "rise",
+     "w12",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -5
+     },
+     "size": "wide",
+     "height": "chest",
+     "at": 0,
+     "world_az": true,
+     "az": 180
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -11
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w6",
+     "world_az": true,
+     "az": -8,
+     "tilt": -30
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -24
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w11",
+     "world_az": true,
+     "az": 0,
+     "tilt": -34
+    },
+    {
+     "size": "close",
+     "height": "chest",
+     "az": 180,
+     "at": "w15",
+     "world_az": true,
+     "on": "leo"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -12
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": "w19",
+     "world_az": true,
+     "az": 10,
+     "tilt": -30,
+     "orbit": 12
+    }
+   ]
+  }
+ ]
+}
